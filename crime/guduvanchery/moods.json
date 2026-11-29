@@ -1,0 +1,21 @@
+{
+ "hook": {"mood": "suspense", "style": "Audio profile: a night-time radio crime-show storyteller. Deep, gripping, close to the microphone. Slow and hushed at the start, a sharp pause before the shocking line, then urgent and quicker at the end. Speak Tamil naturally.",
+  "tags": {"ரயில்வே போலீஸ் அதைத் திறக்குறாங்க.": "[short pause] [whispers]", "அவங்க யாருன்னு தெரியாது.": "[slow]", "அங்க இருந்து, மணிப்பூர்": "[short pause] [curious]"}},
+ "disclaimer": {"mood": "calm", "style": "Calm, clear and serious, like a responsible news reader. Even pace.", "tags": {}},
+ "intro": {"mood": "calm background", "style": "Warm, engaging storytelling voice with natural pitch variation, as if telling a story to a friend, slightly sad about the victim.",
+  "tags": {"ஆனா அவங்க வாழ்க்கையில ஒரு இளைஞன் வந்தான்.": "[short pause]", "அந்த வீட்டுக்குள்ள என்ன நடந்துச்சுன்னு": "[short pause] [whispers]"}},
+ "disappearance": {"mood": "suspense", "style": "Suspenseful and hushed, slow, with dramatic pauses and rising tension; the coincidence line should sound curious and meaningful.",
+  "tags": {"அவ்வளவுதான் அவங்ககிட்ட இருந்த": "[slow]", "இங்கதான் ஒரு விசித்திரமான தற்செயல்.": "[short pause] [curious]", "ஆக்ராவுல ஒரு பெட்டி.": "[slow]"}},
+ "clue": {"mood": "interesting fact / investigation", "style": "Curious, sharp and building. Emphasise numbers and clues. Speed up while the police follow the trail, then go very slow and quiet at the shocking discovery.",
+  "tags": {"சென்ட்ரல், பார்க், தாம்பரம்": "[curious]", "அதுல ஒரு காட்சி கிடைச்சுது.": "[short pause] [tense]", "அந்தப் பாதை, ஒரு மசூதி தெருவுல": "[slow] [tense]", "வீடு பூட்டியிருந்துச்சு.": "[short pause] [whispers]", "ஆய்வகப் பரிசோதனையும் டிஎன்ஏவும்": "[short pause] [slow]"}},
+ "question": {"mood": "suspense / teasing", "style": "Direct and teasing, speaking to the audience as a friend; a pause after the question.",
+  "tags": {"இப்போ கேள்வி.": "[curious]", "உங்க யூகத்தைக் கமெண்ட்ல சொல்லுங்க.": "[short pause] [amused]"}},
+ "answer": {"mood": "thrill then triumph", "style": "Excited revelation, energetic and quicker through the manhunt, then confident and triumphant at the arrests.",
+  "tags": {"பதில், மணிப்பூர்.": "[short pause] [excited]", "இருபத்தி நாலு நாள் தேடல்.": "[fast] [tense]", "ஆகஸ்ட் இருபத்தெட்டு, மணிப்பூரோட": "[confident]", "அடுத்த நாள், ஆகஸ்ட் இருபத்தொம்போது": "[excited]"}},
+ "arrest": {"mood": "serious", "style": "Firm, measured and serious; these are police allegations, so keep a careful, neutral-but-grave tone, slower at the planning lines.",
+  "tags": {"இது திடீர்னு நடந்த சண்டை இல்லன்னும்": "[slow] [tense]", "இதெல்லாம் போலீஸ் குற்றச்சாட்டுகள்.": "[short pause] [slow]"}},
+ "court": {"mood": "serious / sad", "style": "Serious, weighty and measured. Sad and slow on the last line about the missing head.",
+  "tags": {"இன்னொரு விஷயம். நிஷாவோட தலை": "[short pause] [sad] [slow]"}},
+ "ending": {"mood": "reflective then warm", "style": "Reflective and warm, then friendly and upbeat for the call to like and subscribe.",
+  "tags": {"உங்களுக்கு என்ன தோணுது?": "[curious]", "வீடியோ பிடிச்சிருந்தா": "[amused]"}}
+}

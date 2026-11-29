@@ -1,0 +1,517 @@
+{
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Agra railway station platform at dawn in mist, a long train standing, a few police figures far away, no text on signs.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "Still life with no people: a red trolley suitcase alone in the corner of a train general compartment, harsh light.",
+   "chars": [],
+   "mood": "high contrast, one strong red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 3,
+   "scene": "Two Indian railway policemen seen from behind bending over a closed red suitcase on a platform, torch light.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 4,
+   "scene": "Still life with no people: a plain plastic carry bag from a clothes shop with a blank logo area lying on a bench.",
+   "chars": [],
+   "mood": "high contrast, one strong red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 5,
+   "scene": "Top-down hand-drawn map of India with a thin glowing red line from the south-east coast to the far north-east, no text.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 6,
+   "scene": "Still life with no people: golden scales of justice and a closed file folder on a dark wooden table, soft light.",
+   "chars": [],
+   "mood": "warm natural daylight",
+   "shot": "still"
+  },
+  {
+   "n": 7,
+   "scene": "South Indian suburb. NISHA standing by a window of a small rented room at evening, seen from the side, thoughtful.",
+   "chars": [
+    "NISHA"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 8,
+   "scene": "LASKAR and NISHA walking together, seen from behind, past a roadside tea shop at dusk.",
+   "chars": [
+    "NISHA",
+    "LASKAR"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 9,
+   "scene": "LASKAR and BHAGABATI standing close in a doorway, turned partly away from the camera.",
+   "chars": [
+    "LASKAR",
+    "BHAGABATI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 10,
+   "scene": "YUSUF leaving a house with a backpack, angry, NISHA a blurred figure in the doorway behind him.",
+   "chars": [
+    "YUSUF",
+    "NISHA"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "low-angle"
+  },
+  {
+   "n": 11,
+   "scene": "A small rented house beside a mosque with a green dome on a Chennai suburb street at evening, coconut trees, no text.",
+   "chars": [],
+   "mood": "warm natural daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 12,
+   "scene": "LASKAR and BHAGABATI at the door of the house with a cloth bag, NISHA opening the door, seen over her shoulder.",
+   "chars": [
+    "LASKAR",
+    "BHAGABATI",
+    "NISHA"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 13,
+   "scene": "NISHA and LASKAR arguing as silhouettes in a dim room, one hanging bulb.",
+   "chars": [
+    "NISHA",
+    "LASKAR"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 14,
+   "scene": "Extreme close-up of a woman's hand taking gold bangles from another woman's open palm.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 15,
+   "scene": "Still life with no people: a closed wooden door of a house at night with a thin line of light under it.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "still"
+  },
+  {
+   "n": 16,
+   "scene": "Agra railway police office platform in the morning, policemen standing around a red suitcase.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "warm natural daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 17,
+   "scene": "Still life with no people: a red suitcase on a steel table in a bare police room, harsh single lamp.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "still"
+  },
+  {
+   "n": 18,
+   "scene": "Still life with no people: a plastic carry bag of a clothes shop pulled out of a suitcase, blank logo area, spotlight.",
+   "chars": [],
+   "mood": "high contrast, one strong red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 19,
+   "scene": "Agra railway police officer in khaki speaking on an old telephone at a desk, a map on the wall behind.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 20,
+   "scene": "YUSUF standing at a police station counter in Tamil Nadu speaking to a constable, worried, seen from the side.",
+   "chars": [
+    "YUSUF"
+   ],
+   "mood": "high contrast, one strong red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 21,
+   "scene": "Tamil Nadu police inspector reading a case file at a desk at night, one lamp, seen from the side.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 22,
+   "scene": "Still life with no people: an investigation wall board with a photo of a red suitcase and red strings between papers, no readable text.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "still"
+  },
+  {
+   "n": 23,
+   "scene": "Chennai Central railway station red heritage building at dusk, wide establishing view, crowds, no text.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 24,
+   "scene": "Tamil Nadu policemen in a dark control room watching many CCTV monitors, seen from behind.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 25,
+   "scene": "CCTV-style grainy greenish top-down frame of a railway platform at night, a man and a woman pulling a red trolley suitcase, no text.",
+   "chars": [
+    "LASKAR",
+    "BHAGABATI"
+   ],
+   "mood": "high contrast, one strong red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 26,
+   "scene": "Long passenger train pulling out of a Chennai platform at night, red tail lights, motion blur.",
+   "chars": [],
+   "mood": "red and orange tones, sense of motion",
+   "shot": "wide"
+  },
+  {
+   "n": 27,
+   "scene": "LASKAR and BHAGABATI walking on a station foot-over-bridge at night, seen from behind, hurrying.",
+   "chars": [
+    "LASKAR",
+    "BHAGABATI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 28,
+   "scene": "LASKAR and BHAGABATI seated in a suburban local train at night, a suitcase between them, faces turned away.",
+   "chars": [
+    "LASKAR",
+    "BHAGABATI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 29,
+   "scene": "Small suburban railway platform at night, an auto-rickshaw waiting under a yellow lamp, no people clear.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 30,
+   "scene": "Top-down hand-drawn city street map with a glowing route line drawn through lanes, small camera icons, no text.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 31,
+   "scene": "Policeman knocking at a house door in a narrow lane, neighbours peeking from windows.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 32,
+   "scene": "The house beside the green-domed mosque at dusk, policemen approaching, long shadows.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 33,
+   "scene": "Still life with no people: a heavy padlock on a wooden door, tight shot, single light.",
+   "chars": [],
+   "mood": "high contrast, one strong red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 34,
+   "scene": "Still life with no people: a very large steel biryani vessel with a lid on a bare kitchen floor, dim light, dramatic shadows.",
+   "chars": [],
+   "mood": "high contrast, one strong red accent",
+   "shot": "still"
+  },
+  {
+   "n": 35,
+   "scene": "Forensic laboratory bench with test tubes and a DNA gel plate under cold blue light, nobody in frame.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 36,
+   "scene": "LASKAR and BHAGABATI hurriedly packing bags in a dim room at night, seen from behind.",
+   "chars": [
+    "LASKAR",
+    "BHAGABATI"
+   ],
+   "mood": "red and orange tones, sense of motion",
+   "shot": "medium"
+  },
+  {
+   "n": 37,
+   "scene": "Still life with no people: a dark switched-off mobile phone on a bed beside a SIM card.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 38,
+   "scene": "Police officer pinning a blank notice with two blurred photographs on a board, seen from low angle.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 39,
+   "scene": "Silhouettes of a man and a woman walking on a foggy country road at dawn, mysterious, wide.",
+   "chars": [
+    "LASKAR",
+    "BHAGABATI"
+   ],
+   "mood": "high contrast, one strong red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 40,
+   "scene": "Dramatic top-down map of India, a red glowing dot in the far north-east hills, rest of the map dark, no text.",
+   "chars": [],
+   "mood": "red and orange tones, sense of motion",
+   "shot": "top-down"
+  },
+  {
+   "n": 41,
+   "scene": "Plain-clothes and uniformed policemen in a briefing room around a wall map, seen from behind.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, sense of motion",
+   "shot": "medium"
+  },
+  {
+   "n": 42,
+   "scene": "A mobile phone tower at dusk with glowing signal rings, low angle.",
+   "chars": [],
+   "mood": "red and orange tones, sense of motion",
+   "shot": "low-angle"
+  },
+  {
+   "n": 43,
+   "scene": "Tired policemen sitting at a train window at night, rain on glass, long journey.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, sense of motion",
+   "shot": "medium"
+  },
+  {
+   "n": 44,
+   "scene": "Green hills of Manipur with two police jeeps on a narrow misty road at early morning, wide.",
+   "chars": [],
+   "mood": "red and orange tones, sense of motion",
+   "shot": "wide"
+  },
+  {
+   "n": 45,
+   "scene": "Policemen holding LASKAR by the arms from behind, hands cuffed in front, golden morning light, face turned away.",
+   "chars": [
+    "LASKAR",
+    "COP"
+   ],
+   "mood": "warm golden light",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 46,
+   "scene": "Inside an aircraft cabin at night, two policemen with two handcuffed people seated, faces turned away.",
+   "chars": [],
+   "mood": "warm golden light",
+   "shot": "medium"
+  },
+  {
+   "n": 47,
+   "scene": "Tambaram police station building at night with a police jeep arriving, headlights, wide.",
+   "chars": [],
+   "mood": "warm golden light",
+   "shot": "wide"
+  },
+  {
+   "n": 48,
+   "scene": "Interrogation room, a police officer sitting across a table from LASKAR who is seen from behind, one lamp.",
+   "chars": [
+    "COP",
+    "LASKAR"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 49,
+   "scene": "Still life with no people: bundles of cash, a blank passbook and gold bangles on a cloth.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "still"
+  },
+  {
+   "n": 50,
+   "scene": "Still life with no people: two long kitchen knives on a wooden board in dim light, clean.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 51,
+   "scene": "A dark bedroom in blue night light, a sleeping figure under a blanket, the door slightly open with a long shadow in the doorway.",
+   "chars": [],
+   "mood": "high contrast, one strong red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 52,
+   "scene": "Still life with no people: a red trolley suitcase and large plastic bags in a dark room corner.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "still"
+  },
+  {
+   "n": 53,
+   "scene": "Extreme close-up of the wheels of a red trolley suitcase rolling on a station platform at night.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 54,
+   "scene": "A face lit by the blue glow of a phone screen in the dark, seen from behind the shoulder, no readable screen.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 55,
+   "scene": "Still life with no people: scales of justice casting a long shadow on a wall.",
+   "chars": [],
+   "mood": "warm natural daylight",
+   "shot": "still"
+  },
+  {
+   "n": 56,
+   "scene": "Chengalpattu court building exterior in daylight, steps and a gate, a few people, wide.",
+   "chars": [],
+   "mood": "warm natural daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 57,
+   "scene": "Police with the two handcuffed accused, faces turned away, at the doorway of the house, a crowd behind a barricade.",
+   "chars": [
+    "COP",
+    "LASKAR",
+    "BHAGABATI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 58,
+   "scene": "Still life with no people: a red suitcase sealed in a transparent evidence cover on a steel table, spotlight.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "still"
+  },
+  {
+   "n": 59,
+   "scene": "Line of policemen searching dry scrub land near a canal in grey light.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 60,
+   "scene": "Chennai city at night with a train crossing a bridge, reflections on wet road, reflective mood.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 61,
+   "scene": "Still life with no people: the plastic carry bag of a clothes shop, blank logo area, a single spotlight.",
+   "chars": [],
+   "mood": "high contrast, one strong red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 62,
+   "scene": "Many CCTV camera lenses on a wall, reflections in the glass, cold light.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 63,
+   "scene": "An old 1950s steam train at night with a trunk box on the platform, sepia tone.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 64,
+   "scene": "Calm sunrise over railway tracks, warm golden light, hopeful mood.",
+   "chars": [],
+   "mood": "warm golden light",
+   "shot": "wide"
+  }
+ ]
+}

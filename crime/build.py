@@ -99,17 +99,62 @@ for k, (num, name, text) in enumerate(secs):
     clean = f"{WORK}/v{num}.wav"; clicks += declick(start[num][3], clean)
     ins += ["-i", clean]; parts.append(f"[{k}]aresample=44100,apad=pad_dur={GAP}[a{k}]")
 n = len(secs)
+
+# ---- music: one track per mood (crime-narration-sound-design skill). plan.json "music": [{"sec","cue","track":1-5,"from":seconds,"vol":1.0}], tracks in crime/assets/bgm/<N>_*.mp3.
+# Each part is normalised to the same loudness, cut at its start second, looped if short, and the parts are joined with 2.5 s crossfades.
+import glob
+XF, TL = 2.5, TOTAL + 1.5
+bgm_in = BGM; bgm_loop = True
+if plan.get("music"):
+    ms = sorted(((when(m["sec"], m.get("cue")), m) for m in plan["music"]), key=lambda x: x[0]); ms[0] = (0.0, ms[0][1])
+    segs = []
+    for k, (t0, m) in enumerate(ms):
+        t1 = ms[k + 1][0] if k + 1 < len(ms) else TL
+        d = t1 - t0 + (XF if k + 1 < len(ms) else 0); f = f"{WORK}/m{k}.wav"
+        src = glob.glob(f"crime/assets/bgm/{m['track']}_*.mp3")[0]
+        run("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", str(m.get("from", 0)), "-i", src, "-t", f"{d:.2f}", "-af",
+            f"loudnorm=I=-14:TP=-2:LRA=20,volume={m.get('vol', 1.0)},aresample=44100,aformat=channel_layouts=stereo", f, )
+        segs.append(f)
+    if len(segs) == 1: os.replace(segs[0], f"{WORK}/music.wav")
+    else:
+        fcm, last = [], "0"
+        for k in range(1, len(segs)):
+            fcm.append(f"[{last}][{k}]acrossfade=d={XF}:c1=tri:c2=tri[x{k}]"); last = f"x{k}"
+        run("ffmpeg", "-v", "error", "-y", *sum([["-i", f] for f in segs], []), "-filter_complex", ";".join(fcm), "-map", f"[{last}]", f"{WORK}/music.wav")
+    bgm_in = f"{WORK}/music.wav"; bgm_loop = False
+    print("music parts:", [(round(t0), m["track"], m.get("from", 0)) for t0, m in ms])
+# near-silence dips before a twist: plan.json "dips": [{"sec","cue","for"}]
+dipx = ""
+for g in plan.get("dips", []):
+    a = when(g["sec"], g.get("cue")) + g.get("delay", 0); b = a + g.get("for", 2.0)
+    dipx += f",volume='1-0.95*clip(min((t-{a:.2f})/0.5,({b:.2f}-t)/0.5),0,1)':eval=frame"
+# sound effects: plan.json "sfx": [{"sec","cue","clip","vol","delay"}]; the pop of the LIKE/SUBSCRIBE buttons is added automatically
+sfx = [(when(x["sec"], x.get("cue")) + x.get("delay", 0), x["clip"], x.get("vol", 0.7)) for x in plan.get("sfx", [])]
+if plan.get("button_pop", True):
+    for b in plan.get("buttons", []):
+        if b.get("clip") != "both": sfx.append((when(b["sec"], b.get("cue")) + 0.3, "pop", 0.55))
+sfx = [x for x in sfx if os.path.exists(f"assets/sfx/{x[1]}.wav")]
+sin, sparts = [], []
+for k, (t0, clip, vol) in enumerate(sfx):
+    sin += ["-i", f"assets/sfx/{clip}.wav"]; ms_ = int(t0 * 1000)
+    sparts.append(f"[{n + 1 + k}]aresample=44100,aformat=channel_layouts=mono,volume={vol},adelay={ms_},apad[s{k}]")
+mus = f"[{n}]" + ("aloop=loop=-1:size=2e9," if bgm_loop else "") + "aresample=44100"
+def finish(base):      # mix the sound effects (not ducked) over the voice + music
+    if not sfx: return base.replace("[vm]", "[out]")
+    return base + ";" + ";".join(sparts) + ";[vm]" + "".join(f"[s{k}]" for k in range(len(sfx))) + f"amix=inputs={len(sfx) + 1}:duration=first:normalize=0:dropout_transition=0,alimiter=limit=0.94:level=false[out]"
 if os.environ.get("RJ_VOICE", "1") != "0":
     # RJ-style studio voice (bass/presence/air EQ, de-esser, compressor, loudness) + radio ducking: the BGM dips while the
     # narrator speaks and comes back up in the pauses (crime/rj_voice.py). RJ_VOICE=0 brings back the old plain mix.
     sys.path.insert(0, "crime"); import rj_voice
     fc = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1,{rj_voice.chain(os.environ.get('RJ_PRESET', 'male'))},asplit=2[v][sc];" \
-         f"[{n}]aloop=loop=-1:size=2e9,aresample=44100,volume={plan.get('bgm_volume', 0.07) * 1.6:.3f},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];" \
-         f"[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350:makeup=1[md];[v][md]amix=inputs=2:duration=first:normalize=0[out]"
+         f"{mus},volume={plan.get('bgm_volume', 0.07) * 1.6:.3f}{dipx},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];" \
+         f"[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350:makeup=1[md];[v][md]amix=inputs=2:duration=first:normalize=0[vm]"
 else:
     fc = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1,highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=9[v];" \
-         f"[{n}]aloop=loop=-1:size=2e9,aresample=44100,volume={plan.get('bgm_volume', 0.07)},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];[v][m]amix=inputs=2:duration=first:normalize=0[out]"
-run("ffmpeg", "-v", "error", "-y", *ins, "-i", BGM, "-filter_complex", fc, "-map", "[out]", "-t", f"{TOTAL + 1.5:.2f}", "-ar", "44100", f"{WORK}/sound.wav")
+         f"{mus},volume={plan.get('bgm_volume', 0.07)}{dipx},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];[v][m]amix=inputs=2:duration=first:normalize=0[vm]"
+fc = finish(fc)
+run("ffmpeg", "-v", "error", "-y", *ins, "-i", bgm_in, *sin, "-filter_complex", fc, "-map", "[out]", "-t", f"{TOTAL + 1.5:.2f}", "-ar", "44100", f"{WORK}/sound.wav")
+print(f"sound effects placed: {len(sfx)}")
 
 # ---- the video
 run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{WORK}/pics.txt", "-i", f"{WORK}/sound.wav",

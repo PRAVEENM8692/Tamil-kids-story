@@ -46,6 +46,17 @@ STYLE_OF = {   # owner 2026-11-28: livelier, expressive storytelling (like a Tam
     "court": "Serious, weighty and measured, emphasise the verdict words.",
     "ending": "Reflective, warm, then friendly and upbeat for the call to subscribe."}
 CUR_STYLE = [""]
+MOODS = {}      # crime/<case>/moods.json (crime-narration-sound-design skill): per section {"style": delivery note, "tags": {"line start": "[audio tag]"}}
+STYLE_FIELD = [os.environ.get("STYLE_FIELD", "1") != "0"]      # the delivery note goes in systemInstruction, never into the spoken text
+_mp = os.path.join(os.path.dirname(SCRIPT), "moods.json")
+if os.path.exists(_mp): MOODS = json.load(open(_mp, encoding="utf-8")); print("moods.json loaded:", list(MOODS))
+
+def tag_text(text, name):
+    """Put the section's audio tags ([whispers], [short pause] ...) in front of the lines they belong to."""
+    for start, tg in (MOODS.get(name.split("_")[0].lower(), {}).get("tags") or {}).items():
+        if start in text: text = text.replace(start, tg + " " + start, 1)
+        else: print(f"  tag line not found: {start[:20]}")
+    return text
 
 def tts(text):
     # 2026-11-28: the English style line was sometimes READ ALOUD by Gemini (English heard in the video). Never put English in the spoken text.
@@ -54,9 +65,12 @@ def tts(text):
     last = ""
     for n in range(8):
         model = MODELS[0] if n < 3 else MODELS[n % len(MODELS)]     # stay on one model so the voice sounds the same; others only as a fallback
-        r = requests.post(f"{API}/models/{model}:generateContent", headers={"x-goog-api-key": KEY}, timeout=240, json={
-            "contents": [{"parts": [{"text": text}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}})
+        body = {"contents": [{"parts": [{"text": text}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
+        if EXPRESSIVE and STYLE_FIELD[0] and CUR_STYLE[0]: body["systemInstruction"] = {"parts": [{"text": CUR_STYLE[0]}]}
+        r = requests.post(f"{API}/models/{model}:generateContent", headers={"x-goog-api-key": KEY}, timeout=240, json=body)
+        if r.status_code == 400 and "systemInstruction" in body and ("instruction" in r.text.lower() or "developer" in r.text.lower()):
+            print("this model does not accept a separate style field; going on without it"); STYLE_FIELD[0] = False; continue
         if r.status_code < 400:
             try:
                 pcm = pcm_of(base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]))
@@ -97,7 +111,8 @@ durs, files = {}, []
 for num, name, text in secs:
     if only and num not in only: continue
     pcm = b""
-    CUR_STYLE[0] = STYLE_OF.get(name.split("_")[0].lower(), "")
+    CUR_STYLE[0] = (MOODS.get(name.split("_")[0].lower(), {}).get("style")) or STYLE_OF.get(name.split("_")[0].lower(), "")
+    if EXPRESSIVE: text = tag_text(text, name)
     if NARRATOR == "myvoice":
         CUR_MOOD[0] = MOOD_OF.get(name.split("_")[0].lower(), "calm"); print(f"{num} {name}: mood {CUR_MOOD[0]}")
     for p in pieces(text):
