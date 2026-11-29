@@ -92,7 +92,7 @@ def spoken_check(mp3, name):
         try:
             r = requests.post(f"{API}/models/{model}:generateContent", headers={"x-goog-api-key": KEY}, timeout=240, json={"contents": [{"parts": [
                 {"inlineData": {"mimeType": "audio/mpeg", "data": b}},
-                {"text": "Transcribe this Tamil narration word for word in Tamil script. Then add a last line starting with ENGLISH: listing every English word, "
+                {"text": "Transcribe this Tamil narration word for word in Tamil script. Then add a last line starting with ENGLISH: listing only words spoken in a real English accent or as English (NOT Tamil words borrowed from English and pronounced the Tamil way, like station, police, August), "
                          "and every word like whisper, pause, slow, curious, tense, excited, sad, shocked that is spoken aloud as an instruction (not part of the story). If none, write ENGLISH: NONE."}]}]})
             t = r.json()["candidates"][0]["content"]["parts"][0]["text"]
             print(f"  CHECK {name} ({model}): {t[-700:]}"); return
