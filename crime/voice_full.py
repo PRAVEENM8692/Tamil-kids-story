@@ -84,6 +84,19 @@ def tts(text):
         print(f"{model}: {last}"); time.sleep((30 if "429" in last else 8) * (n + 1))
     raise SystemExit(f"Gemini voice failed: {last}")
 
+def spoken_check(mp3, name):
+    """Standing rule: no English words and no spoken audio tags in the Tamil narration. Ask Gemini to listen to the finished clip, transcribe it and
+    list any English / tag words it hears. Printed in the log (CHECK=0 switches it off). Never stops the run."""
+    try:
+        b = base64.b64encode(open(mp3, "rb").read()).decode()
+        r = requests.post(f"{API}/models/{os.environ.get('CHECK_MODEL') or 'gemini-2.5-flash'}:generateContent", headers={"x-goog-api-key": KEY}, timeout=240, json={"contents": [{"parts": [
+            {"inlineData": {"mimeType": "audio/mpeg", "data": b}},
+            {"text": "Transcribe this Tamil narration word for word in Tamil script. Then add a last line starting with ENGLISH: listing every English word, "
+                     "and every word like whisper, pause, slow, curious, tense, excited, sad, shocked that is spoken aloud as an instruction (not part of the story). If none, write ENGLISH: NONE."}]}]})
+        t = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+        print(f"  CHECK {name}: {t[-700:]}")
+    except Exception as e: print(f"  CHECK {name}: could not run ({str(e)[:100]})")
+
 NARRATOR = (os.environ.get("NARRATOR") or "myvoice").lower()
 if NARRATOR == "myvoice":
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import myvoice_tts
@@ -126,6 +139,7 @@ open("out/list.txt", "w").write("".join(f"file '{os.path.basename(f)}'\n" for f 
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "out/list.txt", "-b:a", "128k", "out/full.mp3"], check=True)
 for f in files:
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-b:a", "128k", f[:-4] + ".mp3"], check=True); os.remove(f)
+    if NARRATOR != "myvoice" and KEY and os.environ.get("CHECK", "1") != "0": spoken_check(f[:-4] + ".mp3", os.path.basename(f)[:-4])
 os.remove("out/list.txt")
 durs["total"] = round(sum(durs.values()), 1)
 json.dump(durs, open("out/durations.json", "w"), ensure_ascii=False, indent=1)
