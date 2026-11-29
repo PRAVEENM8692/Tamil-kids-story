@@ -87,15 +87,17 @@ def tts(text):
 def spoken_check(mp3, name):
     """Standing rule: no English words and no spoken audio tags in the Tamil narration. Ask Gemini to listen to the finished clip, transcribe it and
     list any English / tag words it hears. Printed in the log (CHECK=0 switches it off). Never stops the run."""
-    try:
-        b = base64.b64encode(open(mp3, "rb").read()).decode()
-        r = requests.post(f"{API}/models/{os.environ.get('CHECK_MODEL') or 'gemini-2.5-flash'}:generateContent", headers={"x-goog-api-key": KEY}, timeout=240, json={"contents": [{"parts": [
-            {"inlineData": {"mimeType": "audio/mpeg", "data": b}},
-            {"text": "Transcribe this Tamil narration word for word in Tamil script. Then add a last line starting with ENGLISH: listing every English word, "
-                     "and every word like whisper, pause, slow, curious, tense, excited, sad, shocked that is spoken aloud as an instruction (not part of the story). If none, write ENGLISH: NONE."}]}]})
-        t = r.json()["candidates"][0]["content"]["parts"][0]["text"]
-        print(f"  CHECK {name}: {t[-700:]}")
-    except Exception as e: print(f"  CHECK {name}: could not run ({str(e)[:100]})")
+    b = base64.b64encode(open(mp3, "rb").read()).decode(); last = ""
+    for model in [m for m in (os.environ.get("CHECK_MODEL"), "gemini-2.5-flash", "gemini-2.0-flash", "gemini-3.8-flash", "gemini-3.1-flash-preview") if m]:
+        try:
+            r = requests.post(f"{API}/models/{model}:generateContent", headers={"x-goog-api-key": KEY}, timeout=240, json={"contents": [{"parts": [
+                {"inlineData": {"mimeType": "audio/mpeg", "data": b}},
+                {"text": "Transcribe this Tamil narration word for word in Tamil script. Then add a last line starting with ENGLISH: listing every English word, "
+                         "and every word like whisper, pause, slow, curious, tense, excited, sad, shocked that is spoken aloud as an instruction (not part of the story). If none, write ENGLISH: NONE."}]}]})
+            t = r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            print(f"  CHECK {name} ({model}): {t[-700:]}"); return
+        except Exception as e: last = f"{model}: {str(e)[:60]} {r.text[:160] if 'r' in dir() else ''}"
+    print(f"  CHECK {name}: could not run ({last})")
 
 NARRATOR = (os.environ.get("NARRATOR") or "myvoice").lower()
 if NARRATOR == "myvoice":
