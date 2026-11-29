@@ -54,7 +54,8 @@ if os.path.exists(_mp): MOODS = json.load(open(_mp, encoding="utf-8")); print("m
 def tag_text(text, name):
     """Put the section's audio tags ([whispers], [short pause] ...) in front of the lines they belong to."""
     for start, tg in (MOODS.get(name.split("_")[0].lower(), {}).get("tags") or {}).items():
-        if start in text: text = text.replace(start, tg + " " + start, 1)
+        tg = tg.replace("[short pause]", "...").replace("  ", " ").strip()      # "[short pause]" was sometimes read aloud: use a written pause instead
+        if start in text: text = text.replace(start, (tg + " " if tg != "..." else "... ") + start, 1)
         else: print(f"  tag line not found: {start[:20]}")
     return text
 
@@ -99,6 +100,26 @@ def spoken_check(mp3, name):
         except Exception as e: last = f"{model}: {str(e)[:60]} {r.text[:160] if 'r' in dir() else ''}"
     print(f"  CHECK {name}: could not run ({last})")
 
+BAD = re.compile(r"short pause|\bpause\b|whisper|\bslow\b|curious|\btense\b|excited|anxious|shocked|amused|confident|laughs|ஷார்ட்|பாஸ்|விஸ்பர்|ஸ்லோ|கியூரியஸ்", re.I)
+def listen_ok(pcm, text):
+    """Listen back to ONE finished clip (before it is kept): Gemini transcribes it; the clip is rejected when an audio tag / English
+    instruction word was spoken, or when clearly more words were spoken than the script has (a repeated or invented line). Returns (ok, why)."""
+    try:
+        mp3 = subprocess.run(["ffmpeg", "-v", "error", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", "-", "-f", "mp3", "-b:a", "64k", "-"], input=pcm, capture_output=True, check=True).stdout
+        b = base64.b64encode(mp3).decode(); last = ""
+        for model in [m for m in (os.environ.get("CHECK_MODEL"), "gemini-3.8-flash", "gemini-2.5-flash") if m]:
+            r = requests.post(f"{API}/models/{model}:generateContent", headers={"x-goog-api-key": KEY}, timeout=240, json={"contents": [{"parts": [
+                {"inlineData": {"mimeType": "audio/mpeg", "data": b}},
+                {"text": "Transcribe exactly what is spoken in this audio, word for word, in the script it is spoken in. Do not correct, shorten or add anything. Output only the transcript."}]}]})
+            try: t = r.json()["candidates"][0]["content"]["parts"][0]["text"]; break
+            except Exception: last = r.text[:100]; t = None
+        if t is None: return True, "check unavailable"
+        want = len(re.sub(r"\[[^\]]*\]", "", text).split()); got = len(t.split())
+        if BAD.search(t): return False, "tag/instruction word spoken: " + (BAD.search(t).group(0))
+        if got > want * 1.25 + 4: return False, f"extra words spoken ({got} heard, {want} in script)"
+        return True, ""
+    except Exception as e: return True, f"check error {str(e)[:60]}"
+
 NARRATOR = (os.environ.get("NARRATOR") or "myvoice").lower()
 if NARRATOR == "myvoice":
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import myvoice_tts
@@ -131,7 +152,14 @@ for num, name, text in secs:
     if NARRATOR == "myvoice":
         CUR_MOOD[0] = MOOD_OF.get(name.split("_")[0].lower(), "calm"); print(f"{num} {name}: mood {CUR_MOOD[0]}")
     for p in pieces(text):
-        a, model = tts(p); a = clean(a); pcm += a + b"\0" * int(24000 * 2 * 0.35)      # a short breath between pieces
+        for attempt in range(4):
+            q = re.sub(r"\[[^\]]*\]\s*", "", p) if attempt == 3 else p      # last try: no audio tags at all
+            a, model = tts(q)
+            if NARRATOR == "myvoice" or not KEY or os.environ.get("CHECK", "1") == "0" or attempt == 3: break
+            ok, why = listen_ok(a, q)
+            if ok: break
+            print(f"  clip rejected ({why}); trying again ({attempt + 1})")
+        a = clean(a); pcm += a + b"\0" * int(24000 * 2 * 0.35)      # a short breath between pieces
         if NARRATOR != "myvoice": time.sleep(7)       # stay under Gemini's per-minute limit
     wav = f"out/{num}_{name}.wav"
     with wave.open(wav, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
