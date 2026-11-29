@@ -7,7 +7,7 @@ names = {"01_hook": "இன்று: சிவப்புப் பெட்�
 t, lines, keys = 0.0, [], [k for k in names]
 for i, k in enumerate(keys):
     s = t + (INTRO if i >= 1 else 0)
-    if i == 1: lines.append(f"0:{int(t + d[keys[0]]):02d} சேனல் அறிமுகம் | எபிசோட் 20".replace("0:", f"{int((t + d[keys[0]])//60)}:"))
+    if i == 1: e = d[keys[0]]; lines.append(f"{int(e // 60)}:{int(e % 60):02d} சேனல் அறிமுகம் | எபிசோட் 20")
     lines.append(f"{int(s // 60)}:{int(s % 60):02d} {names[k]}"); t += d[k] + GAP
 # chapter 0:00 must be first; the intro card line sits between hook and disclaimer
 ch = "\n".join(lines); y = json.load(open(f"{D}/youtube.json", encoding="utf-8")); y["description"] = y["description"].replace("{CHAPTERS}", ch)
