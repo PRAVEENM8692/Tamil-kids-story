@@ -133,6 +133,8 @@ sfx = [(when(x["sec"], x.get("cue")) + x.get("delay", 0), x["clip"], x.get("vol"
 if plan.get("button_pop", True):
     for b in plan.get("buttons", []):
         if b.get("clip") != "both": sfx.append((when(b["sec"], b.get("cue")) + 0.3, "pop", 0.55))
+# SFX are OFF by default (he asked on 2026-11-29: no sound effects for now, to revisit later); set CRIME_SFX=1 to bring them back
+if os.environ.get("CRIME_SFX") != "1": sfx = []
 sfx = [x for x in sfx if os.path.exists(f"assets/sfx/{x[1]}.wav")]
 sin, sparts = [], []
 for k, (t0, clip, vol) in enumerate(sfx):
