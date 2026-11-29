@@ -1,0 +1,506 @@
+{
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Madurai countryside village street, a small tiled house at midday, quiet, no text on signs.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "Santhosh walking out of a Tamil Nadu police station gate after signing a register, paper in hand.",
+   "chars": [
+    "SANTHOSH"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 3,
+   "scene": "The wooden front door of a small house seen from inside, bulging as shadows push against it.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 4,
+   "scene": "Still life: a tree stump, a house key and a rolled legal paper on a table.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 5,
+   "scene": "Rows of police vans leaving a station at dusk, headlights on.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 6,
+   "scene": "Still life with no people: a closed court file with a red ribbon on a wooden desk.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 7,
+   "scene": "A Tamil Nadu police officer at a press table with notes, seen from the side.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 8,
+   "scene": "A scale of justice in shadow beside a closed case folder.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 9,
+   "scene": "A hand holding a pencil sketch of a village scene, abstract.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "top-down"
+  },
+  {
+   "n": 10,
+   "scene": "A narrator-style night desk with a lamp, map of Tamil Nadu pinned on the wall.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 11,
+   "scene": "Paravai village near Madurai: lanes, coconut trees, a small temple gopuram far away, afternoon.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 12,
+   "scene": "Santhosh driving a small white mini van on a village road, smiling slightly.",
+   "chars": [
+    "SANTHOSH"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 13,
+   "scene": "Santhosh and Tharani standing together in a wedding-day garland, two years ago, soft light.",
+   "chars": [
+    "SANTHOSH",
+    "THARANI"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 14,
+   "scene": "Tharani holding her baby son by a window, worried look, the street outside blurred.",
+   "chars": [
+    "THARANI"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 15,
+   "scene": "Senthilkumar standing in front of a modest house in Paravai, thinking.",
+   "chars": [
+    "SENTHIL"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 16,
+   "scene": "Senthilkumar sitting in a small lawyer's office next to a rice mill sack, files stacked.",
+   "chars": [
+    "SENTHIL"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 17,
+   "scene": "A bare plot of land near Madurai Chinthamani with an old house and a big tree in front, midday.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 18,
+   "scene": "A Tamil Nadu court building exterior with stone steps, old files carried by a clerk.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 19,
+   "scene": "Two groups of relatives glaring at each other across a village lane, tension.",
+   "chars": [
+    "SENTHIL",
+    "SIVAKUMAR",
+    "GANESH"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 20,
+   "scene": "Men with axes cutting down a large tree in front of a house, branches falling.",
+   "chars": [
+    "SIVAKUMAR",
+    "GANESH"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 21,
+   "scene": "A fallen tree trunk lying across a lane, a cut stump close-up.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 22,
+   "scene": "Santhosh stepping between Sivakumar and Senthilkumar, shouting, hands raised.",
+   "chars": [
+    "SANTHOSH",
+    "SIVAKUMAR",
+    "SENTHIL"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 23,
+   "scene": "A Tamil Nadu police station front with a constable writing a complaint register.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 24,
+   "scene": "Santhosh stepping out through a jail gate, bail paper in hand, tired.",
+   "chars": [
+    "SANTHOSH"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 25,
+   "scene": "Santhosh signing a register at a police station desk, a constable watching.",
+   "chars": [
+    "SANTHOSH",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 26,
+   "scene": "Senthilkumar at a table showing a property paper to his daughter Tharani, her baby on her lap.",
+   "chars": [
+    "SENTHIL",
+    "THARANI"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 27,
+   "scene": "Sivakumar and Ganeshkumar hearing the news in a dim room, jaws clenched.",
+   "chars": [
+    "SIVAKUMAR",
+    "GANESH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 28,
+   "scene": "Shadowy figures whispering in a dark lane at night, one pointing toward a house.",
+   "chars": [
+    "SIVAKUMAR",
+    "GANESH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 29,
+   "scene": "A small house lit from within at dusk, with a long shadow stretching toward its door.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 30,
+   "scene": "A question mark formed by a phone and a police complaint paper on a desk, no text.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 31,
+   "scene": "Santhosh walking home down the Paravai lane in afternoon sun, hands in pockets.",
+   "chars": [
+    "SANTHOSH"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 32,
+   "scene": "Santhosh inside his house calmly sitting on a plastic chair, the front door behind him.",
+   "chars": [
+    "SANTHOSH"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 33,
+   "scene": "The door crashing open, gang silhouettes bursting in with blades, Santhosh turning to run.",
+   "chars": [
+    "SANTHOSH",
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 34,
+   "scene": "An empty room with an overturned cradle and a toy on the floor, dim light.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "top-down"
+  },
+  {
+   "n": 35,
+   "scene": "Police officers arriving at the house in the evening, red light on the walls, crowd gathering.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 36,
+   "scene": "The district Superintendent of Police inspecting the house entrance, looking at the broken door.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 37,
+   "scene": "Tharani sitting with a police officer taking her written complaint, tears in her eyes.",
+   "chars": [
+    "THARANI",
+    "COP"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 38,
+   "scene": "Police officer pinning photos and a family tree on a board at night, one lamp.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 39,
+   "scene": "Close-up of a board: a tree sketch, a house sketch and a court paper joined with red thread.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 40,
+   "scene": "A station file labelled with blank text listing two groups of names, magnifying glass over it.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 41,
+   "scene": "Police jeep stopping at dawn in a village lane, officers stepping out.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 42,
+   "scene": "Three men being led by police constables, hands folded in front, faces down.",
+   "chars": [
+    "GANESH",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 43,
+   "scene": "Pencil-board diagram: three young men's silhouettes marked as instigators, no faces.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 44,
+   "scene": "Two brothers' silhouettes side by side in a dim lane, father figure behind them.",
+   "chars": [
+    "GANESH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 45,
+   "scene": "Four empty chairs in a police interrogation room, lamp swinging.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 46,
+   "scene": "Two outsider young men from another village arriving by bike on a night road.",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 47,
+   "scene": "Police officer circling the word 'outsiders' idea on a map of Madurai villages, no text.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 48,
+   "scene": "Seven men sitting in a line at a police station floor, heads down, constables standing.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 49,
+   "scene": "Sivakumar being brought in handcuffed between two policemen, sullen.",
+   "chars": [
+    "SIVAKUMAR",
+    "COP"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 50,
+   "scene": "A map of Madurai district with four villages lit up by red pins, no readable text.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 51,
+   "scene": "Question mark floating above four men's silhouettes from different directions, converging on a house.",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "high contrast, single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 52,
+   "scene": "A locked old diary and a phone on a table, mystery.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 53,
+   "scene": "Ten prison cell doors in a row in a corridor, one light flickering.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 54,
+   "scene": "A courthouse door closing at dusk, part one ends.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 55,
+   "scene": "Police officers studying a whiteboard with a plan sketch and phone records, thinking.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 56,
+   "scene": "The Panaiyur plot of land at sunset, a lone stump in front of the house.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 57,
+   "scene": "Tharani and her baby son at the door of their house, looking out at an empty street.",
+   "chars": [
+    "THARANI"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 58,
+   "scene": "A single stump, a house key and a tiny baby shoe in a row, soft light.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 59,
+   "scene": "A viewer's hands holding a phone with a comment box, blurred background.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 60,
+   "scene": "Warm closing shot of the Tamil Nadu village at dusk, lamps glowing in houses.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "wide"
+  }
+ ]
+}

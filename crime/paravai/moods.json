@@ -1,0 +1,72 @@
+{
+ "hook": {
+  "mood": "suspense",
+  "style": "Audio profile: a night-time radio crime-show storyteller. Deep, gripping, close to the microphone. Slow and hushed, a sharp pause before the shocking line, then urgent. Speak Tamil naturally.",
+  "tags": {
+   "பிற்பகல்ல, அவரோட": "[short pause] [tense]",
+   "மூணு நாள்ல": "[short pause] [curious]"
+  }
+ },
+ "disclaimer": {
+  "mood": "calm",
+  "style": "Calm, clear and serious, like a responsible news reader. Even pace.",
+  "tags": {}
+ },
+ "intro": {
+  "mood": "calm background",
+  "style": "Warm, engaging storytelling voice with natural variety; slightly softer on the family details.",
+  "tags": {}
+ },
+ "dispute": {
+  "mood": "interesting fact",
+  "style": "Curious and building, like unfolding a family feud. Emphasise the tree and the court case.",
+  "tags": {
+   "ஒரு மரம். அதுதான்": "[short pause] [slow]"
+  }
+ },
+ "threat": {
+  "mood": "suspense",
+  "style": "Suspenseful and hushed, slow, rising tension; the threat line low and cold.",
+  "tags": {
+   "போலீஸ் விசாரணைப்படி": "[slow] [tense]",
+   "ஒரு வீடு. ஒரு மிரட்டல்.": "[short pause] [slow]"
+  }
+ },
+ "killing": {
+  "mood": "thrill",
+  "style": "Tense and fast at the break-in, then very slow and sad at the end.",
+  "tags": {
+   "வீட்டுக்குள்ள சந்தோஷ்": "[short pause] [whispers]",
+   "தப்பிக்கப் பார்த்தாரு.": "[fast] [tense]",
+   "இந்த நேரத்துல அவரோட": "[sad] [slow]"
+  }
+ },
+ "police": {
+  "mood": "interesting fact / investigation",
+  "style": "Curious, sharp and building as the police follow the trail.",
+  "tags": {
+   "இங்கதான் ஒரு முக்கியமான": "[short pause] [curious]"
+  }
+ },
+ "firstarrests": {
+  "mood": "arrest",
+  "style": "Confident, brisk, crisp; slow down on the mystery of the outsiders.",
+  "tags": {
+   "அந்த நேரத்துல நாலு": "[short pause] [tense]"
+  }
+ },
+ "secondarrests": {
+  "mood": "arrest",
+  "style": "Brisk and confident, then thoughtful and curious on the unanswered question.",
+  "tags": {
+   "இதுதான், இந்த வழக்கோட": "[short pause] [slow]"
+  }
+ },
+ "ending": {
+  "mood": "sad / subscribe call",
+  "style": "Thoughtful and slightly sad, then warm and friendly for the closing call to action.",
+  "tags": {
+   "வீடியோ பிடிச்சிருந்தா": "[warm]"
+  }
+ }
+}
