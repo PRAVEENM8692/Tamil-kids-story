@@ -1,0 +1,86 @@
+{
+ "hook": {
+  "mood": "suspense",
+  "style": "Audio profile: a night-time radio crime-show storyteller. Deep, gripping, close to the microphone. Slow and hushed, a pause before the shocking line, then steady. Speak Tamil naturally.",
+  "tags": {
+   "அடுத்த நாள் காலையில": "[short pause] [slow]",
+   "ஆனா அதுக்கு இடையில": "[short pause] [tense]"
+  }
+ },
+ "disclaimer": {
+  "mood": "calm",
+  "style": "Calm, clear and serious, gentle and respectful, like a responsible news reader.",
+  "tags": {}
+ },
+ "intro": {
+  "mood": "calm background",
+  "style": "Warm storytelling voice; slow and soft on the family details, a darker tone on the last line.",
+  "tags": {
+   "அந்தத் தெரிஞ்ச முகங்கள்ல": "[short pause] [slow]"
+  }
+ },
+ "missing": {
+  "mood": "suspense",
+  "style": "Tense, hushed, rising worry; the time lines slow and heavy.",
+  "tags": {
+   "நேரம் போச்சு.": "[slow]",
+   "இங்கதான் போலீசுக்கு": "[short pause] [tense]"
+  }
+ },
+ "body": {
+  "mood": "sad",
+  "style": "Heavy and sad, low, slow, then firm and tense at the road blockade.",
+  "tags": {
+   "அடுத்த நாள்": "[sad] [slow]",
+   "கோரிக்கை ஒண்ணுதான்.": "[short pause] [firm]"
+  }
+ },
+ "camera": {
+  "mood": "interesting fact / investigation",
+  "style": "Curious, sharp and building as the police follow the trail; a short pause before the reveal.",
+  "tags": {
+   "இங்கதான் வழக்கோட": "[short pause] [curious]",
+   "கண்ணுக்குத் தெரிஞ்ச": "[short pause] [slow]"
+  }
+ },
+ "arrest": {
+  "mood": "arrest",
+  "style": "Confident and brisk; fast and tense at the escape attempt.",
+  "tags": {
+   "அங்க அவர்": "[fast] [tense]"
+  }
+ },
+ "confession": {
+  "mood": "twist",
+  "style": "Slow, quiet, low and grave. No dramatic excess, a heavy human tone; a long pause before the last line.",
+  "tags": {
+   "ஒரு குழந்தை, தெரிஞ்ச": "[short pause] [sad] [slow]"
+  }
+ },
+ "prison": {
+  "mood": "thrill",
+  "style": "Brisk and tense, a little faster.",
+  "tags": {}
+ },
+ "chargesheet": {
+  "mood": "interesting fact",
+  "style": "Curious and impressed, crisp, building to the numbers.",
+  "tags": {
+   "எண்ணூற்றுப்": "[short pause] [confident]"
+  }
+ },
+ "verdict": {
+  "mood": "arrest / triumph",
+  "style": "Measured and serious, then firm at the verdict line.",
+  "tags": {
+   "நவம்பர் இருபத்தேழு.": "[short pause] [firm]"
+  }
+ },
+ "ending": {
+  "mood": "sad / subscribe call",
+  "style": "Thoughtful and grave, then warm and friendly for the closing call to action.",
+  "tags": {
+   "வீடியோ பிடிச்சிருந்தா": "[warm]"
+  }
+ }
+}

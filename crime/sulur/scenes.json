@@ -1,0 +1,558 @@
+{
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Kannampalayam village near Sulur, coconut groves and a lake bund at evening, calm and quiet, no text on signs.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "A ten-year-old schoolgirl playing with a ball outside her small tiled house at five in the evening, golden light.",
+   "chars": [
+    "GIRL"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 3,
+   "scene": "Village crowd gathered silently at dawn outside a house, stunned faces.",
+   "chars": [
+    "CROWD"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 4,
+   "scene": "A CCTV camera fixed on a shop wall in a village lane at night, red recording light glowing.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 5,
+   "scene": "Two men being led away by police constables at dawn, heads down, blurry background.",
+   "chars": [
+    "KARTHIK",
+    "MOHAN",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 6,
+   "scene": "A district court building at dusk with stone steps, closed doors.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 7,
+   "scene": "A plain dark card-like backdrop with a single candle burning, nothing else.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 8,
+   "scene": "A scale of justice and a book closed beside a candle, shadows.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 9,
+   "scene": "Dim village night street, empty, a single street lamp.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 10,
+   "scene": "A narrator-style night desk with a lamp and a map of Tamil Nadu pinned on the wall.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 11,
+   "scene": "Sulur taluk, Coimbatore: lanes, houses with tiled roofs, coconut trees, evening.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 12,
+   "scene": "A ten-year-old schoolgirl in school uniform walking home with her bag, smiling, village lane.",
+   "chars": [
+    "GIRL"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 13,
+   "scene": "A shadowy man's face half hidden among neighbours standing in a lane, ominous, face partly in shadow.",
+   "chars": [
+    "KARTHIK",
+    "CROWD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 14,
+   "scene": "Evening sky turning orange over the lane, a ball lying near a doorstep, nobody there.",
+   "chars": [
+    "GIRL"
+   ],
+   "mood": "warm gold light",
+   "shot": "wide"
+  },
+  {
+   "n": 15,
+   "scene": "Dark village lane at night, a single empty child's slipper on the ground.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 16,
+   "scene": "Worried parents and neighbours with torches searching lanes and a field at night.",
+   "chars": [
+    "PARENTS",
+    "CROWD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 17,
+   "scene": "A policewoman and constable at a station desk taking a missing-child complaint, helpline phone.",
+   "chars": [
+    "COP",
+    "PARENTS"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 18,
+   "scene": "A wall clock ticking at night inside a police station, long shadows.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 19,
+   "scene": "Morning light over a coconut grove near the lake bund, police tape fluttering, officers in the distance.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 20,
+   "scene": "Village people standing in shock with hands on their mouths near the grove edge.",
+   "chars": [
+    "CROWD"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 21,
+   "scene": "Villagers sitting on a road in front of a police station at night, torches and banners without text.",
+   "chars": [
+    "CROWD"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 22,
+   "scene": "A close-up of an angry mother's tearful face lit by torchlight, shouting.",
+   "chars": [
+    "PARENTS"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "close-up"
+  },
+  {
+   "n": 23,
+   "scene": "Police officers standing in a line before the road blockade, the crowd opposite, tension.",
+   "chars": [
+    "COP",
+    "CROWD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 24,
+   "scene": "A government hospital corridor at night, a doctor's coat and a closed folder.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 25,
+   "scene": "A police file stamped with a blue seal on a desk, a pen, legal sections drawn as lines without text.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 26,
+   "scene": "A police officer's hand pointing at a monitor showing grainy village footage, dark room.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 27,
+   "scene": "Police team in a dark room watching many CCTV screens, faces lit blue.",
+   "chars": [
+    "COP",
+    "IGP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 28,
+   "scene": "A wall map of the area with sixteen red pins on camera locations, no readable text.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 29,
+   "scene": "A grainy black-and-white CCTV frame of a man on a motorcycle with a small child sitting in front, village lane.",
+   "chars": [
+    "KARTHIK",
+    "GIRL"
+   ],
+   "mood": "high contrast, single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 30,
+   "scene": "A small roadside shop where a man hands a chocolate to a child, seen on a CCTV-style frame.",
+   "chars": [
+    "KARTHIK",
+    "GIRL"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 31,
+   "scene": "A policeman circling a man's grainy photo on a board with red marker, phone records beside it.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 32,
+   "scene": "A silhouette of the man standing among neighbours at a doorway, only the eyes visible.",
+   "chars": [
+    "KARTHIK"
+   ],
+   "mood": "high contrast, single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 33,
+   "scene": "A police jeep stopping at dawn near a construction site, officers stepping out.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 34,
+   "scene": "Karthik being arrested by constables at a construction site with bricks and cement behind.",
+   "chars": [
+    "KARTHIK",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 35,
+   "scene": "Mohan being caught by two constables in a lane, hands raised.",
+   "chars": [
+    "MOHAN",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 36,
+   "scene": "Police escorting Karthik to a crime scene reconstruction at an old compound wall, hands held.",
+   "chars": [
+    "KARTHIK",
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 37,
+   "scene": "Karthik scrambling over a compound wall, constables grabbing at him, dust flying.",
+   "chars": [
+    "KARTHIK",
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 38,
+   "scene": "A dim police interrogation room, a bare bulb, a table, a chair, one file.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 39,
+   "scene": "A hand holding out a chocolate to a child's hand at a lane corner, only hands and bag visible.",
+   "chars": [
+    "KARTHIK",
+    "GIRL"
+   ],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 40,
+   "scene": "A motorcycle parked beside a small shop at dusk, shop shutter half down.",
+   "chars": [
+    "KARTHIK",
+    "GIRL"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 41,
+   "scene": "A dark coconut grove at dusk with a motorcycle standing and long shadows, no people shown, ominous.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 42,
+   "scene": "The grove at night, wind in the trees, a small school bag on the ground, no people shown.",
+   "chars": [
+    "GIRL"
+   ],
+   "mood": "high contrast, single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 43,
+   "scene": "Coconut grove bushes at night under moonlight, bare and quiet.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "top-down"
+  },
+  {
+   "n": 44,
+   "scene": "A child's school bag and slippers in a bush at dawn, sad grey light.",
+   "chars": [
+    "GIRL"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 45,
+   "scene": "Prison corridor at night, heavy iron doors and bars.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 46,
+   "scene": "A fight among inmates in a prison yard with steel plates being swung, motion lines.",
+   "chars": [
+    "KARTHIK"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 47,
+   "scene": "Prison guards separating inmates, chaos, a shouting crowd.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 48,
+   "scene": "A police officer at a desk back at work late at night, files piled up.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 49,
+   "scene": "A calendar page with the tenth marked in red and a stack of paper beside it, no readable numbers.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "top-down"
+  },
+  {
+   "n": 50,
+   "scene": "A huge pile of paper bound as a chargesheet on a court desk, heavy, thick.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 51,
+   "scene": "A table with evidence bags, DNA tubes, mobile phones and documents arranged neatly.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 52,
+   "scene": "Sixteen CCTV monitors on one wall, each showing a lane.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 53,
+   "scene": "A clock with fast-moving hands over a pile of case files, dynamic.",
+   "chars": [],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 54,
+   "scene": "A courtroom in Coimbatore with a judge's bench, wooden panels, a witness box, calm.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 55,
+   "scene": "Sixty-eight witnesses represented by a long row of silhouettes waiting outside a court room door.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 56,
+   "scene": "The judge in black robes raising his head to announce a verdict, tense courtroom, two accused standing with heads bowed.",
+   "chars": [
+    "KARTHIK",
+    "MOHAN"
+   ],
+   "mood": "high contrast, single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 57,
+   "scene": "Court complex gate with armed police standing guard, barricades.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 58,
+   "scene": "Mohan standing in the dock shaking his head, hand raised in denial.",
+   "chars": [
+    "MOHAN"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 59,
+   "scene": "A calendar with the fourth of December circled in red, a judge's gavel beside it.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 60,
+   "scene": "A wide empty courtroom, a single beam of light on the bench.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 61,
+   "scene": "A woman's silhouette standing at a window looking at a night village.",
+   "chars": [
+    "PARENTS"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 62,
+   "scene": "Crowd of Tamil Nadu villagers at a candlelight gathering, grief and anger.",
+   "chars": [
+    "CROWD"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 63,
+   "scene": "A police station clock at night above a ringing helpline phone, the first hours.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 64,
+   "scene": "A mother holding her small daughter's hand tightly on a village street in daylight, warm light.",
+   "chars": [
+    "PARENTS",
+    "GIRL"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 65,
+   "scene": "Warm closing shot of a Tamil Nadu village at dusk, lamps glowing in houses.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "wide"
+  }
+ ]
+}
