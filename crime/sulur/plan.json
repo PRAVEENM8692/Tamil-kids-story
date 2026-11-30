@@ -4,6 +4,11 @@
   {
    "sec": "01",
    "cue": null,
+   "n": 66
+  },
+  {
+   "sec": "01",
+   "cue": "கோயம்புத்தூர்",
    "n": 1
   },
   {
@@ -328,14 +333,6 @@
   }
  ],
  "tags": [
-  {
-   "sec": "01",
-   "cue": null,
-   "text": "FOR A BETTER EXPERIENCE\\NUSE HEADPHONES",
-   "for": 4,
-   "style": "card",
-   "delay": 0
-  },
   {
    "sec": "02",
    "cue": null,

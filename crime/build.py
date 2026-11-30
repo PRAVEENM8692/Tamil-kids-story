@@ -36,7 +36,9 @@ shots = sorted(((when(p["sec"], p.get("cue")), p["n"]) for p in plan["pictures"]
 def frame(n):
     """The whole square picture in the middle of a 16:9 frame, over a blurred, darkened copy of itself."""
     out = f"{WORK}/f{n:02d}.jpg"
-    im = Image.open(f"{PICS}/{n:02d}.jpg").convert("RGB")
+    src = f"{PICS}/{n:02d}.jpg"
+    if not os.path.exists(src): src = f"{D}/extra/{n:02d}.jpg"      # extra cards (e.g. the headphone card) live next to plan.json
+    im = Image.open(src).convert("RGB")
     if im.width > im.height * 1.5:          # a 16:9 picture (FLUX.2 klein): fill the whole frame, trimming the thin light border the model draws
         m = 14; im.crop((m, m, im.width - m, im.height - m)).resize((W, H), Image.LANCZOS).save(out, quality=92); return out
     bg = im.resize((W, W)).crop((0, (W - H) // 2, W, (W - H) // 2 + H)).filter(ImageFilter.GaussianBlur(28)).point(lambda v: int(v * 0.45))
