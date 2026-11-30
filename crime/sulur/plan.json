@@ -378,13 +378,6 @@
    "vol": 1.0
   },
   {
-   "sec": "03",
-   "cue": null,
-   "track": 3,
-   "from": 15,
-   "vol": 0.8
-  },
-  {
    "sec": "04",
    "cue": null,
    "track": 2,
@@ -392,53 +385,11 @@
    "vol": 0.85
   },
   {
-   "sec": "05",
+   "sec": "10",
    "cue": null,
    "track": 3,
-   "from": 90,
+   "from": 20,
    "vol": 0.9
-  },
-  {
-   "sec": "06",
-   "cue": null,
-   "track": 1,
-   "from": 0,
-   "vol": 1.0
-  },
-  {
-   "sec": "07",
-   "cue": null,
-   "track": 4,
-   "from": 30,
-   "vol": 0.8
-  },
-  {
-   "sec": "08",
-   "cue": null,
-   "track": 3,
-   "from": 115,
-   "vol": 0.8
-  },
-  {
-   "sec": "09",
-   "cue": null,
-   "track": 2,
-   "from": 150,
-   "vol": 0.85
-  },
-  {
-   "sec": "11",
-   "cue": null,
-   "track": 4,
-   "from": 90,
-   "vol": 0.8
-  },
-  {
-   "sec": "12",
-   "cue": null,
-   "track": 3,
-   "from": 115,
-   "vol": 0.85
   }
  ],
  "dips": [
