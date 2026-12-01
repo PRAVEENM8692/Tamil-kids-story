@@ -344,33 +344,61 @@
   {
    "sec": "01",
    "cue": null,
-   "track": 3,
+   "track": 6,
    "from": 0,
    "vol": 1.0
   },
   {
-   "sec": "05",
+   "sec": "02",
    "cue": null,
-   "track": 2,
+   "track": 6,
    "from": 0,
-   "vol": 0.85
+   "vol": 0.0
   },
   {
-   "sec": "13",
+   "sec": "06",
    "cue": null,
-   "track": 3,
-   "from": 20,
-   "vol": 0.9
-  }
- ],
- "dips": [
+   "track": 6,
+   "from": 25,
+   "vol": 1.0
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "track": 6,
+   "from": 0,
+   "vol": 0.0
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "track": 6,
+   "from": 50,
+   "vol": 1.0
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "track": 6,
+   "from": 0,
+   "vol": 0.0
+  },
   {
    "sec": "10",
-   "cue": "இது அவரோட வாக்குமூலம்",
-   "delay": -1.0,
-   "for": 1.8
+   "cue": null,
+   "track": 6,
+   "from": 70,
+   "vol": 1.0
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "track": 6,
+   "from": 0,
+   "vol": 0.0
   }
  ],
+ "dips": [],
  "sfx": [],
  "buttons": [
   {
