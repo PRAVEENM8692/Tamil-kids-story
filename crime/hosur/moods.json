@@ -1,0 +1,79 @@
+{
+ "hook": {
+  "mood": "suspense",
+  "style": "Audio profile: a night-time radio crime-show storyteller. Deep, gripping, close to the microphone. Slow and hushed, a pause before the shocking line, then steady. Speak Tamil naturally.",
+  "tags": {
+   "ஆனா ஒரு நாள்": "[short pause] [slow]",
+   "சிக்கினது,": "[short pause] [tense]"
+  }
+ },
+ "disclaimer": {
+  "mood": "calm",
+  "style": "Calm, clear and serious, gentle and respectful, like a responsible news reader.",
+  "tags": {}
+ },
+ "jothi": {
+  "mood": "calm background",
+  "style": "Warm storytelling voice; slow and soft on the family details.",
+  "tags": {}
+ },
+ "route": {
+  "mood": "calm background",
+  "style": "Gentle and steady, slightly weary, a daily routine rhythm.",
+  "tags": {}
+ },
+ "hosur": {
+  "mood": "interesting fact",
+  "style": "Curious and lively, an interesting-facts tone, then darker on the last line.",
+  "tags": {}
+ },
+ "sixteen": {
+  "mood": "suspense",
+  "style": "Tense, hushed, rising worry; slow on the missed-bus lines, a short pause before he arrives.",
+  "tags": {}
+ },
+ "missing": {
+  "mood": "sad",
+  "style": "Heavy and sad, low and slow.",
+  "tags": {}
+ },
+ "police": {
+  "mood": "interesting fact / investigation",
+  "style": "Curious, sharp and building as the police follow the phone trail; a short pause before the reveal.",
+  "tags": {}
+ },
+ "question": {
+  "mood": "calm",
+  "style": "Direct and thoughtful, talking to the viewer, a pause after each question.",
+  "tags": {}
+ },
+ "confession": {
+  "mood": "twist",
+  "style": "Slow, quiet, low and grave. No dramatic excess; a heavy human tone; a long pause before the last line.",
+  "tags": {
+   "இது அவரோட வாக்குமூலம்": "[short pause] [slow]"
+  }
+ },
+ "body": {
+  "mood": "sad",
+  "style": "Heavy and sad, low, slow; steady on the dam facts.",
+  "tags": {}
+ },
+ "twist": {
+  "mood": "interesting fact",
+  "style": "Curious and measured, then firm at the arrest line.",
+  "tags": {}
+ },
+ "family": {
+  "mood": "sad",
+  "style": "Grave and sympathetic, slow.",
+  "tags": {}
+ },
+ "ending": {
+  "mood": "sad / subscribe call",
+  "style": "Thoughtful and grave, then warm and friendly for the closing call to action.",
+  "tags": {
+   "வீடியோ பிடிச்சிருந்தா": "[warm]"
+  }
+ }
+}

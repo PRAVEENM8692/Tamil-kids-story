@@ -1,0 +1,515 @@
+{
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Early morning dark village road in Tamil Nadu, a woman in a saree walking towards a bus stop under a street lamp.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "A government bus on a highway at dusk, windows lit, passengers inside.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 3,
+   "scene": "Still life with no people: a woman's handbag and a pair of sandals on a dim forest floor, leaves around.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 4,
+   "scene": "Police officers standing in a forest clearing looking down at the ground, torches in hand, evening.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 5,
+   "scene": "Still life with no people: a smartphone lying on a wooden table with a glowing incoming-call screen, no readable text.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 6,
+   "scene": "Still life with no people: a wooden judge's gavel on a desk beside a blank case file, soft light.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 7,
+   "scene": "Still life with no people: a stack of newspaper cuttings with blank lines and a pen, desk lamp.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "top-down"
+  },
+  {
+   "n": 8,
+   "scene": "A small village in Dharmapuri district, tiled houses, coconut trees and hills in the distance, morning.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 9,
+   "scene": "Jothi and Devaraj standing together at the door of their modest house, morning light.",
+   "chars": [
+    "JOTHI",
+    "DEVARAJ"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 10,
+   "scene": "Two schoolboys with school bags walking out of a small house, mother waving.",
+   "chars": [
+    "SONS",
+    "JOTHI"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 11,
+   "scene": "Jothi in a simple saree carrying a lunch bag, leaving her house at dawn.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 12,
+   "scene": "A long highway stretching through dry hills towards a distant city, early morning mist.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 13,
+   "scene": "A village bus stop at dawn with a few women waiting, a government bus approaching.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 14,
+   "scene": "Jothi sitting by a bus window at night, tired face, city lights outside.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 15,
+   "scene": "A big industrial city skyline with factory chimneys and buildings at sunrise, South India.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 16,
+   "scene": "A government office table with an old map of the state and a pen, past-era mood.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "top-down"
+  },
+  {
+   "n": 17,
+   "scene": "Large factory gates with workers walking in, motor vehicles lined up, no readable text.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "wide"
+  },
+  {
+   "n": 18,
+   "scene": "A factory assembly line staffed only by women in uniform working on machines.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 19,
+   "scene": "Crowded buses at dawn carrying women workers to factories, windows full.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 20,
+   "scene": "Jothi among a group of women workers waiting at a bus stop, a bus driver glancing from his cabin.",
+   "chars": [
+    "JOTHI",
+    "VINOTH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 21,
+   "scene": "A calendar page on a wall with one day circled in red, a clock beside it.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 22,
+   "scene": "Jothi standing alone on a dark roadside as a bus drives away, looking worried, evening.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 23,
+   "scene": "A stranger on a motorbike stopping beside a woman at a roadside, silhouette, dusk.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 24,
+   "scene": "A small junction town at night with a dim bus stand and few people, lights glowing.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 25,
+   "scene": "Jothi holding a phone to her ear on a dark road, anxious face.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 26,
+   "scene": "Vinothkumar in his bus-driver uniform at a bus depot answering a phone, a calm unreadable face.",
+   "chars": [
+    "VINOTH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 27,
+   "scene": "A car driving along a dark highway at night, headlights cutting through the dark, a woman waiting beside the road.",
+   "chars": [
+    "JOTHI",
+    "VINOTH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 28,
+   "scene": "An empty doorway of a small house at night, a lamp glowing, two small chairs inside.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 29,
+   "scene": "Devaraj and relatives searching a dark village lane with torches.",
+   "chars": [
+    "DEVARAJ",
+    "RELATIVES"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 30,
+   "scene": "Devaraj giving a complaint to a police officer at a station desk, worried face.",
+   "chars": [
+    "DEVARAJ",
+    "COP"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 31,
+   "scene": "Two schoolboys sitting on a doorstep waiting in the dusk, looking at the road.",
+   "chars": [
+    "SONS"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 32,
+   "scene": "A police investigation room, an officer studying a big wall map with pins and red string.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 33,
+   "scene": "Still life with no people: a mobile phone with a blank call list on screen next to a notepad and pen.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "top-down"
+  },
+  {
+   "n": 34,
+   "scene": "A cell phone tower on a hill against a dusky sky, signal rings drawn in the air.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 35,
+   "scene": "A police officer comparing two printed call lists under a desk lamp, concentrating.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 36,
+   "scene": "A phone number circled in red on a paper list, a pen and a magnifying glass.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 37,
+   "scene": "Vinothkumar sitting in a bare interrogation room, police officers standing in front of him.",
+   "chars": [
+    "VINOTH",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 38,
+   "scene": "A woman standing hesitating beside a stopped car at night, hand on the door.",
+   "chars": [
+    "JOTHI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 39,
+   "scene": "A phone showing a map with a live location pin on the screen, no readable text.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 40,
+   "scene": "Viewer's POV: a person at a dark roadside holding a phone with a family contact open, headlights ahead.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "POV"
+  },
+  {
+   "n": 41,
+   "scene": "Vinothkumar sitting with his head lowered in a police station, an officer taking notes.",
+   "chars": [
+    "VINOTH",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 42,
+   "scene": "Dark interior of a car at night on a forest road, a woman and a man in silhouette, tense.",
+   "chars": [
+    "JOTHI",
+    "VINOTH"
+   ],
+   "mood": "high contrast, single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 43,
+   "scene": "The car stopped at the edge of a forest at night, headlights lighting the trees, door open.",
+   "chars": [
+    "VINOTH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 44,
+   "scene": "A man dragging a heavy cloth bundle into dark bushes, only his silhouette visible, forest at night.",
+   "chars": [
+    "VINOTH"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 45,
+   "scene": "A police officer holding a statement paper while a man looks away.",
+   "chars": [
+    "COP",
+    "VINOTH"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 46,
+   "scene": "Dark reserve forest with tall trees and thick undergrowth, morning mist.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 47,
+   "scene": "A reservoir dam with calm water and hills around it, a quiet road beside it.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 48,
+   "scene": "Police and villagers at the edge of a forest, torches and a stretcher.",
+   "chars": [
+    "COP",
+    "RELATIVES"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 49,
+   "scene": "Still life with no people: a woman's sandal and a jasmine flower lying on the dry forest leaves.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 50,
+   "scene": "A government hospital building in the morning with an ambulance at the gate.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 51,
+   "scene": "A map of two neighbouring districts with a hand-drawn border line, a red pin right on it.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 52,
+   "scene": "Two police stations side by side with khaki-clad officers at the gate of each.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 53,
+   "scene": "A government hospital mortuary corridor, empty and dim.",
+   "chars": [],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 54,
+   "scene": "Vinothkumar being led away in handcuffs by police, head down, early morning.",
+   "chars": [
+    "VINOTH",
+    "COP"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 55,
+   "scene": "Relatives sitting on the ground outside a hospital refusing to leave, grieving.",
+   "chars": [
+    "RELATIVES"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 56,
+   "scene": "Devaraj weeping with folded hands before police officers.",
+   "chars": [
+    "DEVARAJ",
+    "COP"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 57,
+   "scene": "Still life with no people: an empty car seat in a dark car, a question mark of light on the dashboard.",
+   "chars": [],
+   "mood": "high contrast, single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 58,
+   "scene": "A phone with a map location pin being shared to a family chat, warm light.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 59,
+   "scene": "A woman getting into a vehicle in daylight while sending her live location to a relative.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 60,
+   "scene": "A police cyber cell room with screens showing call record patterns, officers working.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 61,
+   "scene": "Two schoolboys holding each other in their small house, a lit lamp, sad but hopeful.",
+   "chars": [
+    "SONS"
+   ],
+   "mood": "grey desaturated soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 62,
+   "scene": "Warm closing shot of a Tamil Nadu village at dusk, lamps glowing in the houses.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "wide"
+  }
+ ]
+}
