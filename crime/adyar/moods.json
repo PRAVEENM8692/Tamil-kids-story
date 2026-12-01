@@ -1,0 +1,94 @@
+{
+ "hook": {
+  "mood": "suspense",
+  "style": "Audio profile: a night-time radio crime-show storyteller. Deep, gripping, close to the microphone. Slow and hushed, a pause before the shocking line, then steady. Speak Tamil naturally.",
+  "tags": {
+   "அது ஒரு கொலை இல்ல, மூணு.": "[short pause] [tense]"
+  }
+ },
+ "disclaimer": {
+  "mood": "calm",
+  "style": "Calm, clear and serious, gentle and respectful, like a responsible news reader.",
+  "tags": {}
+ },
+ "family": {
+  "mood": "calm background",
+  "style": "Warm storytelling voice; slow and soft on the family details, a little hopeful.",
+  "tags": {}
+ },
+ "job": {
+  "mood": "calm background",
+  "style": "Gentle and steady, friendly at first, then a quiet shiver on the last line.",
+  "tags": {
+   "ஆனா அதுவே அவர் உயிருக்கு": "[slow] [short pause]"
+  }
+ },
+ "night": {
+  "mood": "thrill",
+  "style": "Tense and hushed, then rising and urgent; slow, heavy and grave on the killings, never shouting.",
+  "tags": {
+   "சண்டை வந்துச்சு.": "[tense]",
+   "அதுக்கப்புறம் தான் இன்னும் பயங்கரம்.": "[short pause] [slow]"
+  }
+ },
+ "sack": {
+  "mood": "suspense",
+  "style": "Cold and quiet, a matter-of-fact whisper, creeping.",
+  "tags": {}
+ },
+ "found": {
+  "mood": "suspense",
+  "style": "Serious reporter voice, rising curiosity on the CCTV fact.",
+  "tags": {
+   "இங்க ஒரு சுவாரஸ்யம்.": "[curious]"
+  }
+ },
+ "paper": {
+  "mood": "interesting fact",
+  "style": "Curious and sharp, detective rhythm, a small pause before the reveal of the paper.",
+  "tags": {
+   "ஒரு சின்னத் தாள் ஒரு உடலுக்கு அடையாளம் கொடுத்துச்சு.": "[short pause] [slow]"
+  }
+ },
+ "question": {
+  "mood": "suspense",
+  "style": "Direct to the viewer, questioning, hushed and slow.",
+  "tags": {}
+ },
+ "trace": {
+  "mood": "thrill",
+  "style": "Brisk and focused, an investigation rhythm, quicker on the CCTV description.",
+  "tags": {}
+ },
+ "arrest": {
+  "mood": "arrest",
+  "style": "Firm and confident for the arrest, then grave on the confession.",
+  "tags": {
+   "கொன்னது ஒருத்தரை இல்ல, மூணு பேரை.": "[short pause] [slow]"
+  }
+ },
+ "bodies": {
+  "mood": "sad",
+  "style": "Heavy and sad, low and slow, restrained.",
+  "tags": {}
+ },
+ "dump": {
+  "mood": "suspense",
+  "style": "Steady and determined, patient, then a quiet relief on the discovery, grave.",
+  "tags": {}
+ },
+ "twist": {
+  "mood": "twist",
+  "style": "A short pause, then clear and serious; firm and factual on the rumour.",
+  "tags": {
+   "இங்க ஒரு திருப்பம்.": "[short pause]"
+  }
+ },
+ "ending": {
+  "mood": "sad / subscribe call",
+  "style": "Thoughtful and grave, then warm and friendly for the closing call to action.",
+  "tags": {
+   "வீடியோ புடிச்சிருந்தா": "[warm]"
+  }
+ }
+}

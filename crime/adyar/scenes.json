@@ -1,0 +1,547 @@
+{
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Dawn on a wide upscale Chennai street in Adyar, a stained gunny sack lying by the roadside near a two-wheeler showroom, empty road.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "Close-up of a gunny sack with dark red blood seeping through the cloth onto the pavement.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 3,
+   "scene": "Police officers cutting open the gunny sack, the bloodied face and body of a young man visible inside.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 4,
+   "scene": "The gunny sack in the foreground and three faint ghostly silhouettes behind it, a man, a woman and a small child.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 5,
+   "scene": "A police officer studying the sack and the street with a torch, thinking, dramatic shadows.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 6,
+   "scene": "A police case file and notebook on a dim desk with a lamp, folder closed, serious mood.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "top-down"
+  },
+  {
+   "n": 7,
+   "scene": "A sketchbook of comic illustration panels lying open on a desk beside a pencil.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "close-up"
+  },
+  {
+   "n": 8,
+   "scene": "Portrait of Gaurav in his grey security guard uniform in front of a rural north Indian village with fields.",
+   "chars": [
+    "GAURAV"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 9,
+   "scene": "Gaurav standing guard at a factory gate at night with a torch, a quiet road.",
+   "chars": [
+    "GAURAV"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 10,
+   "scene": "A long-distance train pulling into Chennai Central station in the morning, passengers with luggage.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 11,
+   "scene": "Gaurav, his wife and toddler son on a railway platform with bags, the wife holding the child.",
+   "chars": [
+    "GAURAV",
+    "WIFE",
+    "CHILD"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 12,
+   "scene": "The young family looking hopefully at the Chennai city skyline from an auto-rickshaw.",
+   "chars": [
+    "GAURAV",
+    "WIFE",
+    "CHILD"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 13,
+   "scene": "A small private security agency office in Adyar, a man behind a desk shaking his head, Gaurav standing disappointed.",
+   "chars": [
+    "GAURAV"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 14,
+   "scene": "The gate of a college campus in Taramani in daylight, Gaurav walking in with a bag.",
+   "chars": [
+    "GAURAV"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 15,
+   "scene": "The day watchman handing a key to Gaurav in a corridor of the campus building, smiling.",
+   "chars": [
+    "DAYGUARD",
+    "GAURAV"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 16,
+   "scene": "The day guard, night guard and the young guard chatting and drinking tea together with Gaurav on the campus steps.",
+   "chars": [
+    "DAYGUARD",
+    "NIGHTGUARD",
+    "YOUNGGUARD",
+    "GAURAV"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 17,
+   "scene": "A bare unused fourth-floor room with a mat on the floor where Gaurav, his wife and child settle in, a dark doorway behind them.",
+   "chars": [
+    "GAURAV",
+    "WIFE",
+    "CHILD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 18,
+   "scene": "Night, a dim room, the day guard, night guard and the young guard sitting with Gaurav drinking from bottles, glasses on the floor.",
+   "chars": [
+    "DAYGUARD",
+    "NIGHTGUARD",
+    "YOUNGGUARD",
+    "GAURAV"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 19,
+   "scene": "Drunken guards leering towards a doorway where Gaurav's wife stands uneasy in the next room, the toddler asleep behind her.",
+   "chars": [
+    "DAYGUARD",
+    "NIGHTGUARD",
+    "WIFE"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 20,
+   "scene": "Gaurav standing up furiously confronting the drunken guards, fists clenched.",
+   "chars": [
+    "GAURAV",
+    "DAYGUARD",
+    "NIGHTGUARD"
+   ],
+   "mood": "red and orange tones, tension",
+   "shot": "low-angle"
+  },
+  {
+   "n": 21,
+   "scene": "Gaurav fallen on the floor being beaten by the guards with an iron rod, blood on his face and the floor, violent and dark.",
+   "chars": [
+    "GAURAV",
+    "DAYGUARD",
+    "NIGHTGUARD"
+   ],
+   "mood": "red and orange tones, tension",
+   "shot": "wide"
+  },
+  {
+   "n": 22,
+   "scene": "Menacing silhouettes of the guards walking towards the frightened wife who clutches the toddler in the corner, dark room.",
+   "chars": [
+    "DAYGUARD",
+    "NIGHTGUARD",
+    "WIFE",
+    "CHILD"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 23,
+   "scene": "Still life with no people: a toddler's small shoe and a woman's broken glass bangles on a dark floor with blood stains.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 24,
+   "scene": "Guards wrapping a body into a gunny sack in a dim room, hands tying the rope.",
+   "chars": [
+    "DAYGUARD",
+    "NIGHTGUARD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 25,
+   "scene": "Three gunny sack bundles lying side by side on the floor of a dark room.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 26,
+   "scene": "A motorcycle at midnight on an empty street with two men and a sack between them, tail light red.",
+   "chars": [
+    "NIGHTGUARD",
+    "YOUNGGUARD"
+   ],
+   "mood": "red and orange tones, tension",
+   "shot": "wide"
+  },
+  {
+   "n": 27,
+   "scene": "Two men dropping a gunny sack by the roadside next to a two-wheeler showroom at night, a CCTV camera on the pole above.",
+   "chars": [
+    "NIGHTGUARD",
+    "YOUNGGUARD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 28,
+   "scene": "Morning in an upscale street of Adyar, a tricolour flag on a building, residents gathered around a gunny sack at the roadside.",
+   "chars": [
+    "RESIDENTS"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 29,
+   "scene": "A resident pointing at blood seeping from the sack while calling the police on a phone, worried face.",
+   "chars": [
+    "RESIDENTS"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 30,
+   "scene": "Police opening the sack, the bloody face with deep cut wounds of Gaurav visible, the officer's grim face.",
+   "chars": [
+    "COP",
+    "GAURAV"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 31,
+   "scene": "An upscale street with CCTV cameras on poles and buildings, daytime, cameras highlighted.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 32,
+   "scene": "Extreme close-up of a CCTV camera with a glowing red light, lens in focus.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 33,
+   "scene": "Close-up of a police hand pulling a small folded paper with scribbled digits out of a trouser pocket of a dead body, blood on the cloth.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 34,
+   "scene": "A police officer on a mobile phone, notebook in hand, inspector's desk at night.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 35,
+   "scene": "Police officers speaking to the staff of a security agency office who show records, a computer on the desk.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 36,
+   "scene": "Macro of a small crumpled paper with scribbled blurred digits resting on a police desk under a lamp.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 37,
+   "scene": "Silhouette of a bloodied gunny sack under a streetlight at night, a large question-mark shadow on the wall.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 38,
+   "scene": "A shadowy line of unknown men's silhouettes in the dark, faces hidden, a mystery.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 39,
+   "scene": "An empty room with a woman's saree and a toddler's toy lying on the floor, door open to darkness.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 40,
+   "scene": "Seven men sitting along a police station corridor bench waiting to be questioned, police officers standing.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 41,
+   "scene": "Police officers staring at CCTV monitors in a dark control room, screens glowing blue.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 42,
+   "scene": "Grainy CCTV-style night frame of a motorcycle with two men and a sack between them dropping it, timestamp area blank.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 43,
+   "scene": "A senior police officer briefing five teams of officers in front of a Chennai map pinned with markers.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 44,
+   "scene": "Police officers around a table with photographs and phone papers, one officer tapping the pictures of Gaurav's friends.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 45,
+   "scene": "Night arrest: police officers catching the three guards at the campus gate, handcuffs clicking, torch beams.",
+   "chars": [
+    "COP",
+    "DAYGUARD",
+    "NIGHTGUARD",
+    "YOUNGGUARD"
+   ],
+   "mood": "warm gold light",
+   "shot": "wide"
+  },
+  {
+   "n": 46,
+   "scene": "Interrogation room, the three guards sitting with heads bowed, an officer standing over them under a bare bulb.",
+   "chars": [
+    "COP",
+    "DAYGUARD",
+    "NIGHTGUARD",
+    "YOUNGGUARD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 47,
+   "scene": "Three candles lit in a row on a dark table, one tall, one medium, one tiny.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 48,
+   "scene": "Police with the accused leading them at night along the Buckingham canal bank, torches in hand.",
+   "chars": [
+    "COP",
+    "DAYGUARD"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 49,
+   "scene": "The Buckingham canal bank with garbage heaps and bushes, an elevated railway station in the distance, grey dusk.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 50,
+   "scene": "A police officer kneeling by a small bundle among the bushes by the canal, bowing his head in grief, a small shoe visible.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "low-angle"
+  },
+  {
+   "n": 51,
+   "scene": "A street garbage bin near a small bakery at night, lid open, flies around.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 52,
+   "scene": "A municipal garbage truck driving along a road towards a huge dump yard at dusk.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 53,
+   "scene": "A vast garbage mountain at the Perungudi dump yard with crows circling, grey sky.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 54,
+   "scene": "Excavator machines digging through the garbage with police officers and sanitation workers watching.",
+   "chars": [
+    "COP",
+    "WORKERS"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 55,
+   "scene": "A sanitation worker with a mask and a cloth over his nose digging through rotting garbage, flies.",
+   "chars": [
+    "WORKERS"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 56,
+   "scene": "Workers and police gathered around a gunny sack found in the garbage, an officer raising his hand to stop the excavator.",
+   "chars": [
+    "COP",
+    "WORKERS"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 57,
+   "scene": "A hospital corridor with a doctor holding a post-mortem report folder, a red tint from an emergency light.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 58,
+   "scene": "Many hands holding mobile phones with spreading rumours, angry faces lit by the screens.",
+   "chars": [
+    "RESIDENTS"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 59,
+   "scene": "A group of workers from the same region standing together at dusk, accused and victim's friends, grey tones.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 60,
+   "scene": "Still life: a small folded paper and a CCTV camera frame on a police desk lit by a lamp.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "close-up"
+  },
+  {
+   "n": 61,
+   "scene": "A lone migrant worker with a bag walking alone at night on a Chennai street under a streetlight.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 62,
+   "scene": "Chennai skyline at night with a single candle in the foreground, quiet.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  }
+ ]
+}
