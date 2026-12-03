@@ -152,7 +152,7 @@ if os.environ.get("RJ_VOICE", "1") != "0":
     sys.path.insert(0, "crime"); import rj_voice
     fc = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1,{rj_voice.chain(os.environ.get('RJ_PRESET', 'male'))},asplit=2[v][sc];" \
          f"{mus},volume={plan.get('bgm_volume', 0.07) * 1.6:.3f}{dipx},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];" \
-         f"[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350:makeup=1[md];[v][md]amix=inputs=2:duration=first:normalize=0[vm]"
+         f"[m][sc]sidechaincompress=threshold=0.06:ratio=2.5:attack=150:release=1200:knee=6:makeup=1[md];[v][md]amix=inputs=2:duration=first:normalize=0[vm]"
 else:
     fc = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1,highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=9[v];" \
          f"{mus},volume={plan.get('bgm_volume', 0.07)}{dipx},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];[v][m]amix=inputs=2:duration=first:normalize=0[vm]"

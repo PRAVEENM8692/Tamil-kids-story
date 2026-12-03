@@ -67,7 +67,7 @@ def duck_mix_filter(voice_in="1:a", music_in="2:a", music_vol=0.22, total=None, 
     fade = f",afade=t=out:st={max(total - 3, 0):.2f}:d=3" if total else ""
     return (f"[{voice_in}]asplit=2[v][sc];"
             f"[{music_in}]volume={music_vol}{fade}[m];"
-            f"[m][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=350:makeup=1[md];"
+            f"[m][sc]sidechaincompress=threshold=0.06:ratio=2.5:attack=150:release=1200:knee=6:makeup=1[md];"
             f"[v][md]amix=inputs=2:duration=first:normalize=0[{out}]")
 
 
