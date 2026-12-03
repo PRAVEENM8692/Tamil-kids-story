@@ -3,7 +3,8 @@ python crime/subs.py CASE VOICE_DIR [--list]    VOICE_DIR holds durations.json f
 subs_en.txt has the same '## NN name' headers as the script and exactly one English line per Tamil caption (run --list to see them: sentences split after . ? !, short ones joined to the next).
 Timing mirrors build.py: section starts add GAP (0.45 s) between sections; the 13 s channel intro is inserted after the hook (section 01); inside a section, time follows character count."""
 import json, re, sys
-CASE, VOICE = sys.argv[1], sys.argv[2]; GAP, INTRO = 0.45, 13.0
+CASE, VOICE = sys.argv[1], sys.argv[2]; GAP = 0.45
+INTRO = 5.0 if json.load(open(f"crime/{CASE}/plan.json", encoding="utf-8")).get("intro_short") else 13.0
 def sections(path):
     out = []
     for m in re.finditer(r"^## (\d\d) (\w+)\n(.*?)(?=^## |\Z)", open(path, encoding="utf-8").read(), re.S | re.M):
