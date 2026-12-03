@@ -1,0 +1,71 @@
+{
+ "hook": {
+  "mood": "suspense",
+  "style": "Audio profile: a night-time radio crime-show storyteller. Deep, gripping, close to the microphone. Slow and hushed, a pause before the shocking line, then steady. Speak Tamil naturally.",
+  "tags": {
+   "ஆனா அது எல்லாமே": "[short pause] [tense]"
+  }
+ },
+ "disclaimer": {
+  "mood": "calm",
+  "style": "Calm, clear and serious, gentle and respectful, like a responsible news reader.",
+  "tags": {}
+ },
+ "victim": {
+  "mood": "sad",
+  "style": "Warm, soft and a little sad for the lonely woman; slow and gentle on the friendship details.",
+  "tags": {}
+ },
+ "discovery": {
+  "mood": "suspense",
+  "style": "Hushed and tense, building worry; slower on the moment the son enters.",
+  "tags": {
+   "எப்படியோ உள்ள போனாரு.": "[short pause] [slow]"
+  }
+ },
+ "scene": {
+  "mood": "suspense",
+  "style": "Curious and tense, a quiet question building, then firm at the end.",
+  "tags": {
+   "ஆனா போலீஸ் அந்தத் திசையோட நிக்கல.": "[short pause]"
+  }
+ },
+ "cctv": {
+  "mood": "thrill",
+  "style": "Focused and steady, quickening as the clue appears; a short pause before the name.",
+  "tags": {
+   "அது சரோஜா.": "[short pause]"
+  }
+ },
+ "doubt": {
+  "mood": "suspense",
+  "style": "Calm and investigative, patient and precise.",
+  "tags": {}
+ },
+ "truth": {
+  "mood": "twist",
+  "style": "Cold and grave for the plan, slower and heavy on the killing, factual and never graphic in tone.",
+  "tags": {
+   "அதுக்கப்புறம் நடந்தது கொடூரம்.": "[short pause] [slow]"
+  }
+ },
+ "gold": {
+  "mood": "arrest",
+  "style": "Firm and confident for the recovery and arrest.",
+  "tags": {}
+ },
+ "twist": {
+  "mood": "twist",
+  "style": "A short pause, then thoughtful and heavy; the irony lands slowly.",
+  "tags": {
+   "இதுல நம்ப முடியாத விஷயம் இது தான்.": "[short pause]"
+  }
+ },
+ "ending": {
+  "mood": "sad / subscribe call",
+  "style": "Thoughtful and grave, then warm and friendly for the closing call to action.",
+  "tags": {
+   "வீடியோ புடிச்சிருந்தா": "[warm]"
+  }
+ }
+}

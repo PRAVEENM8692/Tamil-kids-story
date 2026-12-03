@@ -1,0 +1,454 @@
+{
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Night view of a small old house in a quiet Pollachi lane, windows dark, front door shut, a faint streetlight.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "An elderly woman lying motionless on a cot inside a dim room, a bare bulb above, her bangles missing, quiet and still.",
+   "chars": [
+    "VISALATCHI"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 3,
+   "scene": "Floor of the room with cigarette butts, beedi stubs and an empty liquor bottle scattered near the cot.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 4,
+   "scene": "A group of rough shadowy men drawn as dark silhouettes in a doorway with a question mark glow behind them.",
+   "chars": [],
+   "mood": "red and orange tones, tension",
+   "shot": "low-angle"
+  },
+  {
+   "n": 5,
+   "scene": "Close-up of a pair of old wrinkled hands holding gold bangles and a chain over a dark cloth.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 6,
+   "scene": "A calm police station desk with a case file, a lamp and a notepad, neutral and serious.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 7,
+   "scene": "Visalatchi sitting alone on the front steps of her small house, hands in her lap, looking tired and lonely.",
+   "chars": [
+    "VISALATCHI"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 8,
+   "scene": "A framed garlanded photograph of a young man on a wall, a small oil lamp burning below it, sad atmosphere.",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 9,
+   "scene": "The son Namachivayam on a motorbike arriving at his mother's house with a cloth bag of groceries.",
+   "chars": [
+    "SON"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 10,
+   "scene": "Two elderly women sitting together on a veranda sharing tea and talking, warm and friendly.",
+   "chars": [
+    "VISALATCHI",
+    "SAROJA"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 11,
+   "scene": "Close-up of Saroja's calm smiling face with thick spectacles, slightly unsettling light on her eyes.",
+   "chars": [
+    "SAROJA"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 12,
+   "scene": "Early morning, the son knocking on the closed front door of the small house, worry on his face.",
+   "chars": [
+    "SON"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 13,
+   "scene": "Close-up of an old wooden door with an inside latch bolted, seen from outside, quiet street.",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 14,
+   "scene": "Through a small barred window the son peering in and seeing a still figure on a cot inside.",
+   "chars": [
+    "SON"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 15,
+   "scene": "The son kneeling beside the cot, hands on his head in grief, the still elderly woman lying on the bed.",
+   "chars": [
+    "SON",
+    "VISALATCHI"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 16,
+   "scene": "Close-up of the victim's bare neck and empty wrists on the bed, no jewellery, dim light.",
+   "chars": [
+    "VISALATCHI"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 17,
+   "scene": "The son at a Pollachi police station counter giving a complaint to a police officer.",
+   "chars": [
+    "SON",
+    "COP"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 18,
+   "scene": "Police officers entering the small house with torches, searching the room.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 19,
+   "scene": "Floor close-up with cigarette butts and beedi stubs, an empty liquor bottle lying on its side.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 20,
+   "scene": "Dark silhouettes of a few rough men inside a dim room, drawn as a rumour in the officer's mind.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, tension",
+   "shot": "low-angle"
+  },
+  {
+   "n": 21,
+   "scene": "A police officer looking carefully at the scene with a magnifying glass, doubtful eyes.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 22,
+   "scene": "A wall of many small security camera screens in a police room showing different streets of the locality.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 23,
+   "scene": "Officers watching a monitor of grainy street footage, faces lit by the screen glow.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 24,
+   "scene": "A grainy street camera frame showing a small stooped elderly woman walking alone in the lane at dusk.",
+   "chars": [
+    "SAROJA"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 25,
+   "scene": "A hand circling the old woman's figure on the monitor screen with a red marker, clue highlighted.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 26,
+   "scene": "Saroja's face seen under a streetlight in the lane, calm and unreadable.",
+   "chars": [
+    "SAROJA"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 27,
+   "scene": "A faded photograph of two elderly women smiling together in a courtyard, warm yet ironic.",
+   "chars": [
+    "VISALATCHI",
+    "SAROJA"
+   ],
+   "mood": "warm gold light",
+   "shot": "top-down"
+  },
+  {
+   "n": 28,
+   "scene": "Police officers questioning Saroja in a plain room, she sits with folded hands, officers standing around.",
+   "chars": [
+    "SAROJA",
+    "COP"
+   ],
+   "mood": "red and orange tones, tension",
+   "shot": "medium"
+  },
+  {
+   "n": 29,
+   "scene": "Close-up of an officer's notebook with crossed-out lines, a pen, contradictions marked.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 30,
+   "scene": "Officers studying a phone and map with pins in a police office, serious faces.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 31,
+   "scene": "Officers in plain clothes quietly watching an old woman's house from across a lane at night.",
+   "chars": [
+    "COP",
+    "SAROJA"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 32,
+   "scene": "Evidence table with cigarette butts, beedi stubs and a bottle placed side by side in evidence bags.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 33,
+   "scene": "Saroja alone at night picking up a cigarette butt and a bottle from the roadside near the lane, secretive.",
+   "chars": [
+    "SAROJA"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 34,
+   "scene": "Saroja watching Visalatchi's house from a distance, eyes narrow and greedy, lamp light behind.",
+   "chars": [
+    "SAROJA",
+    "VISALATCHI"
+   ],
+   "mood": "red and orange tones, tension",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 35,
+   "scene": "Close-up of old fingers hiding cigarette butts and beedi stubs inside a cloth bundle.",
+   "chars": [
+    "SAROJA"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 36,
+   "scene": "Saroja walking toward Visalatchi's house at evening, a friendly smile on her face, cloth bag in hand.",
+   "chars": [
+    "SAROJA"
+   ],
+   "mood": "warm gold light",
+   "shot": "wide"
+  },
+  {
+   "n": 37,
+   "scene": "The two elderly women sitting inside the house talking, one friendly smiling, the other trusting.",
+   "chars": [
+    "VISALATCHI",
+    "SAROJA"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 38,
+   "scene": "Visalatchi shaking her head firmly, hands over her gold chain, protecting it, Saroja's face turning cold.",
+   "chars": [
+    "VISALATCHI",
+    "SAROJA"
+   ],
+   "mood": "red and orange tones, tension",
+   "shot": "medium"
+  },
+  {
+   "n": 39,
+   "scene": "Shadow of the attack on the wall, a struggle between two elderly figures, no faces shown, dramatic.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 40,
+   "scene": "Close-up of a pillow pressed down on the cot, a frail hand slipping limp from the edge, dark red accent.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 41,
+   "scene": "Saroja leaving by the back door at night with a cloth bundle, glancing back, silhouette.",
+   "chars": [
+    "SAROJA"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 42,
+   "scene": "Close-up of gold jewellery on a table: a thick chain, bangles, a ring and earrings under warm light.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "top-down"
+  },
+  {
+   "n": 43,
+   "scene": "A small weighing scale with a gold chain on it in a jeweller's shop, simple and warm.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "close-up"
+  },
+  {
+   "n": 44,
+   "scene": "Saroja signing a statement at a table, tears and tired face, an officer standing beside.",
+   "chars": [
+    "SAROJA",
+    "COP"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 45,
+   "scene": "Saroja being led out of a house by police officers in the daylight, neighbours watching from a distance.",
+   "chars": [
+    "SAROJA",
+    "COP",
+    "NEIGHBOURS"
+   ],
+   "mood": "warm gold light",
+   "shot": "wide"
+  },
+  {
+   "n": 46,
+   "scene": "Two elderly women's silhouettes standing at a doorway holding hands, one shadow turning dark and cold.",
+   "chars": [
+    "VISALATCHI",
+    "SAROJA"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 47,
+   "scene": "A key being handed over from one hand to another at a door, close-up, ironic warm light.",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 48,
+   "scene": "A calendar page with three dates circled in red, no numbers visible, only circles and a pen.",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 49,
+   "scene": "A police officer reviewing camera footage late at night in an empty office, tired but determined.",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 50,
+   "scene": "A lonely old woman's house with a lit window at dusk, quiet street, a feeling of solitude.",
+   "chars": [
+    "VISALATCHI"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 51,
+   "scene": "A son visiting his elderly mother at her door, hugging her, warm daylight, hope.",
+   "chars": [
+    "SON",
+    "VISALATCHI"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 52,
+   "scene": "A relaxed storyteller's desk with a warm lamp, a notebook and a cup of tea, inviting comments.",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "over-the-shoulder"
+  }
+ ]
+}
