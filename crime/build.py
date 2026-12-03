@@ -202,7 +202,7 @@ if os.path.exists(LOGO) and os.environ.get("LOGO_ON", "1") != "0":
 # ---- channel intro (title clip, channel name, EPISODE card) right after the hook (script section 01)
 if plan.get("episode"):
     import sys; sys.path.insert(0, "crime"); import intro
-    intro.splice(f"{WORK}/main.mp4", start[secs[1][0]][0] - GAP / 2, f"out/{NAME}.mp4", plan["episode"], WORK)
+    intro.splice(f"{WORK}/main.mp4", start[secs[1][0]][0] - GAP / 2, f"out/{NAME}.mp4", plan["episode"], WORK, short=bool(plan.get("intro_short")))
 else:
     os.replace(f"{WORK}/main.mp4", f"out/{NAME}.mp4")
 print(f"clicks removed from the narration: {clicks}")

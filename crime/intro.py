@@ -30,8 +30,9 @@ def make_art(ep, work):
     _text(c, (W // 2, 450), ep["title"], 58, (255, 255, 255, 255)); _text(c, (W // 2, 525), ep.get("sub", ""), 40, (190, 190, 200, 255))
     c.convert("RGB").save(f"{work}/intro_card.png")
 
-def splice(main, split, out, ep, work="work"):
+def splice(main, split, out, ep, work="work", short=False):
     make_art(ep, work)
+    if short: return splice_short(main, split, out, work)
     intro = f"{work}/intro.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", CLIP, "-loop", "1", "-t", str(CARD), "-i", f"{work}/intro_card.png", "-loop", "1", "-t", "4", "-i", f"{work}/intro_title.png",
         "-filter_complex",
@@ -42,6 +43,29 @@ def splice(main, split, out, ep, work="work"):
     enc = ["-c:v", "libx264", "-preset", "medium", "-crf", "23", "-r", str(FPS), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-ac", "2"]
     parts = []
     fades = [f"afade=t=out:st={max(0, split - 0.35):.3f}:d=0.35", "afade=t=in:st=0:d=0.15", "afade=t=in:st=0:d=0.5"]      # the music must not be cut off or start abruptly at the seams
+    for k, (src, a) in enumerate([(main, ["-t", f"{split:.3f}"]), (intro, []), (main, ["-ss", f"{split:.3f}"])]):
+        f = f"{work}/seg{k}.mp4"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *(["-ss", a[1]] if a[:1] == ["-ss"] else []), "-i", src, *(a if a[:1] == ["-t"] else []), "-af", fades[k], *enc, f], check=True); parts.append(f)
+    open(f"{work}/segs.txt", "w").write("".join(f"file '{os.path.abspath(f)}'\n" for f in parts))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{work}/segs.txt", "-c", "copy", "-movflags", "+faststart", out], check=True)
+
+SHORT_CLIP, SHORT_CARD, SHORT_LAND = 3.6, 1.4, 1.6   # short intro: the 10 s clip played 2.8x faster, then a 1.4 s episode card = 5 s
+
+def splice_short(main, split, out, work):
+    intro = f"{work}/intro.mp4"
+    k = 10 / SHORT_CLIP
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", CLIP, "-loop", "1", "-t", str(SHORT_CARD), "-i", f"{work}/intro_card.png", "-loop", "1", "-t", "4", "-i", f"{work}/intro_title.png",
+        "-filter_complex",
+        f"[0:v]delogo=x=1132:y=572:w=62:h=62,setpts=PTS/{k},fps={FPS},trim=duration={SHORT_CLIP},format=yuv420p[a];[2:v]format=rgba,fade=t=in:st=0:d=0.4:alpha=1,setpts=PTS+{SHORT_LAND}/TB[t];"
+        f"[a][t]overlay=0:0:eof_action=pass,format=yuv420p[v1];[1:v]fps={FPS},format=yuv420p,fade=t=in:st=0:d=0.2,fade=t=out:st={SHORT_CARD - 0.3}:d=0.3[c];[v1][c]concat=n=2:v=1:a=0[v];"
+        f"[0:a]aresample=44100,atempo={k},loudnorm=I=-18:TP=-1.5:LRA=9,atrim=duration={SHORT_CLIP},afade=t=out:st={SHORT_CLIP - 0.6}:d=0.6,apad=pad_dur={SHORT_CARD},aformat=channel_layouts=stereo[au]",
+        "-map", "[v]", "-map", "[au]", "-t", f"{SHORT_CLIP + SHORT_CARD}", "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-ar", "44100", "-pix_fmt", "yuv420p", intro], check=True)
+    _join(main, split, out, work, intro)
+
+def _join(main, split, out, work, intro):
+    enc = ["-c:v", "libx264", "-preset", "medium", "-crf", "23", "-r", str(FPS), "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-ac", "2"]
+    parts = []
+    fades = [f"afade=t=out:st={max(0, split - 0.35):.3f}:d=0.35", "afade=t=in:st=0:d=0.15", "afade=t=in:st=0:d=0.5"]
     for k, (src, a) in enumerate([(main, ["-t", f"{split:.3f}"]), (intro, []), (main, ["-ss", f"{split:.3f}"])]):
         f = f"{work}/seg{k}.mp4"
         subprocess.run(["ffmpeg", "-v", "error", "-y", *(["-ss", a[1]] if a[:1] == ["-ss"] else []), "-i", src, *(a if a[:1] == ["-t"] else []), "-af", fades[k], *enc, f], check=True); parts.append(f)
