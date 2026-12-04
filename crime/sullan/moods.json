@@ -1,0 +1,74 @@
+{
+ "hook": {
+  "mood": "thrill",
+  "style": "Audio profile: a gripping Tamil crime-show narrator in the style of popular Tamil true-crime storytellers. Fast, breathless and urgent for the chase, a hard pause before the questions, loud punch on the last line.",
+  "tags": {
+   "அவனை வெட்டிச் சாய்ச்சது யாரு": "[short pause] [tense]"
+  }
+ },
+ "disclaimer": {
+  "mood": "calm",
+  "style": "Calm, clear and serious like a responsible news reader.",
+  "tags": {}
+ },
+ "madan": {
+  "mood": "suspense",
+  "style": "Lively, punchy and intriguing, a little menace on the nickname and the case numbers.",
+  "tags": {
+   "சுள்ளான் மதன்!": "[short pause]"
+  }
+ },
+ "bail": {
+  "mood": "thrill",
+  "style": "Urgent countdown feel, quickening with each date, a punch on the twelfth day.",
+  "tags": {
+   "பன்னிரண்டாவது நாள்": "[short pause] [slow]"
+  }
+ },
+ "twentyfour": {
+  "mood": "suspense",
+  "style": "Dark and gripping storytelling, slower and heavy on the killing of the brothers, then firm.",
+  "tags": {
+   "ஜூன் முப்பது.": "[short pause] [slow]"
+  }
+ },
+ "day": {
+  "mood": "thrill",
+  "style": "Building tension, explanatory and warm for the festival description, then sharp and fast for the arrival of the gang.",
+  "tags": {
+   "திடீர்னு!": "[short pause] [shocked]"
+  }
+ },
+ "chase": {
+  "mood": "thrill",
+  "style": "Fast, panting and intense for the chase, a pause then heavy and grave for the killing, then sorrowful for the relatives.",
+  "tags": {
+   "ஓடு மதன் ஓடு!": "[fast] [tense]",
+   "வெட்டு மேல வெட்டு!": "[short pause] [slow]"
+  }
+ },
+ "police": {
+  "mood": "triumph",
+  "style": "Confident, fast and energetic, like a hero shot for the police action, crisp on each name.",
+  "tags": {}
+ },
+ "reels": {
+  "mood": "suspense",
+  "style": "Dark and tense, building shock as the posts are described, firm for the police action.",
+  "tags": {
+   "அந்த இன்ஸ்டாகிராம் அறிவிப்புக்கு": "[short pause]"
+  }
+ },
+ "question": {
+  "mood": "suspense",
+  "style": "Slow, thoughtful and ominous, each question given a pause.",
+  "tags": {}
+ },
+ "ending": {
+  "mood": "sad / subscribe call",
+  "style": "Grave and thoughtful for the lesson, then warm and friendly for the closing call to action.",
+  "tags": {
+   "வீடியோ புடிச்சிருந்தா": "[warm]"
+  }
+ }
+}

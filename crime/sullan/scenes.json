@@ -1,0 +1,520 @@
+{
+ "style": "Indian graphic-novel comic art, bold black ink outlines, cel shading with dramatic shadows, dynamic action poses, motion lines, intense expressive faces, gritty violent crime-thriller mood, rich detail, cinematic composition. ",
+ "end": " Gritty and intense. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Madan sprinting through tall sugarcane at dusk, sickle-wielding gang right behind him, dust and flying leaves, low sun",
+   "chars": [
+    "MADAN",
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "Five motorbikes roaring down a dusty village road, riders raising sickles, huge dust clouds",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 3,
+   "scene": "A gleaming curved sickle blade held high, glinting, dark red splashes on the metal",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 4,
+   "scene": "Madan's terrified face looking back over his shoulder, sweat on his skin, sugarcane leaves slashing past",
+   "chars": [
+    "MADAN"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "close-up"
+  },
+  {
+   "n": 5,
+   "scene": "A young man's face lit by a glowing phone screen in a dark room, the screen shows a menacing red image, no text",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 6,
+   "scene": "Madan fallen among the sugarcane, dark red splashes on the leaves and ground, gang silhouettes walking away into the sunset",
+   "chars": [
+    "MADAN",
+    "GANG"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "high-angle"
+  },
+  {
+   "n": 7,
+   "scene": "A quiet Sivaganga village road at dusk with sugarcane fields and palm trees, calm before the storm",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 8,
+   "scene": "Madan standing arrogantly at a village tea stall, villagers looking away nervously",
+   "chars": [
+    "MADAN"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 9,
+   "scene": "Still life of a thick stack of police case files on a desk under a lamp, folders spread open",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 10,
+   "scene": "A police constable watching Madan from a jeep across the road, tense stare",
+   "chars": [
+    "COP",
+    "MADAN"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 11,
+   "scene": "Madan sitting on a motorbike in a narrow lane with his gang around him, smirking and threatening",
+   "chars": [
+    "MADAN",
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 12,
+   "scene": "Madan signing a bond paper at a desk in a government office while an official watches, ceiling fan above",
+   "chars": [
+    "MADAN"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "medium"
+  },
+  {
+   "n": 13,
+   "scene": "Two policemen dragging Madan into a police station at night as he struggles",
+   "chars": [
+    "MADAN",
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 14,
+   "scene": "Still life of a rusty iron jail door with light slanting through the bars",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 15,
+   "scene": "Madan walking out of a prison gate smirking while his gang waits with motorbikes",
+   "chars": [
+    "MADAN",
+    "GANG"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 16,
+   "scene": "Still life of a pile of petition papers on a wooden table with an old clock ticking, tense countdown mood",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 17,
+   "scene": "A village bull-taming arena, a black bull charging through a crowd, young men diving at its hump, dust everywhere",
+   "chars": [
+    "BULL",
+    "CROWD"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 18,
+   "scene": "Two groups of angry men shouting face to face, one group pulling a bull by its rope, near violence",
+   "chars": [
+    "GANG",
+    "BROTHERS"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 19,
+   "scene": "Night in a rural Tamil Nadu courtyard, two brothers sleeping on mats under moonlight",
+   "chars": [
+    "BROTHERS"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 20,
+   "scene": "Shadowy attackers with raised sickles standing over the sleeping brothers, dark red splashes on the wall",
+   "chars": [
+    "GANG",
+    "BROTHERS"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 21,
+   "scene": "Madan and three friends surrendering before a judge's desk in a courtroom",
+   "chars": [
+    "MADAN"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "wide"
+  },
+  {
+   "n": 22,
+   "scene": "A grieving family wailing around two bodies covered in white cloth",
+   "chars": [
+    "RELATIVES"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "medium"
+  },
+  {
+   "n": 23,
+   "scene": "A village temple festival ground with banners, flags and a huge crowd gathering for the bull-taming event",
+   "chars": [
+    "CROWD"
+   ],
+   "mood": "warm golden light",
+   "shot": "wide"
+  },
+  {
+   "n": 24,
+   "scene": "Madan arriving on a motorbike at the festival crowd, scanning around with sharp eyes",
+   "chars": [
+    "MADAN"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 25,
+   "scene": "A bull being released into the arena, young men lunging to grab its hump, dust flying",
+   "chars": [
+    "BULL",
+    "CROWD"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 26,
+   "scene": "A young man's hand gripping the hump of a charging bull, sharp horn near",
+   "chars": [
+    "BULL"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 27,
+   "scene": "Madan and his friend standing near a school wall away from the crowd, unaware, relaxed",
+   "chars": [
+    "MADAN",
+    "FRIEND"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 28,
+   "scene": "A shadowy man behind a tree speaking into a phone, eyes locked on the target",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 29,
+   "scene": "Five motorbikes arriving fast in a cloud of dust, eleven men with sickles and knives, low angle, terrifying",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 30,
+   "scene": "Madan's wide shocked eyes as he sees the gang",
+   "chars": [
+    "MADAN"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 31,
+   "scene": "Madan and his friend sprinting across a dry field, the gang chasing right behind them",
+   "chars": [
+    "MADAN",
+    "FRIEND",
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 32,
+   "scene": "A gang member swinging a sickle through the air, motion blur, sparks of light",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "close-up"
+  },
+  {
+   "n": 33,
+   "scene": "Madan diving into a tall sugarcane field, leaves flying around him",
+   "chars": [
+    "MADAN"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 34,
+   "scene": "Overhead view of a sugarcane field, the gang spreading in from all sides, Madan a small trapped figure in the middle",
+   "chars": [
+    "MADAN",
+    "GANG"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 35,
+   "scene": "Madan cornered with raised hands, attackers lifting sickles over him",
+   "chars": [
+    "MADAN",
+    "GANG"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 36,
+   "scene": "A brutal sickle strike, dark red blood splattering across the cane leaves, violent action, Madan falling",
+   "chars": [
+    "MADAN",
+    "GANG"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 37,
+   "scene": "The gang riding away on motorbikes at dusk, sickles dripping, a still body lying in the field behind",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 38,
+   "scene": "Relatives crying and protesting outside a hospital gate, men shouting for arrests",
+   "chars": [
+    "RELATIVES"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "medium"
+  },
+  {
+   "n": 39,
+   "scene": "Police jeeps racing along a night road with red and blue sirens flashing",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 40,
+   "scene": "Police team kicking open a house door at dawn to arrest young men",
+   "chars": [
+    "COP",
+    "ACCUSED"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 41,
+   "scene": "Three handcuffed young accused standing in a police station line, an officer in front",
+   "chars": [
+    "ACCUSED",
+    "COP"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "medium"
+  },
+  {
+   "n": 42,
+   "scene": "Police officers around a table with a district map and photographs, six teams being assigned, serious faces",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 43,
+   "scene": "Police with torch lights catching a youth hiding in a field at night",
+   "chars": [
+    "COP",
+    "ACCUSED"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 44,
+   "scene": "Seven handcuffed young men lined up in front of a police station with camera flashes",
+   "chars": [
+    "ACCUSED"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "wide"
+  },
+  {
+   "n": 45,
+   "scene": "A young man scrolling on a phone in a dark room, red glow on his face, no text on the screen",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 46,
+   "scene": "A collage of many glowing phone screens floating in the dark showing menacing silhouettes with sickles, no text",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 47,
+   "scene": "Moody flashback silhouette of a man in a lawyer's black coat falling in a lane at night, red tint",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 48,
+   "scene": "Young men posing with sickles for a phone selfie in a field, arrogant grins",
+   "chars": [
+    "GANG"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 49,
+   "scene": "A cyber police officer at a computer blocking many social media profile icons, greyed out, no text",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 50,
+   "scene": "A stern police officer giving a warning at a press conference with microphones in front",
+   "chars": [
+    "COP"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "close-up"
+  },
+  {
+   "n": 51,
+   "scene": "Still life of a torn bail paper lying under a rusty sickle on the ground",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 52,
+   "scene": "Four dark shadowy figures running through night fields while torch beams of police search behind them",
+   "chars": [
+    "GANG",
+    "COP"
+   ],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 53,
+   "scene": "Still life of a heavy iron chain with one broken link, dark red drip, black background",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 54,
+   "scene": "Empty lonely village road at night with two paths splitting, fog, a lone police jeep far away",
+   "chars": [],
+   "mood": "cold blue-teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 55,
+   "scene": "Young men behind iron jail bars with sad faces, light from a small window",
+   "chars": [
+    "ACCUSED"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "medium"
+  },
+  {
+   "n": 56,
+   "scene": "An elderly Tamil mother sitting on the floor of a small house, crying, a lamp lit beside her",
+   "chars": [
+    "RELATIVES"
+   ],
+   "mood": "grey desaturated tones",
+   "shot": "medium"
+  },
+  {
+   "n": 57,
+   "scene": "Still life of a phone with a glowing screen next to handcuffs on a table in the dark",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 58,
+   "scene": "Sunrise over an empty sugarcane field, calm and bittersweet",
+   "chars": [],
+   "mood": "warm golden light",
+   "shot": "wide"
+  }
+ ]
+}

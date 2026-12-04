@@ -47,7 +47,10 @@ redo = {int(x) for x in (os.environ.get("REDO") or "").replace(" ", "").split(",
 only = {int(x) for x in (os.environ.get("ONLY") or "").replace(" ", "").split(",") if x}
 os.makedirs("out", exist_ok=True)
 done, fails = [], 0
-for s in json.load(open(SCENES, encoding="utf-8"))["shots"]:
+_data = json.load(open(SCENES, encoding="utf-8"))   # optional per-case "style" / "end" override the defaults (action cases)
+if _data.get("style"): STYLE = _data["style"]
+if _data.get("end"): END = _data["end"]
+for s in _data["shots"]:
     f = f"out/{s['n']:02d}.jpg"
     if s["n"] in redo and os.path.exists(f): os.remove(f)
     if (only and s["n"] not in only) or (not only and os.path.exists(f)): continue
