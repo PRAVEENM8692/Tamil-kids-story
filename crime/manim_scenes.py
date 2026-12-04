@@ -148,3 +148,35 @@ class NeerajEvidence(Scene):    # neerajgrover: three slips that gave away the c
             arrow = Arrow(b.get_right(), pin.get_left(), buff=0.25, color=GRN, stroke_width=5)
             self.play(FadeIn(b, shift=RIGHT * 0.3), GrowArrow(arrow), run_time=0.9)
         note = T("மறைக்க நினைத்தவர்களைக் காட்டிக்கொடுத்த தடயங்கள்", 28, GRN).to_edge(DOWN, buff=0.6); self.play(FadeIn(note), run_time=0.8); self.wait(2.0)
+
+
+class SalemNineDays(Scene):        # salemtank: from the missing complaint (Aug 22) to the tank (Aug 31), nine days (about 11 s)
+    def construct(self):
+        ttl = title("ஒன்பது நாள்"); self.play(Write(ttl), run_time=1.0)
+        a, b = LEFT * 5.0 + DOWN * 0.2, RIGHT * 5.0 + DOWN * 0.2
+        line = Line(a, b, color=GREY, stroke_width=4); self.play(Create(line), run_time=0.8)
+        ticks = VGroup(*[Line(UP * 0.12, DOWN * 0.12, color=GREY, stroke_width=3).move_to(a + (b - a) * (k / 9)) for k in range(10)]); self.play(FadeIn(ticks), run_time=0.6)
+        d1, d2 = Dot(a, radius=0.18, color=YEL), Dot(b, radius=0.18, color=RED)
+        l1 = VGroup(T("ஆக 22", 32, YEL), T("காணவில்லை என்று புகார்", 22, WHITE, NORMAL)).arrange(DOWN, buff=0.15).next_to(d1, UP, buff=0.4)
+        l2 = VGroup(T("ஆக 31", 32, RED), T("மாடித் தொட்டியில் உடல்", 22, WHITE, NORMAL)).arrange(DOWN, buff=0.15).next_to(d2, UP, buff=0.4)
+        self.play(GrowFromCenter(d1), FadeIn(l1, shift=DOWN * 0.2), run_time=0.9)
+        runner = Dot(a, radius=0.12, color=WHITE); tr = ValueTracker(0)
+        cnt = always_redraw(lambda: T(f"நாள் {int(tr.get_value())}", 40, WHITE).to_edge(DOWN, buff=0.8))
+        self.add(cnt); self.play(runner.animate.move_to(b), tr.animate.set_value(9), run_time=3.6, rate_func=linear)
+        self.play(GrowFromCenter(d2), FadeIn(l2, shift=DOWN * 0.2), run_time=0.9)
+        self.wait(2.5)
+
+class SalemTraces(Scene):          # salemtank: the three traces that led to the arrests, as reported (about 11 s)
+    def construct(self):
+        ttl = title("போலீஸ் பிடித்த தடங்கள்"); self.play(Write(ttl), run_time=1.0)
+        items = [("கையில் 'கணபதி' பச்சை", YEL), ("தெரு சிசிடிவி காட்சிகள்", GRN), ("தங்கமணியின் போன் பதிவுகள்", GRN)]
+        boxes = []
+        for k, (txt, c) in enumerate(items):
+            b = VGroup(RoundedRectangle(corner_radius=0.15, width=5.6, height=0.9, color=c, stroke_width=4), T(txt, 28, WHITE, NORMAL)); b.move_to(LEFT * 3.0 + UP * (1.3 - 1.4 * k)); boxes.append(b)
+        pin = VGroup(Circle(radius=0.55, color=RED, fill_opacity=0.9, stroke_width=0), T("3 பேர்", 30, WHITE)).move_to(RIGHT * 4.2)
+        place = T("செவ்வாய் இரவு கைது", 26, RED).next_to(pin, DOWN, buff=0.35)
+        self.play(FadeIn(pin, scale=1.4), FadeIn(place), run_time=0.8)
+        for b in boxes:
+            arrow = Arrow(b.get_right(), pin.get_left(), buff=0.25, color=GRN, stroke_width=5)
+            self.play(FadeIn(b, shift=RIGHT * 0.3), GrowArrow(arrow), run_time=0.9)
+        self.wait(2.5)

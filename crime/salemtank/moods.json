@@ -1,0 +1,64 @@
+{
+ "hook": {
+  "mood": "thrill",
+  "style": "Audio profile: a gripping Tamil crime-show narrator in the style of popular Tamil true-crime storytellers. Slow and dreadful for the tap and the smell, then breathless and urgent, a hard pause before the last line.",
+  "tags": {
+   "அவிழ்த்ததும்": "[short pause] [shocked]"
+  }
+ },
+ "disclaimer": {
+  "mood": "calm",
+  "style": "Calm, clear and serious like a responsible news reader.",
+  "tags": {}
+ },
+ "discovery": {
+  "mood": "suspense",
+  "style": "Dark and gripping storytelling, calm for the temple trip, then slow and heavy as the smell is noticed, then shocked and trembling at each tank.",
+  "tags": {
+   "அதற்குள்": "[short pause] [shocked]"
+  }
+ },
+ "scene": {
+  "mood": "suspense",
+  "style": "Tense and procedural, building to the question of who she is.",
+  "tags": {
+   "இந்தப் பெண் யார்": "[short pause] [slow]"
+  }
+ },
+ "identity": {
+  "mood": "suspense",
+  "style": "Quiet and heavy, a pause before the tattoo word, then sad and grave for the nine days.",
+  "tags": {
+   "கணபதி": "[short pause] [slow]"
+  }
+ },
+ "police": {
+  "mood": "thrill",
+  "style": "Fast, sharp and energetic like a detective chase, firm on each trace.",
+  "tags": {}
+ },
+ "motive": {
+  "mood": "thrill",
+  "style": "Dark storyteller, soft and friendly in the invitation, then cold and low for the attack, then grave for the sacks, and bitter on the last line.",
+  "tags": {
+   "அடுத்த நொடி": "[short pause] [tense]"
+  }
+ },
+ "arrest": {
+  "mood": "triumph",
+  "style": "Confident, fast and energetic like a hero shot for the police, crisp on each name, then slow and hard on the betrayal line.",
+  "tags": {}
+ },
+ "question": {
+  "mood": "suspense",
+  "style": "Slow, thoughtful and ominous, each question given a pause.",
+  "tags": {}
+ },
+ "ending": {
+  "mood": "sad / subscribe call",
+  "style": "Grave and thoughtful for the lesson, then warm and friendly for the closing call to action.",
+  "tags": {
+   "இதுபோன்ற": "[warm]"
+  }
+ }
+}

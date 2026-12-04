@@ -1,0 +1,509 @@
+{
+ "style": "Indian graphic-novel comic art, bold black ink outlines, cel shading with dramatic shadows, dynamic action poses, motion lines, intense expressive faces, gritty violent crime-thriller mood, rich detail, cinematic composition. ",
+ "end": " Gritty and intense. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Rooftop of an old Salem house at dawn, a blue overhead water tank with its lid half open and a dark stain dripping down its side",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "Extreme close-up of a rusty tap with dirty brownish water dripping, flies buzzing, a trembling hand recoiling",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 3,
+   "scene": "The priest and his son sprinting up narrow concrete stairs to the roof in panic",
+   "chars": [
+    "RAMESH",
+    "GAUTHAM"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 4,
+   "scene": "Top-down view into a green water tank, a stained sack floating on the water, a lid being lifted away",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 5,
+   "scene": "Wide view of Salem rooftops at blood-red dusk, many water tanks on the terraces, crows circling",
+   "chars": [],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 6,
+   "scene": "A police case file and a wooden gavel on a dark desk under a single lamp",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 7,
+   "scene": "A narrow Salem street with old tiled houses and a temple tower in the background, early Monday morning light",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 8,
+   "scene": "Portrait of an old temple priest at the doorway of his small house, ash on his forehead, calm face",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 9,
+   "scene": "The priest with his wife and son walking out of a big South Indian temple gateway with carrying bags",
+   "chars": [
+    "RAMESH",
+    "GAUTHAM"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "wide"
+  },
+  {
+   "n": 10,
+   "scene": "The tired priest entering his house door with bags and turning the tap in the kitchen",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 11,
+   "scene": "Close-up of the priest covering his nose with his angavastram, face twisted in disgust",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 12,
+   "scene": "Father and son climbing stairs to the terrace, low angle, long shadows",
+   "chars": [
+    "RAMESH",
+    "GAUTHAM"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 13,
+   "scene": "Top-down view of a stained white sack floating in water inside an open tank, bloodstain spreading",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 14,
+   "scene": "Close-up of the priest's trembling hands lifting a second tank lid, sweat on his face, terror in his eyes",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 15,
+   "scene": "Extreme close-up of a sack mouth slipping open, a lock of black hair and blood, dark shadows",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 16,
+   "scene": "Extreme close-up of a steel tumbler of water on a kitchen shelf with a thin red streak swirling in it",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 17,
+   "scene": "A police jeep with a flashing light arriving at a narrow street, cops running toward a house",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 18,
+   "scene": "The terrace of the neighbouring house, a third bloodstained sack in a corner, cops pointing and shouting",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 19,
+   "scene": "Top-down view of three bloodstained sacks lined up on a terrace floor, a police tape, harsh daylight",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down"
+  },
+  {
+   "n": 20,
+   "scene": "Forensic experts in white suits dusting for fingerprints on the tank lid on the terrace",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 21,
+   "scene": "Police sniffer dog sniffing the terrace floor, handler holding the leash, tense atmosphere",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 22,
+   "scene": "An inspector standing alone on the terrace staring at the sacks, frustrated and thinking",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 23,
+   "scene": "Extreme close-up of a woman's forearm with a small deity tattoo, dust and a bloodstain, no text",
+   "chars": [
+    "THANGAMANI"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 24,
+   "scene": "Police officers flipping through a thick register and stacks of missing-person files on a table",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 25,
+   "scene": "A tired middle-aged domestic worker washing dishes in a small kitchen, faint smile, soft light",
+   "chars": [
+    "THANGAMANI"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 26,
+   "scene": "Wall calendar with nine squares crossed out with red marker, dim room, a tick of dread",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 27,
+   "scene": "An empty cot with a folded green saree and a lit oil lamp beside it in a quiet small room",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 28,
+   "scene": "A police investigation board with photos connected by red strings, pins and maps, no text",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 29,
+   "scene": "Grainy CCTV-style top view of a narrow Salem street at night with shadowy figures",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "high-angle"
+  },
+  {
+   "n": 30,
+   "scene": "Close-up of a cop's finger scrolling a phone screen with a list of calls and a cell tower icon, no readable text",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 31,
+   "scene": "Thangamani walking away from a house door at evening, looking back, long shadow",
+   "chars": [
+    "THANGAMANI"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 32,
+   "scene": "A police station room, three men on a bench including a young college boy and a cook in an apron, anxious faces, inspector standing",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 33,
+   "scene": "A Tamil newspaper front page lying on a tea-shop bench, men leaning over to read it, headline lines blurred",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 34,
+   "scene": "A dark empty corridor with a single swinging bulb, silhouettes at the far end, flashback mood",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 35,
+   "scene": "A young woman in a pink churidar smiling and approaching an older woman on a street, friendly but sly",
+   "chars": [
+    "NANDINI",
+    "THANGAMANI"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 36,
+   "scene": "Close-up of Nandini whispering with a sweet smile, her eyes cold and calculating",
+   "chars": [
+    "NANDINI"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 37,
+   "scene": "The older woman walking beside the young woman, hopeful, along a dusty road at dusk",
+   "chars": [
+    "THANGAMANI",
+    "NANDINI"
+   ],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  },
+  {
+   "n": 38,
+   "scene": "A lonely tiled house with its door slightly open at dusk, a single dim yellow bulb inside",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 39,
+   "scene": "A lean man standing in a dark doorway in a checked shirt, face half in shadow, menacing low angle",
+   "chars": [
+    "MALIK"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 40,
+   "scene": "A raised heavy wooden log in a fist, a huge shadow on the wall behind, low angle, red light",
+   "chars": [
+    "MALIK"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 41,
+   "scene": "Extreme close-up of a gold chain and bangles in a rough hand, blood smear on the gold",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 42,
+   "scene": "Three silhouettes huddled around a dim bulb whispering, hard shadows on the wall",
+   "chars": [
+    "NANDINI",
+    "MALIK",
+    "SIVARAMAN"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 43,
+   "scene": "Three long shadows on a wall cast over tied sacks, a dark bloodstained floor, nothing else shown",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "wide"
+  },
+  {
+   "n": 44,
+   "scene": "Two blue overhead water tanks on a dark terrace at night, a lid open, a sack at the edge, moonlight",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "high-angle"
+  },
+  {
+   "n": 45,
+   "scene": "Extreme close-up of murky red-tinged water flowing from a tap into a steel pot, dramatic light",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 46,
+   "scene": "A night raid, police vehicles with flashing lights and cops with torches rushing along a lane",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 47,
+   "scene": "Inspector pointing at a map and pinned CCTV stills on a wall, team around him, confident hero shot",
+   "chars": [
+    "COP"
+   ],
+   "mood": "warm gold light",
+   "shot": "low-angle"
+  },
+  {
+   "n": 48,
+   "scene": "Nandini in handcuffs with her head down, a woman constable and a cop on each side, police station night",
+   "chars": [
+    "NANDINI",
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 49,
+   "scene": "Malik Basha handcuffed, defiant glare at the camera, two cops gripping his arms",
+   "chars": [
+    "MALIK",
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "close-up"
+  },
+  {
+   "n": 50,
+   "scene": "Sivaraman handcuffed and trembling, sweat on his face, cops behind him",
+   "chars": [
+    "SIVARAMAN",
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 51,
+   "scene": "Evidence close-up: a torn faded green saree and a pair of cheap slippers on a dusty floor with a police marker",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 52,
+   "scene": "The three arrested walked away by police at sunrise, warm gold light, low angle",
+   "chars": [
+    "NANDINI",
+    "MALIK",
+    "SIVARAMAN",
+    "COP"
+   ],
+   "mood": "warm gold light",
+   "shot": "low-angle"
+  },
+  {
+   "n": 53,
+   "scene": "The old priest sitting alone on temple steps looking up toward his roof tank, thoughtful",
+   "chars": [
+    "RAMESH"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 54,
+   "scene": "A locked house with a padlock on its door and a water tank on the roof above it, dusty, eerie",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 55,
+   "scene": "Silhouette of an overhead water tank on a roof against a dark sky, flies swarming",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 56,
+   "scene": "A bulletin board covered with torn faded missing-person notices, one with an unclear photo, no text",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 57,
+   "scene": "A woman at a bus stop looking at her phone while a stranger beckons from the shadows at the edge of the frame",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 58,
+   "scene": "Three-panel comic: a dripping tap, a forearm tattoo, an overhead water tank, torn panel borders",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 59,
+   "scene": "Silhouette of Salem rooftops and water tanks under a stormy night sky, one tank glowing red",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 60,
+   "scene": "A detective desk with file folders, a coffee cup and a lamp, quiet night",
+   "chars": [],
+   "mood": "natural warm daylight",
+   "shot": "medium"
+  }
+ ]
+}
