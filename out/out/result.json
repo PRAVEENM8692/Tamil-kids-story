@@ -1,0 +1,10 @@
+{
+ "gpu": "Tesla T4",
+ "w": 832,
+ "h": 480,
+ "frames": 49,
+ "steps": 30,
+ "t2v": 425.7,
+ "i2v": "FAILED: WanPipeline.__call__() got an unexpected keyword argument 'image'",
+ "total_s": 793.5
+}
