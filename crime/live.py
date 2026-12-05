@@ -109,6 +109,7 @@ def stream():
     run("ffmpeg", "-v", "warning", "-re", "-f", "concat", "-safe", "0", "-i", f"{WORK}/list.txt", "-c", "copy", "-f", "flv", url)
     print(f"stream pushed for {(time.time() - t0) / 60:.1f} min")
     time.sleep(20)       # auto-stop ends the broadcast once the stream goes quiet; then it is kept as a video
+    T = token()          # the first token has expired after an hour-long stream
     st = api("GET", f"liveBroadcasts?part=status&id={b['id']}", T)["items"][0]["status"]
     print("broadcast status:", st.get("lifeCycleStatus"), "| privacy:", st.get("privacyStatus"))
 
