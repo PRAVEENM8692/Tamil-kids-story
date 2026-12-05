@@ -5,6 +5,21 @@ r = requests.post("https://oauth2.googleapis.com/token", timeout=60, data={"clie
 r.raise_for_status(); T = r.json()["access_token"]; H = {"Authorization": f"Bearer {T}"}
 print("key permissions:", [s.rsplit("/", 1)[-1] for s in requests.get("https://oauth2.googleapis.com/tokeninfo", params={"access_token": T}, timeout=60).json().get("scope", "").split()])
 
+if os.environ.get("MODE") == "list":
+    up = requests.get(f"{API}/channels", headers=H, params={"part": "contentDetails", "mine": "true"}, timeout=60).json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, tok = [], None
+    while True:
+        d = requests.get(f"{API}/playlistItems", headers=H, params={"part": "contentDetails", "playlistId": up, "maxResults": 50, **({"pageToken": tok} if tok else {})}, timeout=60).json()
+        ids += [i["contentDetails"]["videoId"] for i in d.get("items", [])]
+        tok = d.get("nextPageToken")
+        if not tok: break
+    for k in range(0, len(ids), 50):
+        for v in requests.get(f"{API}/videos", headers=H, params={"part": "snippet,status,contentDetails", "id": ",".join(ids[k:k+50])}, timeout=60).json().get("items", []):
+            print("VID", v["id"], v["status"]["privacyStatus"], v["contentDetails"]["duration"], v["snippet"]["publishedAt"][:10], v["snippet"]["title"][:70])
+    for pl in requests.get(f"{API}/playlists", headers=H, params={"part": "snippet,status", "mine": "true", "maxResults": 50}, timeout=60).json().get("items", []):
+        print("PL", pl["id"], pl["status"]["privacyStatus"], pl["snippet"]["title"])
+    raise SystemExit(0)
+
 def find_shorts():
     up = requests.get(f"{API}/channels", headers=H, params={"part": "contentDetails", "mine": "true"}, timeout=60).json()["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
     out, tok = [], None

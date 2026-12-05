@@ -1,6 +1,11 @@
 name: Crime Playlists
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'list = only print videos and playlists'
+        required: false
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -8,6 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     env:
+      MODE: ${{ github.event.inputs.mode }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
