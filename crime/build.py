@@ -52,18 +52,33 @@ with open(f"{WORK}/pics.txt", "w") as f:
 # ---- camera motion + effects (plan.json "motion": true): every picture becomes a short clip with a slow push-in / pull-out / pan, and an optional
 # plan "pictures" field "fx": zoomin | zoomout | panl | panr | shake | flash (white flash + push-in) | cctv (grey-green CCTV look) | paper (old newspaper look).
 MOTION = bool(plan.get("motion"))
-if MOTION:
+# ---- AI video clips made by hand (YouTube Create / Google Flow, free): CLIPS/NN.mp4 plays in place of picture NN (muted, the narration
+# and BGM go on top). A clip shorter than its scene holds its last frame; a longer one is cut. Vertical clips sit over a blurred copy.
+CLIPS = os.environ.get("CLIPS") or "clips"
+HANDCLIPS = {int(f[:2]): f"{CLIPS}/{f}" for f in sorted(os.listdir(CLIPS)) if re.match(r"\d\d\.mp4$", f)} if os.path.isdir(CLIPS) else {}
+if HANDCLIPS: print(f"hand-made AI clips: {sorted(HANDCLIPS)}")
+USE_CLIPS = MOTION or bool(HANDCLIPS)
+if USE_CLIPS:
     FX = {p["n"]: p.get("fx") for p in plan["pictures"] if p.get("fx")}
     cycle = ["zoomin", "panl", "zoomout", "panr"]
     with open(f"{WORK}/clips.txt", "w") as cf:
         for k, (ts, n) in enumerate(shots):
             end = shots[k + 1][0] if k + 1 < len(shots) else TOTAL + 1.5
             d = max(end - ts, 0.5); F = int(round(d * FPS)); fx = FX.get(n) or cycle[k % 4]
+            out = f"{WORK}/c{k:03d}.mp4"
+            if n in HANDCLIPS:
+                fit = (f"[0:v]fps={FPS},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24,eq=brightness=-0.25[bg];"
+                       f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,tpad=stop_mode=clone:stop_duration={d:.2f},setsar=1,format=yuv420p[v]")
+                run("ffmpeg", "-v", "error", "-y", "-i", HANDCLIPS[n], "-filter_complex", fit, "-map", "[v]", "-an",
+                    "-frames:v", str(F), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", out)
+                cf.write(f"file '{os.path.abspath(out)}'\n"); continue
+            if not MOTION: fx = "still"
             ctr = "x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
             zp = {"zoomin": f"z='1+0.10*on/{F}':{ctr}", "zoomout": f"z='1.10-0.10*on/{F}':{ctr}",
                   "panl": f"z=1.10:x='(iw-iw/zoom)*(1-on/{F})':y='ih/2-(ih/zoom/2)'", "panr": f"z=1.10:x='(iw-iw/zoom)*on/{F}':y='ih/2-(ih/zoom/2)'",
                   "shake": f"z=1.08:x='iw/2-(iw/zoom/2)+26*sin(on*1.9)':y='ih/2-(ih/zoom/2)+18*cos(on*2.7)'",
-                  "flash": f"z='1+0.14*on/{F}':{ctr}", "cctv": f"z='1+0.05*on/{F}':{ctr}", "paper": f"z='1+0.06*on/{F}':{ctr}"}[fx if fx in ("zoomin", "zoomout", "panl", "panr", "shake", "flash", "cctv", "paper") else "zoomin"]
+                  "flash": f"z='1+0.14*on/{F}':{ctr}", "cctv": f"z='1+0.05*on/{F}':{ctr}", "paper": f"z='1+0.06*on/{F}':{ctr}",
+                  "still": f"z=1:{ctr}"}[fx if fx in ("zoomin", "zoomout", "panl", "panr", "shake", "flash", "cctv", "paper", "still") else "zoomin"]
             post = {"flash": ",fade=t=in:st=0:d=0.30:color=white", "cctv": ",format=gray,format=rgb24,colorchannelmixer=rr=0.55:gg=1.0:bb=0.6,eq=contrast=1.25:brightness=-0.06,noise=alls=22:allf=t,vignette=PI/4",
                     "paper": ",colorchannelmixer=.393:.769:.189:0:.349:.686:.168:0:.272:.534:.131:0:0:0:0:1,eq=contrast=1.1,noise=alls=14:allf=t,vignette=PI/3.5"}.get(fx, "")
             out = f"{WORK}/c{k:03d}.mp4"
@@ -188,8 +203,8 @@ run("ffmpeg", "-v", "error", "-y", *ins, "-i", bgm_in, *sin, "-filter_complex", 
 print(f"sound effects placed: {len(sfx)}")
 
 # ---- the video
-run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{WORK}/{'clips' if MOTION else 'pics'}.txt", "-i", f"{WORK}/sound.wav",
-    "-vf", f"fps={FPS},ass={WORK}/tags.ass,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "23", *([] if MOTION else ["-tune", "stillimage"]),
+run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{WORK}/{'clips' if USE_CLIPS else 'pics'}.txt", "-i", f"{WORK}/sound.wav",
+    "-vf", f"fps={FPS},ass={WORK}/tags.ass,format=yuv420p", "-c:v", "libx264", "-preset", "medium", "-crf", "23", *([] if USE_CLIPS else ["-tune", "stillimage"]),
     "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", f"{WORK}/main.mp4")
 
 # ---- Manim animations: full-frame clips laid over the pictures from their cue for their own length (plan.json "animations": [{"sec","cue","clip","for"}])
