@@ -6,7 +6,7 @@ def log(*a):
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.35", "transformers", "accelerate", "ftfy", "imageio-ffmpeg"], check=True)
 import torch
 log("torch", torch.__version__, "gpu", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "NONE")
-from diffusers import WanPipeline, AutoencoderKLWan
+from diffusers import WanPipeline, WanImageToVideoPipeline, AutoencoderKLWan
 from diffusers.utils import export_to_video, load_image
 cfg = {}  # __CFG__
 W, H = cfg.get("w", 832), cfg.get("h", 480)
@@ -30,9 +30,12 @@ for name, img in jobs:
         s = time.time()
         kw = dict(prompt=PROMPT, negative_prompt=NEG, height=H, width=W, num_frames=FRAMES,
                   num_inference_steps=STEPS, guidance_scale=5.0)
+        run = pipe
         if img:
             kw["image"] = load_image(img).resize((W, H))
-        frames = pipe(**kw).frames[0]
+            run = WanImageToVideoPipeline.from_pipe(pipe)   # same 5B weights, image-to-video mode
+            run.enable_model_cpu_offload()
+        frames = run(**kw).frames[0]
         p = f"/kaggle/working/out/{name}.mp4"
         export_to_video(frames, p, fps=24)
         res[name] = round(time.time() - s, 1)
