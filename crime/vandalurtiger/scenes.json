@@ -1,0 +1,90 @@
+{
+ "style": "Indian graphic-novel comic art, bold black ink outlines, cel shading with dramatic shadows, dynamic action poses, motion lines, intense expressive faces, gritty thriller mood, rich detail, cinematic composition. ",
+ "end": " Gritty and intense. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Vandalur zoo rescue centre enclosure at dawn, a heavy iron cage door hanging open, empty cage, thin mist and long shadows",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "Extreme close-up of a broken iron latch hanging loose on a cage door, scratch marks, cold dawn light",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 3,
+   "scene": "A huge tiger prowling through dense bushes at dusk, glowing amber eyes, branches parting, menacing",
+   "chars": [
+    "TIGER"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low angle"
+  },
+  {
+   "n": 4,
+   "scene": "Zoo staff discovering the empty enclosure in the morning, shocked faces, one man pointing at the open cage",
+   "chars": [
+    "OFFICER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 5,
+   "scene": "Police vehicle with a loudspeaker and red flashing light in a village street, villagers hurrying indoors and shutting doors, tense dusk",
+   "chars": [
+    "COP"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 6,
+   "scene": "Top-down drone view over a dense green zoo forest with a small orange shape of a tiger hidden between trees, drone light beam",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 7,
+   "scene": "Armed commandos and a veterinarian with a tranquilizer dart gun advancing through thick bushes, torches and rifles raised",
+   "chars": [
+    "OFFICER"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 8,
+   "scene": "The injured tiger limping through a thicket, swollen front leg, caught in a drone spotlight, snarling at the camera",
+   "chars": [
+    "TIGER"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "close-up"
+  },
+  {
+   "n": 9,
+   "scene": "A closed zoo main gate with police barricades and tape at night, empty road, one flickering street lamp",
+   "chars": [
+    "COP"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 10,
+   "scene": "Two glowing amber tiger eyes in pitch darkness among leaves, only eyes and faint stripes visible, silence",
+   "chars": [
+    "TIGER"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  }
+ ]
+}
