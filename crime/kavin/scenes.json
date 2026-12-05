@@ -1,0 +1,484 @@
+{
+ "style": "Indian graphic-novel comic art, bold black ink outlines, cel shading with dramatic shadows, dynamic action poses, motion lines, intense expressive faces, gritty violent crime-thriller mood, rich detail, cinematic composition. ",
+ "end": " Gritty and intense. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Quiet Tirunelveli road at dusk, a motorbike lying on its side in the middle of the tar road, one sandal nearby, long shadows",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "Extreme close-up of a curved sickle lying on a tar road, harsh red evening light",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 3,
+   "scene": "Surjith standing in dramatic silhouette on the road holding a sickle, red-orange sky behind him",
+   "chars": [
+    "SURJITH"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 4,
+   "scene": "Saravanan and Krishnakumari side by side in khaki police uniforms, stern faces, split dramatic lighting",
+   "chars": [
+    "SARAVANAN",
+    "KRISHNAKUMARI"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 5,
+   "scene": "Madurai High Court building under a stormy sky, tall pillars, lightning in the distance",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 6,
+   "scene": "Kavin smiling on a village road under coconut palms near Arumugamangalam, golden evening light",
+   "chars": [
+    "KAVIN"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 7,
+   "scene": "Kavin working at a laptop in a glass-walled Chennai software office, city towers outside",
+   "chars": [
+    "KAVIN"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 8,
+   "scene": "Kavin's father and mother proudly looking at their son in their small village house, warm lamp light",
+   "chars": [
+    "KAVIN",
+    "FATHER",
+    "MOTHER"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 9,
+   "scene": "Subhashini in her white coat at the desk of a small Siddha clinic in Tirunelveli, herbs on shelves",
+   "chars": [
+    "SUBHASHINI"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 10,
+   "scene": "Subhashini's family sitting stiffly in a living room, arms crossed, disapproving faces, harsh shadows",
+   "chars": [
+    "SARAVANAN",
+    "KRISHNAKUMARI"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 11,
+   "scene": "Palayamkottai street in Tirunelveli at sunset, small clinic building with a signboard without text, motorbikes parked",
+   "chars": [],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 12,
+   "scene": "Kavin parking his bike outside the clinic and walking in, carrying a worried look",
+   "chars": [
+    "KAVIN"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 13,
+   "scene": "Surjith watching from the clinic doorway with a cold unreadable stare, half his face in shadow",
+   "chars": [
+    "SURJITH"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 14,
+   "scene": "Two young men riding one motorbike down a street at dusk, seen from behind, one looking trusting",
+   "chars": [
+    "KAVIN",
+    "SURJITH"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 15,
+   "scene": "Long empty street at dusk, the small clinic far behind a speeding motorbike, tense atmosphere",
+   "chars": [],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 16,
+   "scene": "Extreme close-up of Surjith's hand pulling a curved sickle from under his shirt, red light",
+   "chars": [
+    "SURJITH"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 17,
+   "scene": "Kavin running in panic along the road, Surjith chasing with a raised sickle, low angle, motion lines",
+   "chars": [
+    "KAVIN",
+    "SURJITH"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 18,
+   "scene": "Silhouette of Surjith swinging a sickle down at a fallen Kavin, red-orange sky, dramatic action",
+   "chars": [
+    "KAVIN",
+    "SURJITH"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "silhouette"
+  },
+  {
+   "n": 19,
+   "scene": "Kavin lying motionless on the road beside a fallen motorbike, distant shocked bystanders, grey sky",
+   "chars": [
+    "KAVIN"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "top-down"
+  },
+  {
+   "n": 20,
+   "scene": "Kavin's mother running toward the road screaming, hands raised, crowd behind her",
+   "chars": [
+    "MOTHER"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 21,
+   "scene": "Surjith walking into Palayamkottai police station with head down, two constables beside him, evening light",
+   "chars": [
+    "SURJITH"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 22,
+   "scene": "Close-up of a police station complaint register and a pen writing, desk lamp glow",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 23,
+   "scene": "Saravanan and Krishnakumari in uniform standing in front of a police quarters house, grave faces",
+   "chars": [
+    "SARAVANAN",
+    "KRISHNAKUMARI"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 24,
+   "scene": "Kavin's family weeping and furious in a hospital corridor, mother clutching father",
+   "chars": [
+    "MOTHER",
+    "FATHER"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 25,
+   "scene": "Kavin's father speaking angrily to a crowd of reporters with microphones, flashing cameras",
+   "chars": [
+    "FATHER"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 26,
+   "scene": "A large street protest crowd with blank placards and flags, dust and shouting faces",
+   "chars": [],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 27,
+   "scene": "Chennai government secretariat building at early morning, tense grey sky",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 28,
+   "scene": "A thick case file being handed across a desk to a CB-CID officer, stamp on the cover without text",
+   "chars": [
+    "OFFICER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 29,
+   "scene": "Surjith behind iron bars of a prison cell door closing, harsh cold light",
+   "chars": [
+    "SURJITH"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 30,
+   "scene": "Saravanan in khaki being led away by officers, his cap removed, crowd watching",
+   "chars": [
+    "SARAVANAN",
+    "OFFICER"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 31,
+   "scene": "Evidence wall with a phone tower map, call record sheets and photos linked by red string, officer studying it",
+   "chars": [
+    "OFFICER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 32,
+   "scene": "Jayapaul and Surjith on a motorbike at night on a dark road, glancing back fearfully",
+   "chars": [
+    "JAYAPAUL",
+    "SURJITH"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 33,
+   "scene": "A judge shaking his head and rejecting a bail petition, courtroom, stern lighting",
+   "chars": [
+    "JUDGE"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 34,
+   "scene": "Kavin's father standing alone at his village house gate at night, long shadows, worried",
+   "chars": [
+    "FATHER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 35,
+   "scene": "Armed policemen with rifles guarding the village house gate at night",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 36,
+   "scene": "Kavin's family sitting in a sit-in protest on a village street, holding his portrait without text",
+   "chars": [
+    "MOTHER",
+    "FATHER"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 37,
+   "scene": "Split image: a khaki officer in handcuffs on the left, an empty police chair with a cap on it on the right",
+   "chars": [
+    "SARAVANAN"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 38,
+   "scene": "Krishnakumari hiding in a dim room with curtains drawn, phone switched off, glancing at the door",
+   "chars": [
+    "KRISHNAKUMARI"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 39,
+   "scene": "Police jeeps racing along a country road at dawn, dust trailing, search teams inside",
+   "chars": [],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 40,
+   "scene": "A CB-CID deputy superintendent leading a special team raid on a house, officers rushing in",
+   "chars": [
+    "OFFICER"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 41,
+   "scene": "Extreme close-up of handcuffs clicking shut on a woman's wrists",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 42,
+   "scene": "Krishnakumari with her face covered by a cloth being escorted by women police to a hospital",
+   "chars": [
+    "KRISHNAKUMARI"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 43,
+   "scene": "A huge tall stack of chargesheet pages on a desk, officer's hand placing another file on top",
+   "chars": [
+    "OFFICER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 44,
+   "scene": "Madurai High Court building under a violent storm, dark clouds, a single lit window",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 45,
+   "scene": "A High Court judge in black robe reading an order, courtroom, dramatic side light",
+   "chars": [
+    "JUDGE"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 46,
+   "scene": "A phone tower map with two separate glowing phone locations that never touch, cold blue light",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 47,
+   "scene": "Saravanan and Krishnakumari walking out of the court gate side by side, free, uncertain faces",
+   "chars": [
+    "SARAVANAN",
+    "KRISHNAKUMARI"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 48,
+   "scene": "Kavin's mother and father sitting on a road in protest, holding their son's photo, crowd behind",
+   "chars": [
+    "MOTHER",
+    "FATHER"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 49,
+   "scene": "The Supreme Court of India building in Delhi at dusk, grand dome, long shadows",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 50,
+   "scene": "A crowd holding candles at a night vigil, silhouettes, warm flames in the dark",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "wide"
+  },
+  {
+   "n": 51,
+   "scene": "A long row of burning candles stretching into darkness, each with a faint human silhouette behind",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "low-angle"
+  },
+  {
+   "n": 52,
+   "scene": "A police station at night with a huge question-shaped shadow falling over its door",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 53,
+   "scene": "Scales of justice half in light and half in shadow on a court table",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 54,
+   "scene": "An empty courtroom corridor with a single light at the end, long shadows",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 55,
+   "scene": "Kavin's smiling portrait on a small memorial table with a lit oil lamp and flowers",
+   "chars": [
+    "KAVIN"
+   ],
+   "mood": "warm gold light",
+   "shot": "close-up"
+  },
+  {
+   "n": 56,
+   "scene": "An empty courtroom with a judge's chair and a ray of light falling across the floor",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "wide"
+  }
+ ]
+}
