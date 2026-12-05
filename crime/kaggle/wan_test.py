@@ -21,25 +21,30 @@ pipe.enable_model_cpu_offload()
 log("model loaded")
 res = {"gpu": torch.cuda.get_device_name(0), "w": W, "h": H, "frames": FRAMES, "steps": STEPS}
 os.makedirs("/kaggle/working/out", exist_ok=True)
-jobs = [("t2v", None)]
-img_url = cfg.get("image_url")
-if img_url:
-    jobs.append(("i2v", img_url))
-for name, img in jobs:
+# cfg["clips"] = [{"name": "sullan_01", "image_url": ..., "prompt": ...}, ...] animates episode pictures; otherwise the old t2v/i2v test
+if cfg.get("clips"):
+    jobs = [(c["name"], c["image_url"], c.get("prompt") or PROMPT) for c in cfg["clips"]]
+else:
+    jobs = [("t2v", None, PROMPT)] + ([("i2v", cfg["image_url"], PROMPT)] if cfg.get("image_url") else [])
+i2v_pipe = None
+for name, img, prompt in jobs:
     try:
         s = time.time()
-        kw = dict(prompt=PROMPT, negative_prompt=NEG, height=H, width=W, num_frames=FRAMES,
+        kw = dict(prompt=prompt, negative_prompt=NEG, height=H, width=W, num_frames=FRAMES,
                   num_inference_steps=STEPS, guidance_scale=5.0)
         run = pipe
         if img:
-            kw["image"] = load_image(img).resize((W, H))
-            run = WanImageToVideoPipeline.from_pipe(pipe)   # same 5B weights, image-to-video mode
-            run.enable_model_cpu_offload()
+            kw["image"] = load_image(img).convert("RGB").resize((W, H))
+            if i2v_pipe is None:
+                i2v_pipe = WanImageToVideoPipeline.from_pipe(pipe)   # same 5B weights, image-to-video mode
+                i2v_pipe.enable_model_cpu_offload()
+            run = i2v_pipe
         frames = run(**kw).frames[0]
         p = f"/kaggle/working/out/{name}.mp4"
         export_to_video(frames, p, fps=24)
         res[name] = round(time.time() - s, 1)
         log(name, "done in", res[name], "s")
+        json.dump(res, open("/kaggle/working/out/result.json", "w"), indent=1)
     except Exception as e:
         traceback.print_exc()
         res[name] = "FAILED: " + str(e)[:300]

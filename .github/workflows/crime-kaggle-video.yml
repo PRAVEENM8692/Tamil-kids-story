@@ -17,6 +17,12 @@ on:
       steps:
         description: "denoising steps"
         default: "30"
+      episode:
+        description: "episode folder to animate (e.g. sullan); empty = test"
+        default: ""
+      pics:
+        description: "picture numbers for the episode, e.g. 1,4,6 or 1-58"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -40,6 +46,8 @@ jobs:
           SIZE: ${{ github.event.inputs.size }}
           FRAMES: ${{ github.event.inputs.frames }}
           STEPS: ${{ github.event.inputs.steps }}
+          EPISODE: ${{ github.event.inputs.episode }}
+          PICS: ${{ github.event.inputs.pics }}
         run: |
           test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
           mkdir -p /tmp/k && cp crime/kaggle/* /tmp/k/
@@ -48,7 +56,18 @@ jobs:
           w, h = os.environ["SIZE"].lower().split("x")
           cfg = {"w": int(w), "h": int(h), "frames": int(os.environ["FRAMES"]), "steps": int(os.environ["STEPS"])}
           if os.environ.get("PROMPT"): cfg["prompt"] = os.environ["PROMPT"]
-          if os.environ.get("IMAGE"):
+          ep = os.environ.get("EPISODE")
+          if ep:
+              sc = json.load(open(f"crime/{ep}/scenes.json"))
+              shots = {x["n"]: x for x in sc["shots"]}
+              nums = []
+              for part in (os.environ.get("PICS") or "1-%d" % max(shots)).split(","):
+                  a, _, b = part.partition("-"); nums += range(int(a), int(b or a) + 1)
+              base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/pics-{ep}"
+              cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": f"{base}/{n:02d}.jpg",
+                               "prompt": sc["style"] + shots[n]["scene"] + ", " + shots[n].get("mood", "") +
+                                         ", natural motion, cinematic camera move, keep the same faces and comic art style"} for n in nums if n in shots]
+          elif os.environ.get("IMAGE"):
               cfg["image_url"] = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/{os.environ['GITHUB_SHA']}/{os.environ['IMAGE']}"
           p = "/tmp/k/wan_test.py"; s = open(p).read()
           open(p, "w").write(s.replace("cfg = {}  # __CFG__", "cfg = " + json.dumps(cfg)))
