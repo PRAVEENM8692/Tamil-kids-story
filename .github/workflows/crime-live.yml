@@ -1,0 +1,36 @@
+name: Crime Live Marathon
+on:
+  workflow_dispatch:
+    inputs:
+      cases:
+        description: "case folders in play order (each: its first Short, then the full episode)"
+        default: "sullan,tanishq,uthra,salemheist,khaleeli,alavandar,senji1,senji2"
+      minutes:
+        description: "target length in minutes (stops adding cases once reached; max about 300)"
+        default: "60"
+      privacy:
+        description: "private | unlisted | public"
+        default: "private"
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      CASES: ${{ github.event.inputs.cases }}
+      MINUTES: ${{ github.event.inputs.minutes }}
+      PRIVACY: ${{ github.event.inputs.privacy }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg fonts-noto-core libass9
+          pip install requests
+      - name: Fetch and encode the videos
+        run: python3 crime/live.py prepare
+      - name: Go live
+        run: python3 crime/live.py stream
