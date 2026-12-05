@@ -1,6 +1,33 @@
 {
- "hook": {"mood": "thrill", "style": "Audio profile: a gripping Tamil crime-news narrator, breaking-news urgency. Slow and eerie for the quiet night, a hard pause, then shocked and hushed for the empty cage, final line low and ominous.", "tags": {"கூண்டு காலி": "[short pause] [shocked]"}},
- "escape": {"mood": "suspense", "style": "Dark, tense storytelling, steady for the facts, then a sudden gasp of shock at the vanished tiger.", "tags": {"புலி மாயம்": "[short pause] [shocked]"}},
- "search": {"mood": "thrill", "style": "Fast, urgent, breathless like live breaking news, rising energy through the list of drones, commandos and doctors.", "tags": {}},
- "ending": {"mood": "suspense", "style": "Calm and grave for the facts, then slow, hushed and chilling on the final question, with a long pause before the last line.", "tags": {"ஒரே கேள்வி": "[short pause]"}}
+ "hook": {
+  "mood": "thrill",
+  "style": "Audio profile: a gripping Tamil crime-news narrator, breaking-news urgency. Slow and eerie for the quiet night, a hard pause, then shocked and hushed for the empty cage, final line low and ominous.",
+  "tags": {
+   "கூண்டு காலி": "[short pause] [shocked]"
+  }
+ },
+ "escape": {
+  "mood": "suspense",
+  "style": "Dark, tense storytelling, steady for the facts, then a sudden gasp of shock at the vanished tiger.",
+  "tags": {
+   "புலி மாயம்": "[short pause] [shocked]"
+  }
+ },
+ "search": {
+  "mood": "thrill",
+  "style": "Fast, urgent, breathless like live breaking news, rising energy through the list of drones, commandos and doctors.",
+  "tags": {}
+ },
+ "ending": {
+  "mood": "suspense",
+  "style": "Calm and grave for the facts, then slow, hushed and chilling on the final question, with a long pause before the last line.",
+  "tags": {
+   "ஒரே கேள்வி": "[short pause]"
+  }
+ },
+ "update": {
+  "mood": "thrill",
+  "style": "Clear, urgent breaking-news sign-off, confident and inviting.",
+  "tags": {}
+ }
 }
