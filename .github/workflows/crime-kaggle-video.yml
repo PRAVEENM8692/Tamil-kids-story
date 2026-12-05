@@ -64,6 +64,7 @@ jobs:
           for i in $(seq 1 220); do
             S=$(kaggle kernels status "$K" 2>&1 || true); echo "$(date +%T) $S"
             echo "$S" | grep -qiE 'complete' && break
+            if echo "$S" | grep -qi 'queued'; then Q=$((${Q:-0}+1)); [ $Q -ge 40 ] && { echo "Still QUEUED after 40 min: Kaggle gave no GPU (check phone verification / weekly GPU quota)"; exit 1; }; fi
             echo "$S" | grep -qiE 'error|cancel' && { kaggle kernels output "$K" -p out || true; cat out/*.log 2>/dev/null | tail -80; exit 1; }
             sleep 60
           done
