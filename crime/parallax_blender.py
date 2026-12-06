@@ -24,6 +24,9 @@ s = 1 if idx % 2 == 0 else -1
 co.rotation_euler = (0, 0, 0)
 co.location = (-0.25 * s, 0, 3.3); co.keyframe_insert("location", frame=1)
 co.location = (0.25 * s, 0, 2.7); co.keyframe_insert("location", frame=sc.frame_end)
-for f in co.animation_data.action.fcurves:
-    for k in f.keyframe_points: k.interpolation = "LINEAR"
+try:
+    for f in co.animation_data.action.fcurves:
+        for k in f.keyframe_points: k.interpolation = "LINEAR"
+except Exception as ex:
+    print("keep default easing:", ex)
 bpy.ops.render.render(animation=True)
