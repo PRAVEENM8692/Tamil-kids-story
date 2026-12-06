@@ -15,7 +15,7 @@ for s in json.load(open(f"crime/{CASE}/shorts.json", encoding="utf-8")):
     if s["title"] in have: print("exists:", s["title"]); continue
     desc = f"{s['desc']}\n\n▶ முழு எபிசோட் இங்கே: {FULL}\n\n#Shorts #SolvedCrimeFiles #TamilCrime #TrueCrimeTamil"
     body = {"snippet": {"title": s["title"], "description": desc, "tags": ["tamil true crime", "solved crime files", "shorts", "crime story tamil"], "categoryId": "22", "defaultLanguage": "ta", "defaultAudioLanguage": "ta"},
-            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True}}
+            "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, **({"publishAt": os.environ["PUBLISH_AT"]} if os.environ.get("PUBLISH_AT") else {})}}
     f = f"shorts/{s['id']}.mp4"; size = os.path.getsize(f)
     i = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", timeout=120, headers={**H, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Length": str(size), "X-Upload-Content-Type": "video/mp4"}, json=body)
     if i.status_code >= 400: raise SystemExit(f"start refused: {i.status_code} {i.text[:300]}")

@@ -5,6 +5,9 @@ on:
       case:
         description: "case folder, e.g. alavandar (the built video comes from the branch video-<case>)"
         default: "alavandar"
+      publish_at:
+        description: "optional schedule, RFC3339 UTC e.g. 2026-12-06T19:30:00Z (private until then); empty = stays private"
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -16,6 +19,7 @@ jobs:
       YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       CASE: ${{ github.event.inputs.case }}
+      PUBLISH_AT: ${{ github.event.inputs.publish_at }}
       THUMB: assets/crime_${{ github.event.inputs.case }}_thumb.jpg
     steps:
       - uses: actions/checkout@v4
