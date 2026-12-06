@@ -1,0 +1,537 @@
+{
+ "style": "Indian graphic-novel comic art, bold black ink outlines, cel shading with dramatic shadows, dynamic action poses, motion lines, intense expressive faces, gritty violent crime-thriller mood, rich detail, cinematic composition. ",
+ "end": " Gritty and intense. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "scene": "Dark village bedroom at night, a man lying motionless on a bed under a mosquito net, a long snake shadow crawling up the wall",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 2,
+   "scene": "A limp hand hanging off the edge of a bed, moonlight through a barred window",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up"
+  },
+  {
+   "n": 3,
+   "scene": "Extreme close-up of a krait's head with forked tongue, hissing, red glow in its eyes",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 4,
+   "scene": "A dark hand holding a cloth sack open beside a doorway at night, something coiled inside",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 5,
+   "scene": "A small tiled-roof house on a quiet street at night, a single lit window, coconut trees, ominous mist",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 6,
+   "scene": "Morning in Pothaturpettai, a small Tamil Nadu town street with a government school building and auto-rickshaws, warm sunlight",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "wide"
+  },
+  {
+   "n": 7,
+   "scene": "Ganesan in a school science lab holding test tubes, shelves of bottles behind him",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 8,
+   "scene": "Close-up of Ganesan's gentle tired face, soft smile",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "warm gold light",
+   "shot": "close-up"
+  },
+  {
+   "n": 9,
+   "scene": "Ganesan eating dinner on the floor of a modest home with two grown sons sitting opposite, warm lamp light, the sons' faces half in shadow",
+   "chars": [
+    "GANESAN",
+    "MOHANRAJ",
+    "HARIHARAN"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 10,
+   "scene": "Top-down view of Ganesan asleep on a bed in a dark room, moonlight stripe across the blanket, a faint shadow near the floor",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 11,
+   "scene": "Extreme close-up of a black-and-white banded krait snake coiled on a floor, striking pose",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 12,
+   "scene": "Close-up of Ganesan's pale lifeless face on a pillow, two bite marks on his neck",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 13,
+   "scene": "A small-town Tamil Nadu police station at early morning, khaki-clad constables outside, grey light",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 14,
+   "scene": "A young man seen from behind at a police station desk giving a complaint, a constable writing in a register",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 15,
+   "scene": "Close-up of a stamped police case file on a wooden desk, a pen resting on it, no readable text",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 16,
+   "scene": "A dusty closed case file on a high shelf, wall clock, cobwebs, weeks passing",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 17,
+   "scene": "A pair of watchful eyes in deep shadow, a faint red glint",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 18,
+   "scene": "An insurance company office, a worried investigator at a desk full of policy folders under a lamp",
+   "chars": [
+    "INSURER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 19,
+   "scene": "IG Asra Garg standing at an office window in khaki, city skyline behind him, hands behind back",
+   "chars": [
+    "ASRAGARG"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 20,
+   "scene": "IG Asra Garg signing an order at a big desk, a folder open in front of him",
+   "chars": [
+    "ASRAGARG"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 21,
+   "scene": "Eight police officers around a table with a case board of strings and blurred photos, intense discussion",
+   "chars": [
+    "JAISHREE"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 22,
+   "scene": "Close-up of DSP Jaishree, determined eyes, khaki cap, slight low light",
+   "chars": [
+    "JAISHREE"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 23,
+   "scene": "A silent closed house, a withered flower garland hanging on the door, locked, dusk",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 24,
+   "scene": "DSP Jaishree and officers entering Ganesan's bedroom with torches, beams cutting the dark",
+   "chars": [
+    "JAISHREE"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 25,
+   "scene": "An empty hospital corridor at night, an unattended stretcher, wall clock showing late hours",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 26,
+   "scene": "Top-down view of a crowded colony, houses packed side by side, narrow lanes",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 27,
+   "scene": "Close-up of a crushed dead krait on a tile floor, blood, a wooden stick beside it",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 28,
+   "scene": "A cobra rearing up with spread hood in a dark room, red-orange light",
+   "chars": [],
+   "mood": "red and orange tones, motion lines",
+   "shot": "low-angle"
+  },
+  {
+   "n": 29,
+   "scene": "Ganesan sitting weakly on a hospital bed with a bandaged leg, exhausted",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 30,
+   "scene": "Extreme close-up of DSP Jaishree's narrowing eyes, a single red accent light",
+   "chars": [
+    "JAISHREE"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 31,
+   "scene": "A shadowy figure in a doorway holding a cloth sack, face hidden, silhouette against moonlight",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "silhouette"
+  },
+  {
+   "n": 32,
+   "scene": "Cyber cell officers at computers scanning call records on screens in a dim room",
+   "chars": [
+    "JAISHREE"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 33,
+   "scene": "Extreme close-up of a smartphone with a glowing blank screen lying on a desk, a pen beside it",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 34,
+   "scene": "Top-down view of a desk with bank statements and a highlighter marking rows, no readable text",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 35,
+   "scene": "Close-up of a red string linking pinned blurred photographs on an evidence board",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 36,
+   "scene": "Four men in silhouette sitting at a roadside tea shop at night under a hanging bulb",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 37,
+   "scene": "DSP Jaishree pinning the last string on the case board, satisfied stern expression",
+   "chars": [
+    "JAISHREE"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 38,
+   "scene": "Dawn raid: police vans surrounding a house, officers running with batons, red-orange sky",
+   "chars": [
+    "JAISHREE"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "wide"
+  },
+  {
+   "n": 39,
+   "scene": "Police arresting a struggling man, handcuffs clicking, motion lines",
+   "chars": [
+    "DINAKARAN"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 40,
+   "scene": "Close-up of Mohanraj in handcuffs, cold stare at the camera",
+   "chars": [
+    "MOHANRAJ"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 41,
+   "scene": "Mohanraj and Hariharan handcuffed side by side between two constables, heads lowered, a single red light",
+   "chars": [
+    "MOHANRAJ",
+    "HARIHARAN"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "medium"
+  },
+  {
+   "n": 42,
+   "scene": "Mohanraj at a police station desk giving the complaint, face now visible, composed and calm",
+   "chars": [
+    "MOHANRAJ"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 43,
+   "scene": "A prison van with its rear gate closing, guards beside it, evening",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 44,
+   "scene": "A crowd of stunned villagers outside Ganesan's house watching the arrests, women with hands over mouths",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 45,
+   "scene": "Close-up of handcuffed wrists, chain, grey light",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 46,
+   "scene": "The insurance investigator pointing at a stack of policy files on his desk, shocked expression",
+   "chars": [
+    "INSURER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 47,
+   "scene": "A tall insurance company office building, glass front, dusk",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 48,
+   "scene": "Top-down view of eleven policy documents spread across a table, no readable text",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top-down"
+  },
+  {
+   "n": 49,
+   "scene": "Extreme close-up of stacks of Indian rupee notes, gold and red light",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 50,
+   "scene": "Two sons in a dim room looking at piles of loan papers and bills, worried faces",
+   "chars": [
+    "MOHANRAJ",
+    "HARIHARAN"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium"
+  },
+  {
+   "n": 51,
+   "scene": "Close-up of Mohanraj looking at a phone with a cold calculating expression, red light on his face",
+   "chars": [
+    "MOHANRAJ"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up"
+  },
+  {
+   "n": 52,
+   "scene": "The insurance investigator holding a file, suspicious look, desk lamp",
+   "chars": [
+    "INSURER"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle"
+  },
+  {
+   "n": 53,
+   "scene": "Two brothers and four men in a dark room huddled around a table, plotting, faces half in shadow",
+   "chars": [
+    "MOHANRAJ",
+    "HARIHARAN",
+    "DINAKARAN",
+    "BALAJI",
+    "PRASANTH",
+    "NAVEEN"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide"
+  },
+  {
+   "n": 54,
+   "scene": "Dinakaran carrying a cloth sack down a village lane at night, glancing back",
+   "chars": [
+    "DINAKARAN"
+   ],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium"
+  },
+  {
+   "n": 55,
+   "scene": "A cobra biting the leg of a sleeping man in a dark bedroom, violent strike, red light",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "close-up"
+  },
+  {
+   "n": 56,
+   "scene": "Close-up of Hariharan, furious, clenched fist, teeth gritted",
+   "chars": [
+    "HARIHARAN"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "close-up"
+  },
+  {
+   "n": 57,
+   "scene": "Hands releasing a krait from a cloth sack beside a bed at night, the sleeper unaware",
+   "chars": [],
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "over-the-shoulder"
+  },
+  {
+   "n": 58,
+   "scene": "Extreme close-up of a krait biting the neck of sleeping Ganesan, dramatic red accent",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 59,
+   "scene": "Balaji and Prasanth beating a krait with a stick on a tile floor, frantic motion lines",
+   "chars": [
+    "BALAJI",
+    "PRASANTH"
+   ],
+   "mood": "red and orange tones, motion lines",
+   "shot": "medium"
+  },
+  {
+   "n": 60,
+   "scene": "Wide shot of the staged scene: lifeless Ganesan on the bed, a crushed snake on the floor, grey quiet light",
+   "chars": [
+    "GANESAN"
+   ],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 61,
+   "scene": "An Indian district court building at dusk, grey sky, steps empty",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide"
+  },
+  {
+   "n": 62,
+   "scene": "A krait coiled on a pile of rupee notes, dramatic red accent",
+   "chars": [],
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up"
+  },
+  {
+   "n": 63,
+   "scene": "The insurance investigator at his desk under a lamp, thoughtful, gold light",
+   "chars": [
+    "INSURER"
+   ],
+   "mood": "warm gold light",
+   "shot": "medium"
+  },
+  {
+   "n": 64,
+   "scene": "A framed garlanded photo of Ganesan with a lit candle, grey soft light",
+   "chars": [],
+   "mood": "grey desaturated tones, soft light",
+   "shot": "close-up"
+  },
+  {
+   "n": 65,
+   "scene": "A quiet court corridor at dawn with a golden light through tall windows",
+   "chars": [],
+   "mood": "warm gold light",
+   "shot": "wide"
+  }
+ ]
+}

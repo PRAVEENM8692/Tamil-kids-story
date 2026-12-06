@@ -1,0 +1,66 @@
+{
+ "hook": {
+  "mood": "thrill",
+  "style": "Audio profile: a gripping Tamil crime-show narrator in the style of popular Tamil true-crime storytellers. Slow and eerie, a hard pause, then hushed and urgent with the final promise.",
+  "tags": {
+   "அந்தப் பாம்பு தானாக": "[short pause] [shocked]"
+  }
+ },
+ "ganesan": {
+  "mood": "calm",
+  "style": "Warm and plain storytelling for an ordinary man, then quiet and ominous at the night of the bite.",
+  "tags": {
+   "கணேசன் உயிர் பிரிந்தது": "[short pause] [sad]"
+  }
+ },
+ "report": {
+  "mood": "suspense",
+  "style": "Calm and flat like routine paperwork, then a slow low turn on the last line.",
+  "tags": {
+   "ஆனால் ஒரே ஒருவருக்கு": "[short pause]"
+  }
+ },
+ "doubt": {
+  "mood": "suspense",
+  "style": "Serious, crisp news-reader tone, building quiet suspicion.",
+  "tags": {}
+ },
+ "clues": {
+  "mood": "suspense",
+  "style": "Curious and sharp, questions asked to the viewer, a stunned pause before the two snakes.",
+  "tags": {
+   "இது திட்டம்": "[short pause] [shocked]"
+  }
+ },
+ "trail": {
+  "mood": "suspense",
+  "style": "Fast, methodical and focused like a breaking investigation, tightening.",
+  "tags": {}
+ },
+ "arrest": {
+  "mood": "twist",
+  "style": "Controlled build, a hard pause, then shocked and heavy at the sons' names.",
+  "tags": {
+   "இவர்கள் வேறு யாருமல்ல": "[short pause] [shocked]"
+  }
+ },
+ "motive": {
+  "mood": "suspense",
+  "style": "Grave and slow, lingering on the money, cold anger at the end.",
+  "tags": {
+   "மூன்று கோடி": "[short pause]"
+  }
+ },
+ "how": {
+  "mood": "thrill",
+  "style": "Hushed, tense and step-by-step, faster at the snake, a chilling low line at the end.",
+  "tags": {
+   "திட்டம் தோற்றது": "[short pause]"
+  }
+ },
+ "ending": {
+  "mood": "suspense",
+  "style": "Calm and grave for the facts, low and slow on the summary, then a warm direct ask to the viewer.",
+  "tags": {}
+ }
+}
