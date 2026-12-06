@@ -1,0 +1,596 @@
+{
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic Haryana, North India setting, documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "sec": 1,
+   "mood": "warm festive golden light",
+   "shot": "wide",
+   "scene": "A Haryana village wedding house at night lit with strings of marigold and fairy lights, wedding drummers and guests dancing in the courtyard",
+   "chars": [],
+   "n": 1
+  },
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle",
+   "scene": "A narrow concrete staircase leading up to the first floor of a village house, dim bulb, shadows, the music faint below",
+   "chars": [],
+   "n": 2
+  },
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "A bolted wooden storeroom door seen from outside on a first-floor landing, the iron latch pulled shut, a thin line of light under the door",
+   "chars": [],
+   "n": 3
+  },
+  {
+   "sec": 1,
+   "mood": "grey desaturated light",
+   "shot": "top-down",
+   "scene": "Inside a dim storeroom, a small shallow blue plastic tub of water on a concrete floor, a child's red hair ribbon floating beside it, no person visible",
+   "chars": [],
+   "n": 4
+  },
+  {
+   "sec": 1,
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up",
+   "scene": "An elderly retired police officer standing in a doorway, a deeply suspicious frown, arms folded",
+   "chars": [
+    "PALSINGH"
+   ],
+   "n": 5
+  },
+  {
+   "sec": 2,
+   "mood": "warm gold light",
+   "shot": "wide",
+   "scene": "Naultha village in Panipat, Haryana: a dusty village lane with brick houses, wheat fields behind, a decorated wedding house at the end, early winter morning haze",
+   "chars": [],
+   "n": 6
+  },
+  {
+   "sec": 2,
+   "mood": "warm festive golden light",
+   "shot": "medium",
+   "scene": "A little girl in a bright pink salwar suit arriving at a wedding house holding her mother's hand, relatives greeting them",
+   "chars": [
+    "VIDHI",
+    "MOTHER"
+   ],
+   "n": 7
+  },
+  {
+   "sec": 2,
+   "mood": "warm festive golden light",
+   "shot": "medium",
+   "scene": "A family group at the wedding gate: grandfather, grandmother, father carrying a ten-month-old baby, the little girl beside them",
+   "chars": [
+    "PALSINGH",
+    "OMWATI",
+    "FATHER",
+    "VIDHI"
+   ],
+   "n": 8
+  },
+  {
+   "sec": 2,
+   "mood": "warm festive golden light",
+   "shot": "wide",
+   "scene": "A groom on a decorated white mare leading the wedding procession down the village lane with a band, men dancing, sunlit",
+   "chars": [],
+   "n": 9
+  },
+  {
+   "sec": 2,
+   "mood": "warm festive golden light",
+   "shot": "medium",
+   "scene": "Inside the wedding house, women busy cooking and arranging the courtyard, a group preparing food, the little girl playing nearby",
+   "chars": [
+    "WOMEN",
+    "VIDHI"
+   ],
+   "n": 10
+  },
+  {
+   "sec": 2,
+   "mood": "warm gold light",
+   "shot": "close-up",
+   "scene": "The little girl laughing as she plays with a toy on the courtyard floor, innocent, warm light",
+   "chars": [
+    "VIDHI"
+   ],
+   "n": 11
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "The father on his mobile phone, his face turning to panic as he listens, wedding guests around him",
+   "chars": [
+    "FATHER"
+   ],
+   "n": 12
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "Frantic family members searching the rooms and courtyard of the house, someone calling out, chaotic crowd",
+   "chars": [
+    "WOMEN",
+    "FATHER"
+   ],
+   "n": 13
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "over-the-shoulder",
+   "scene": "The grandmother climbing the staircase to the first floor, hand on the wall, fearful",
+   "chars": [
+    "OMWATI"
+   ],
+   "n": 14
+  },
+  {
+   "sec": 3,
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up",
+   "scene": "The grandmother's trembling hand pushing open a bolted storeroom door",
+   "chars": [
+    "OMWATI"
+   ],
+   "n": 15
+  },
+  {
+   "sec": 3,
+   "mood": "grey desaturated light",
+   "shot": "wide",
+   "scene": "A dim storeroom from the doorway: a small shallow plastic tub on the floor, the silhouette of a small child lying beside it with legs on the ground, grandmother frozen in the doorway",
+   "chars": [
+    "OMWATI"
+   ],
+   "n": 16
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "The father running down the lane carrying a limp small child wrapped in a dupatta, relatives running behind",
+   "chars": [
+    "FATHER"
+   ],
+   "n": 17
+  },
+  {
+   "sec": 3,
+   "mood": "grey desaturated light",
+   "shot": "wide",
+   "scene": "A government medical college hospital emergency entrance at night, an ambulance, family rushing in",
+   "chars": [],
+   "n": 18
+  },
+  {
+   "sec": 3,
+   "mood": "grey desaturated light",
+   "shot": "medium",
+   "scene": "A doctor in a white coat shaking his head slowly in front of the weeping family in a hospital corridor",
+   "chars": [
+    "FATHER",
+    "MOTHER"
+   ],
+   "n": 19
+  },
+  {
+   "sec": 4,
+   "mood": "grey desaturated light",
+   "shot": "medium",
+   "scene": "The family weeping and calling it an accident, the mother collapsed on the floor, women holding her",
+   "chars": [
+    "MOTHER",
+    "WOMEN"
+   ],
+   "n": 20
+  },
+  {
+   "sec": 4,
+   "mood": "high contrast with a single red accent",
+   "shot": "medium",
+   "scene": "The retired police officer standing alone in the storeroom, studying the tub, the floor and the door with trained eyes",
+   "chars": [
+    "PALSINGH"
+   ],
+   "n": 21
+  },
+  {
+   "sec": 4,
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up",
+   "scene": "His eyes narrowing, a hard stare, a single beam of light across his face",
+   "chars": [
+    "PALSINGH"
+   ],
+   "n": 22
+  },
+  {
+   "sec": 4,
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up",
+   "scene": "The shallow tub on the floor, a measuring hand showing it is only about one foot deep, a ruler beside it",
+   "chars": [],
+   "n": 23
+  },
+  {
+   "sec": 4,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "The retired officer walking out of the house at night towards a motorbike, determined",
+   "chars": [],
+   "n": 24
+  },
+  {
+   "sec": 4,
+   "mood": "neutral cool daylight",
+   "shot": "medium",
+   "scene": "A Haryana police station front desk at night, the retired officer filing a complaint, a duty constable writing, officer's finger pressed on the desk",
+   "chars": [
+    "PALSINGH"
+   ],
+   "n": 25
+  },
+  {
+   "sec": 5,
+   "mood": "neutral cool daylight",
+   "shot": "wide",
+   "scene": "Haryana police vehicles arriving at the wedding house, officers stepping out, curious villagers watching",
+   "chars": [],
+   "n": 26
+  },
+  {
+   "sec": 5,
+   "mood": "neutral cool daylight",
+   "shot": "medium",
+   "scene": "The SP walking through the courtyard giving orders to constables",
+   "chars": [
+    "SP"
+   ],
+   "n": 27
+  },
+  {
+   "sec": 5,
+   "mood": "high contrast with a single red accent",
+   "shot": "top-down",
+   "scene": "Forensic officers photographing the shallow tub and the storeroom floor, evidence markers on the ground",
+   "chars": [],
+   "n": 28
+  },
+  {
+   "sec": 5,
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up",
+   "scene": "The tub with a ruler showing one foot depth, a small child-sized outline drawn on the floor next to it, tension",
+   "chars": [],
+   "n": 29
+  },
+  {
+   "sec": 5,
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up",
+   "scene": "The iron latch on the outside of the storeroom door, fingerprint powder on it",
+   "chars": [],
+   "n": 30
+  },
+  {
+   "sec": 5,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "Two officers testing the door: pushing it from inside, unable to open it, then bolting it from outside, showing a child could not have locked it",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 31
+  },
+  {
+   "sec": 5,
+   "mood": "high contrast with a single red accent",
+   "shot": "low-angle",
+   "scene": "The SP looking straight into the camera, grim, certain it was murder",
+   "chars": [
+    "SP"
+   ],
+   "n": 32
+  },
+  {
+   "sec": 6,
+   "mood": "neutral cool daylight",
+   "shot": "wide",
+   "scene": "A police CIA team office at night, several officers watching wedding footage on monitors, files and tea cups",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 33
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "over-the-shoulder",
+   "scene": "Over the inspector's shoulder, a monitor showing grainy wedding video of people in a courtyard, he leans closer",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 34
+  },
+  {
+   "sec": 6,
+   "mood": "neutral cool daylight",
+   "shot": "medium",
+   "scene": "Officers questioning wedding guests one by one in a house room, notebooks open",
+   "chars": [],
+   "n": 35
+  },
+  {
+   "sec": 6,
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up",
+   "scene": "A police officer's hand pointing at a monitor, pausing a frame of a woman near the stairs, the screen grainy",
+   "chars": [],
+   "n": 36
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "A calm composed woman standing quietly in a corner of the courtyard, watching others, unreadable face",
+   "chars": [
+    "POONAM"
+   ],
+   "n": 37
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "Poonam's face in shadow, half lit, still and unreadable, a faint stillness in her eyes",
+   "chars": [
+    "POONAM"
+   ],
+   "n": 38
+  },
+  {
+   "sec": 6,
+   "mood": "high contrast with a single red accent",
+   "shot": "medium",
+   "scene": "Two women whispering to Poonam, one pointing at her damp wet dupatta and clothes, Poonam avoiding the look",
+   "chars": [
+    "POONAM",
+    "WOMEN"
+   ],
+   "n": 39
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "Poonam hurrying into a room and changing her clothes, a wet salwar suit lying on the floor",
+   "chars": [
+    "POONAM"
+   ],
+   "n": 40
+  },
+  {
+   "sec": 7,
+   "mood": "neutral cool daylight",
+   "shot": "wide",
+   "scene": "Dawn at the village, police vehicles outside Poonam's relatives' house, officers walking to the door",
+   "chars": [],
+   "n": 41
+  },
+  {
+   "sec": 7,
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up",
+   "scene": "A police clock on a station wall showing the passing hours, a case file stamped with the date, 36 hours",
+   "chars": [],
+   "n": 42
+  },
+  {
+   "sec": 7,
+   "mood": "neutral cool daylight",
+   "shot": "medium",
+   "scene": "Woman police constables leading Poonam out of the house in handcuffs, her head covered, neighbours staring",
+   "chars": [
+    "POONAM"
+   ],
+   "n": 43
+  },
+  {
+   "sec": 7,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "An interrogation room: a bare table, a lamp, Poonam seated, the inspector standing in front of her",
+   "chars": [
+    "POONAM",
+    "INSPECTOR"
+   ],
+   "n": 44
+  },
+  {
+   "sec": 7,
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up",
+   "scene": "Poonam's hands trembling on the table, fingers tightly clenched",
+   "chars": [
+    "POONAM"
+   ],
+   "n": 45
+  },
+  {
+   "sec": 7,
+   "mood": "neutral cool daylight",
+   "shot": "medium",
+   "scene": "The SP addressing a press conference with microphones and cameras in front of him",
+   "chars": [
+    "SP"
+   ],
+   "n": 46
+  },
+  {
+   "sec": 8,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "The inspector's shocked face as he hears her confession, the room silent",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 47
+  },
+  {
+   "sec": 8,
+   "mood": "high contrast with a single red accent",
+   "shot": "medium",
+   "scene": "The SP and officers around a table with four case files laid in a row, four child records, grave faces",
+   "chars": [
+    "SP"
+   ],
+   "n": 48
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated light",
+   "shot": "wide",
+   "scene": "Bhawar village in Sonipat district in 2023, a quiet lane, a small house, funeral mourners gathered outside, grey light",
+   "chars": [],
+   "n": 49
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated light",
+   "shot": "close-up",
+   "scene": "A small child's empty cot and toys in a village house, nobody present, dim light",
+   "chars": [],
+   "n": 50
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated light",
+   "shot": "wide",
+   "scene": "Sewah village in August 2025, a lane and a house with a funeral gathering, grey monsoon sky",
+   "chars": [],
+   "n": 51
+  },
+  {
+   "sec": 8,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle",
+   "scene": "A woman's silhouette standing at a doorway looking at a water bucket, in shadow, face hidden",
+   "chars": [
+    "POONAM"
+   ],
+   "n": 52
+  },
+  {
+   "sec": 9,
+   "mood": "neutral cool daylight",
+   "shot": "medium",
+   "scene": "The SP speaking about the motive at a press briefing, serious",
+   "chars": [
+    "SP"
+   ],
+   "n": 53
+  },
+  {
+   "sec": 9,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "Poonam's calm face on the courtyard at the wedding, the kitchen behind her, composed and educated look",
+   "chars": [
+    "POONAM"
+   ],
+   "n": 54
+  },
+  {
+   "sec": 9,
+   "mood": "high contrast with a single red accent",
+   "shot": "extreme close-up",
+   "scene": "Her university degree certificate and a B.Ed book on a desk, no readable text",
+   "chars": [],
+   "n": 55
+  },
+  {
+   "sec": 9,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "Poonam sitting among women in the kitchen, cutting vegetables and talking normally, shot with an ominous quiet tone",
+   "chars": [
+    "POONAM",
+    "WOMEN"
+   ],
+   "n": 56
+  },
+  {
+   "sec": 9,
+   "mood": "high contrast with a single red accent",
+   "shot": "medium",
+   "scene": "The grandfather telling police about an old incident, a cup of hot tea in a woman's hand raised near a small child, tension",
+   "chars": [
+    "PALSINGH",
+    "POONAM"
+   ],
+   "n": 57
+  },
+  {
+   "sec": 9,
+   "mood": "grey desaturated light",
+   "shot": "medium",
+   "scene": "The husband of the accused sitting with his head in his hands in a bare room, torn and broken",
+   "chars": [],
+   "n": 58
+  },
+  {
+   "sec": 9,
+   "mood": "grey desaturated light",
+   "shot": "medium",
+   "scene": "Poonam's mother sitting at home, hands folded in her lap, a sorrowful distant expression",
+   "chars": [],
+   "n": 59
+  },
+  {
+   "sec": 10,
+   "mood": "neutral cool daylight",
+   "shot": "wide",
+   "scene": "Three Haryana police stations in a row at dusk: Israna, Sector-29 Industrial Area and Baroda, cases being filed, lit windows",
+   "chars": [],
+   "n": 60
+  },
+  {
+   "sec": 10,
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up",
+   "scene": "A thick police case file with three FIR copies on a desk, a lamp beside it",
+   "chars": [],
+   "n": 61
+  },
+  {
+   "sec": 10,
+   "mood": "high contrast with a single red accent",
+   "shot": "medium",
+   "scene": "The retired officer sitting alone on a charpoy in the courtyard at dusk, staring into the distance, quiet",
+   "chars": [
+    "PALSINGH"
+   ],
+   "n": 62
+  },
+  {
+   "sec": 10,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "The same village wedding house at night, now empty and silent, the fairy lights off, one door open",
+   "chars": [],
+   "n": 63
+  }
+ ]
+}
