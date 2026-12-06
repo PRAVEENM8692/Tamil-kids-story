@@ -34,14 +34,14 @@
   },
   {
    "n": 5,
-   "scene": "A small tiled-roof house on a quiet street at night, a single lit window, coconut trees, ominous mist",
+   "scene": "A single small tiled-roof house on a quiet street at night, one lit window, coconut trees, mist. Empty street, no people at all, still and eerie.",
    "chars": [],
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide"
   },
   {
    "n": 6,
-   "scene": "Morning in Pothaturpettai, a small Tamil Nadu town street with a government school building and auto-rickshaws, warm sunlight",
+   "scene": "Calm morning in Pothaturpettai, a small Tamil Nadu town street with a government school building, a few auto-rickshaws parked, a couple of people walking peacefully, warm sunlight. Peaceful, nobody fighting or running.",
    "chars": [],
    "mood": "warm gold light",
    "shot": "wide"
@@ -102,7 +102,7 @@
   },
   {
    "n": 13,
-   "scene": "A small-town Tamil Nadu police station at early morning, khaki-clad constables outside, grey light",
+   "scene": "A small-town Tamil Nadu police station building at early morning, two constables standing calmly at the entrance, grey light. Quiet still scene, nobody running.",
    "chars": [],
    "mood": "grey desaturated tones, soft light",
    "shot": "wide"
@@ -182,7 +182,7 @@
   },
   {
    "n": 23,
-   "scene": "A silent closed house, a withered flower garland hanging on the door, locked, dusk",
+   "scene": "A silent closed house, a withered flower garland hanging on the locked door, dusk, empty yard. No people at all, still and sad.",
    "chars": [],
    "mood": "grey desaturated tones, soft light",
    "shot": "wide"
@@ -205,7 +205,7 @@
   },
   {
    "n": 26,
-   "scene": "Top-down view of a crowded colony, houses packed side by side, narrow lanes",
+   "scene": "Top-down aerial view of a crowded Tamil Nadu colony, houses packed side by side with narrow empty lanes between them, rooftops. No people running, calm stillness.",
    "chars": [],
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "top-down"
@@ -373,7 +373,7 @@
   },
   {
    "n": 47,
-   "scene": "A tall insurance company office building, glass front, dusk",
+   "scene": "A tall glass-fronted insurance company office building at dusk, seen from the street, empty pavement in front. No people, still scene.",
    "chars": [],
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "low-angle"
@@ -498,7 +498,7 @@
   },
   {
    "n": 61,
-   "scene": "An Indian district court building at dusk, grey sky, steps empty",
+   "scene": "An Indian district court building at dusk, grey sky, wide empty steps and pillars. No people at all.",
    "chars": [],
    "mood": "grey desaturated tones, soft light",
    "shot": "wide"
@@ -521,14 +521,14 @@
   },
   {
    "n": 64,
-   "scene": "A framed garlanded photo of Ganesan with a lit candle, grey soft light",
+   "scene": "A framed garlanded photo of Ganesan with a lit candle and incense on a small table, grey soft light. Close-up of the photo and candle only, no other people.",
    "chars": [],
    "mood": "grey desaturated tones, soft light",
    "shot": "close-up"
   },
   {
    "n": 65,
-   "scene": "A quiet court corridor at dawn with a golden light through tall windows",
+   "scene": "A quiet empty court corridor at dawn with golden light through tall windows, polished floor. No people at all, peaceful.",
    "chars": [],
    "mood": "warm gold light",
    "shot": "wide"
