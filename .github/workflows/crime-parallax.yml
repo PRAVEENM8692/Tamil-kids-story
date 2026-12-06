@@ -1,0 +1,40 @@
+name: Crime Parallax Test (Blender 2.5D)
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        default: "kavin"
+      nums:
+        description: "picture numbers, comma separated"
+        default: "17,18,38"
+      secs:
+        default: "4"
+permissions:
+  contents: write
+jobs:
+  parallax:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CASE: ${{ github.event.inputs.case }}
+      NUMS: ${{ github.event.inputs.nums }}
+      SECS: ${{ github.event.inputs.secs }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender, ffmpeg and depth model libs
+        run: |
+          sudo apt-get update -y && sudo apt-get install -y blender ffmpeg
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install transformers pillow
+      - name: Get the pictures
+        run: |
+          git fetch -q --depth 1 origin "pics-${CASE}"
+          mkdir -p pics && git --work-tree=pics checkout FETCH_HEAD -- . && git reset -q
+          ls pics | head -3
+      - run: python crime/parallax.py
+      - name: Save to the parallax-out branch
+        run: |
+          mkdir -p /tmp/s && cp out/* /tmp/s/
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan parallax-out && git rm -rfq . && cp /tmp/s/* . && git add -A
+          git commit -qm "parallax test" && git push -f origin parallax-out
