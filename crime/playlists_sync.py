@@ -35,7 +35,8 @@ for k in range(0, len(ids), 50):
 print("public/unlisted videos:", len(vids))
 longs = sorted([v for v in vids.values() if dur(v["contentDetails"]["duration"]) >= 180], key=lambda v: v["snippet"]["publishedAt"])
 shorts = sorted([v for v in vids.values() if dur(v["contentDetails"]["duration"]) < 180], key=lambda v: v["snippet"]["publishedAt"])
-isen = lambda v: v["snippet"].get("defaultAudioLanguage", "ta").startswith("en")
+EN = {"aSQFwZo9hdE"}   # English-language episodes (Panipat EN); add new English video ids here
+isen = lambda v: v["id"] in EN
 want = {"old": [v["id"] for v in longs if v["id"] in OLD and not isen(v)], "new": [v["id"] for v in longs if v["id"] not in OLD and not isen(v)], "en": [v["id"] for v in longs if isen(v)], "shorts": [v["id"] for v in shorts]}
 print({k: len(v) for k, v in want.items()})
 pid = {k: pls[t]["id"] for k, t in TITLES.items()}
@@ -46,6 +47,13 @@ try:
         if p["status"]["privacyStatus"] != "public":
             x = call("PUT", "playlists", params={"part": "snippet,status"}, json={"id": p["id"], "snippet": {"title": p["snippet"]["title"], "description": p["snippet"].get("description", "")}, "status": {"privacyStatus": "public"}})
             print("public:", t, x.status_code, x.text[:120] if x.status_code >= 400 else "")
+    _t, _items = None, []
+    while True:   # cleanup: English playlist holds only English episodes
+        d = call("GET", "playlistItems", params={"part": "contentDetails", "playlistId": pid["en"], "maxResults": 50, **({"pageToken": _t} if _t else {})}).json()
+        _items += [(i["id"], i["contentDetails"]["videoId"]) for i in d.get("items", [])]; _t = d.get("nextPageToken")
+        if not _t: break
+    for _iid, _vid in _items:
+        if _vid not in want["en"]: print("removed from English playlist:", _vid, call("DELETE", "playlistItems", params={"id": _iid}).status_code)
     for k in ("new", "old", "en", "shorts"):  # 2. members
         cur, tok = set(), None
         while True:
