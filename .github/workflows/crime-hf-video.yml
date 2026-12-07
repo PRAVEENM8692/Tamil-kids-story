@@ -8,6 +8,9 @@ on:
       prompt:
         description: "motion prompt"
         default: ""
+      jobs:
+        description: "lines: path|name|prompt"
+        default: ""
       secs:
         description: "clip seconds"
         default: "3.5"
@@ -20,6 +23,7 @@ jobs:
     env:
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
       IMGS: ${{ github.event.inputs.imgs }}
+      JOBS: ${{ github.event.inputs.jobs }}
       PROMPT: ${{ github.event.inputs.prompt }}
       SECS: ${{ github.event.inputs.secs }}
     steps:
