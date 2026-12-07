@@ -1,0 +1,471 @@
+{
+ "bgm_volume": 0.13,
+ "motion": true,
+ "tags": [
+  {
+   "sec": "02",
+   "cue": null,
+   "text": "Case under trial · Guilt not proven in court\\NImages: illustrations",
+   "for": 8,
+   "style": "card",
+   "delay": 0
+  },
+  {
+   "sec": "02",
+   "cue": "twenty twenty-five",
+   "text": "December 1 · Naulatha, Panipat (Haryana)",
+   "for": 4,
+   "style": "big"
+  },
+  {
+   "sec": "07",
+   "cue": "on the third of December",
+   "text": "December 3 · Poonam arrested",
+   "for": 4
+  }
+ ],
+ "music": [
+  {
+   "sec": "01",
+   "cue": null,
+   "track": 1,
+   "from": 30,
+   "vol": 0.9
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "track": 3,
+   "from": 0,
+   "vol": 0.7
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "track": 3,
+   "from": 40,
+   "vol": 0.7
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "track": 2,
+   "from": 60,
+   "vol": 0.8
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "track": 2,
+   "from": 150,
+   "vol": 0.8
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "track": 2,
+   "from": 200,
+   "vol": 0.8
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "track": 4,
+   "from": 90,
+   "vol": 0.85
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "track": 1,
+   "from": 70,
+   "vol": 0.95
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "track": 3,
+   "from": 60,
+   "vol": 0.7
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "track": 3,
+   "from": 110,
+   "vol": 0.7
+  }
+ ],
+ "swells": [
+  {
+   "sec": "08",
+   "cue": "This was not her first murder",
+   "for": 8,
+   "gain": 0.9
+  },
+  {
+   "sec": "09",
+   "cue": "Jealousy",
+   "for": 7,
+   "gain": 0.9
+  }
+ ],
+ "dips": [
+  {
+   "sec": "08",
+   "cue": "This was not her first murder",
+   "for": 1.6,
+   "delay": -1.2
+  },
+  {
+   "sec": "09",
+   "cue": "Jealousy",
+   "for": 1.4,
+   "delay": -1.0
+  }
+ ],
+ "sfx": [],
+ "buttons": [
+  {
+   "sec": "05",
+   "cue": null,
+   "clip": "like"
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "clip": "sub"
+  },
+  {
+   "sec": "10",
+   "cue": "For more true crime",
+   "clip": "both"
+  }
+ ],
+ "animations": [],
+ "episode": {
+  "num": 30,
+  "title": "THE PANIPAT CASE",
+  "sub": "HARYANA | 2025"
+ },
+ "pictures": [
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 1,
+   "fx": "zoomin"
+  },
+  {
+   "sec": "01",
+   "cue": "And on the floor above,",
+   "n": 2
+  },
+  {
+   "sec": "01",
+   "cue": "Everyone believed it was",
+   "n": 3
+  },
+  {
+   "sec": "01",
+   "cue": "But one man refused to b",
+   "n": 4
+  },
+  {
+   "sec": "01",
+   "cue": "His doubt dragged a terr",
+   "n": 5
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "n": 6
+  },
+  {
+   "sec": "02",
+   "cue": "Monday, the first of Dec",
+   "n": 7
+  },
+  {
+   "sec": "02",
+   "cue": "Vidhi, a six-year-old gi",
+   "n": 8
+  },
+  {
+   "sec": "02",
+   "cue": "had come to the wedding",
+   "n": 9
+  },
+  {
+   "sec": "02",
+   "cue": "The groom's procession h",
+   "n": 10
+  },
+  {
+   "sec": "02",
+   "cue": "Only the women stayed be",
+   "n": 11
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 12
+  },
+  {
+   "sec": "03",
+   "cue": "His daughter could not b",
+   "n": 13
+  },
+  {
+   "sec": "03",
+   "cue": "Everyone searched the ho",
+   "n": 14
+  },
+  {
+   "sec": "03",
+   "cue": "At last her grandmother,",
+   "n": 15
+  },
+  {
+   "sec": "03",
+   "cue": "There, in a plastic tub,",
+   "n": 16
+  },
+  {
+   "sec": "03",
+   "cue": "Her legs on the floor! T",
+   "n": 17
+  },
+  {
+   "sec": "03",
+   "cue": "They rushed her to the m",
+   "n": 18
+  },
+  {
+   "sec": "03",
+   "cue": "But the doctors said, th",
+   "n": 19,
+   "fx": "shake"
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 20
+  },
+  {
+   "sec": "04",
+   "cue": "But Vidhi's grandfather,",
+   "n": 21
+  },
+  {
+   "sec": "04",
+   "cue": "A man who had lived his",
+   "n": 22
+  },
+  {
+   "sec": "04",
+   "cue": "The moment he saw that r",
+   "n": 23
+  },
+  {
+   "sec": "04",
+   "cue": "He went straight to the",
+   "n": 24
+  },
+  {
+   "sec": "04",
+   "cue": "This is murder! And he f",
+   "n": 25
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 26
+  },
+  {
+   "sec": "05",
+   "cue": "Two clues stood out at o",
+   "n": 27
+  },
+  {
+   "sec": "05",
+   "cue": "The tub was barely a foo",
+   "n": 28
+  },
+  {
+   "sec": "05",
+   "cue": "Her body was outside, on",
+   "n": 29
+  },
+  {
+   "sec": "05",
+   "cue": "Two. The door of that ro",
+   "n": 30
+  },
+  {
+   "sec": "05",
+   "cue": "Could a child walk in, a",
+   "n": 31
+  },
+  {
+   "sec": "05",
+   "cue": "No. Someone had killed h",
+   "n": 32
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 33
+  },
+  {
+   "sec": "06",
+   "cue": "They watched it frame by",
+   "n": 34
+  },
+  {
+   "sec": "06",
+   "cue": "Who was where? When did",
+   "n": 35
+  },
+  {
+   "sec": "06",
+   "cue": "They questioned everyone",
+   "n": 36
+  },
+  {
+   "sec": "06",
+   "cue": "And one woman's movement",
+   "n": 37
+  },
+  {
+   "sec": "06",
+   "cue": "Her name was Poonam. Vid",
+   "n": 38
+  },
+  {
+   "sec": "06",
+   "cue": "Some women had even aske",
+   "n": 39
+  },
+  {
+   "sec": "06",
+   "cue": "She changed her clothes",
+   "n": 40,
+   "fx": "shake"
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 41
+  },
+  {
+   "sec": "07",
+   "cue": "The scene evidence, the",
+   "n": 42
+  },
+  {
+   "sec": "07",
+   "cue": "evidence, the video foot",
+   "n": 43
+  },
+  {
+   "sec": "07",
+   "cue": "Under continued question",
+   "n": 44
+  },
+  {
+   "sec": "07",
+   "cue": "Police say she confessed",
+   "n": 45
+  },
+  {
+   "sec": "07",
+   "cue": "But that was not the end",
+   "n": 46
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 47
+  },
+  {
+   "sec": "08",
+   "cue": "According to police, she",
+   "n": 48
+  },
+  {
+   "sec": "08",
+   "cue": "In twenty twenty-three,",
+   "n": 49
+  },
+  {
+   "sec": "08",
+   "cue": "In August twenty twenty-",
+   "n": 50
+  },
+  {
+   "sec": "08",
+   "cue": "All drowned in water. Ev",
+   "n": 51
+  },
+  {
+   "sec": "08",
+   "cue": "Why would she kill her o",
+   "n": 52
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 53
+  },
+  {
+   "sec": "09",
+   "cue": "The SP says she confesse",
+   "n": 54
+  },
+  {
+   "sec": "09",
+   "cue": "She was calm and friendl",
+   "n": 55
+  },
+  {
+   "sec": "09",
+   "cue": "Vidhi's grandfather Pal",
+   "n": 56
+  },
+  {
+   "sec": "09",
+   "cue": "The family now suspects",
+   "n": 57
+  },
+  {
+   "sec": "09",
+   "cue": "Her mother, Sunita Devi,",
+   "n": 58
+  },
+  {
+   "sec": "09",
+   "cue": "Some asked if there was",
+   "n": 59
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 60
+  },
+  {
+   "sec": "10",
+   "cue": "These are allegations th",
+   "n": 61
+  },
+  {
+   "sec": "10",
+   "cue": "Without the instinct of",
+   "n": 62
+  },
+  {
+   "sec": "10",
+   "cue": "We will bring you the tr",
+   "n": 63
+  }
+ ]
+}
