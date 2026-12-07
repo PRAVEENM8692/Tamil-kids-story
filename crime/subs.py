@@ -8,7 +8,7 @@ INTRO = 5.0 if json.load(open(f"crime/{CASE}/plan.json", encoding="utf-8")).get(
 def sections(path):
     out = []
     for m in re.finditer(r"^## (\d\d) (\w+)\n(.*?)(?=^## |\Z)", open(path, encoding="utf-8").read(), re.S | re.M):
-        sents = [s.strip().replace("\u0001", ".") for line in m.group(3).strip().replace("ஏ.என்.ஐ.", "ஏ\u0001என்\u0001ஐ\u0001").splitlines() for s in re.split(r"(?<=[.?!])\s+", line.strip()) if s.strip()]
+        sents = [s.strip().replace("\u0001", ".") for line in m.group(3).strip().replace("ஏ.என்.ஐ.", "ஏ\u0001என்\u0001ஐ\u0001").replace("எஸ்.பி.", "எஸ்\u0001பி\u0001").replace("சி.ஐ.ஏ.", "சி\u0001ஐ\u0001ஏ\u0001").splitlines() for s in re.split(r"(?<=[.?!])\s+", line.strip()) if s.strip()]
         chunks = []                      # short sentences are joined with the next one so a caption stays on screen long enough (40-130 characters)
         for x in sents:
             if chunks and (len(chunks[-1]) < 40 and len(chunks[-1]) + len(x) < 130): chunks[-1] += " " + x
