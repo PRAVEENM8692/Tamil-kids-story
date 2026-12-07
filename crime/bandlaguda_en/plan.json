@@ -70,15 +70,15 @@
   {
    "sec": "07",
    "cue": null,
-   "track": 4,
-   "from": 90,
+   "track": 2,
+   "from": 240,
    "vol": 0.85
   },
   {
    "sec": "08",
    "cue": null,
-   "track": 1,
-   "from": 70,
+   "track": 4,
+   "from": 90,
    "vol": 0.95
   },
   {
@@ -187,6 +187,26 @@
    "sec": "10",
    "cue": null,
    "n": 10
+  },
+  {
+   "sec": "02",
+   "cue": "He was in his forties",
+   "n": 13
+  },
+  {
+   "sec": "02",
+   "cue": "In that same house",
+   "n": 14
+  },
+  {
+   "sec": "10",
+   "cue": "Remember, these",
+   "n": 29
+  },
+  {
+   "sec": "10",
+   "cue": "See you in the next case",
+   "n": 30
   }
  ]
 }
