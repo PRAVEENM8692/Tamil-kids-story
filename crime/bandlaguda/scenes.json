@@ -1,0 +1,278 @@
+{
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic Hyderabad, Telangana, South India setting, documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "A narrow Old City Hyderabad lane at pre-dawn, closed shutters, a lone streetlight, faint blue sky, a two-storey house with a balcony",
+   "chars": [],
+   "n": 1
+  },
+  {
+   "sec": 2,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "scene": "A small used-car yard in front of a house in Bandlaguda Hyderabad with three parked second-hand cars, afternoon sun",
+   "chars": [],
+   "n": 2
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "TABREZ stepping through a front door into a dim hallway, mask on, shoulders tense",
+   "chars": [
+    "TABREZ"
+   ],
+   "n": 3
+  },
+  {
+   "sec": 4,
+   "mood": "red and orange tones, tense",
+   "shot": "wide",
+   "scene": "A first-floor balcony of a Hyderabad house at dawn, a masked figure climbing over the railing",
+   "chars": [
+    "TABREZ"
+   ],
+   "n": 4
+  },
+  {
+   "sec": 5,
+   "mood": "grey desaturated light",
+   "shot": "wide",
+   "scene": "Bandlaguda police station exterior in the morning, police jeeps parked, officers walking in",
+   "chars": [],
+   "n": 5
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "Police officers' faces lit by a computer monitor showing grainy CCTV footage in a dark office",
+   "chars": [],
+   "n": 6
+  },
+  {
+   "sec": 7,
+   "mood": "grey desaturated light",
+   "shot": "medium",
+   "scene": "INSPECTOR questioning a family member across a plain table in a police station room, serious mood",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 7
+  },
+  {
+   "sec": 8,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "A small carpentry workshop in Chandrayangutta Hyderabad, wood shavings, tools, a man at a bench",
+   "chars": [
+    "TABREZ"
+   ],
+   "n": 8
+  },
+  {
+   "sec": 9,
+   "mood": "high contrast with a single red accent",
+   "shot": "close-up",
+   "scene": "INSPECTOR's eyes narrowing as he reads a statement, tense interrogation room, single lamp",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 9
+  },
+  {
+   "sec": 10,
+   "mood": "grey desaturated light, sad",
+   "shot": "medium",
+   "scene": "Three small children sitting close together on the steps of their house, backs to the camera, dusk",
+   "chars": [],
+   "n": 10
+  },
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "A hand in a dark glove knocking on a worn green metal house door at dawn, shallow depth of field",
+   "chars": [],
+   "n": 11
+  },
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "SHIREEN opening the house door a crack, seen from behind a masked stranger's shoulder, dim hallway light",
+   "chars": [
+    "SHIREEN"
+   ],
+   "n": 12
+  },
+  {
+   "sec": 2,
+   "mood": "warm natural daylight",
+   "shot": "medium",
+   "scene": "RAHEEM sitting at a plastic table outside his house reviewing car papers, a cup of tea beside him, relaxed",
+   "chars": [
+    "RAHEEM"
+   ],
+   "n": 13
+  },
+  {
+   "sec": 2,
+   "mood": "warm natural daylight",
+   "shot": "medium",
+   "scene": "A modest Hyderabad family home living room in the evening, three small children doing homework on the floor, an elderly woman seated on a cot, SHIREEN serving tea",
+   "chars": [
+    "SHIREEN"
+   ],
+   "n": 14
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low-angle",
+   "scene": "A bedroom door being locked from inside, a hand turning the brass latch, thin line of light",
+   "chars": [],
+   "n": 15
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "silhouette",
+   "scene": "Dark bedroom, silhouette of a man raising a hammer over a sleeping figure in bed, window light behind, dramatic shadows",
+   "chars": [],
+   "n": 16
+  },
+  {
+   "sec": 4,
+   "mood": "red and orange tones, tense",
+   "shot": "top-down",
+   "scene": "A flat concrete rooftop of the neighbouring house at dawn, a dark figure landing on it in a crouch, water tanks around",
+   "chars": [
+    "TABREZ"
+   ],
+   "n": 17
+  },
+  {
+   "sec": 4,
+   "mood": "red and orange tones, tense",
+   "shot": "medium",
+   "scene": "A CCTV camera mounted on a house wall, its red light glowing, the lane below blurred",
+   "chars": [],
+   "n": 18
+  },
+  {
+   "sec": 5,
+   "mood": "grey desaturated light",
+   "shot": "medium",
+   "scene": "INSPECTOR at a desk taking a written complaint from a worried middle-aged man in a plain shirt, case files stacked",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 19
+  },
+  {
+   "sec": 5,
+   "mood": "grey desaturated light",
+   "shot": "medium",
+   "scene": "INSPECTOR briefing three plainclothes police officers around a table with a city map and photos",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 20
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "A computer screen frame showing a masked man in a hooded jacket entering a house door, grainy CCTV look, no text",
+   "chars": [
+    "TABREZ"
+   ],
+   "n": 21
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "A police officer pausing a CCTV video on a screen, pointing at a masked figure leaping from a balcony, other officers leaning in",
+   "chars": [],
+   "n": 22
+  },
+  {
+   "sec": 7,
+   "mood": "grey desaturated light",
+   "shot": "close-up",
+   "scene": "A police officer's hands spreading printed call records and two mobile phones on a table",
+   "chars": [],
+   "n": 23
+  },
+  {
+   "sec": 7,
+   "mood": "grey desaturated light",
+   "shot": "top-down",
+   "scene": "A police case board with strings connecting photographs, a single name card left blank, dim light",
+   "chars": [],
+   "n": 24
+  },
+  {
+   "sec": 8,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "Police team in plainclothes arresting TABREZ at his workshop doorway, hands behind his back, no mask, early morning",
+   "chars": [
+    "TABREZ",
+    "INSPECTOR"
+   ],
+   "n": 25
+  },
+  {
+   "sec": 8,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "close-up",
+   "scene": "Evidence table at a police station: a claw hammer, bloodstained clothes in a clear plastic bag, two old mobile phones, a red motorcycle key",
+   "chars": [],
+   "n": 26
+  },
+  {
+   "sec": 9,
+   "mood": "high contrast with a single red accent",
+   "shot": "medium",
+   "scene": "SHIREEN sitting alone at a police station bench, hands clasped, head slightly bowed, face half in shadow",
+   "chars": [
+    "SHIREEN"
+   ],
+   "n": 27
+  },
+  {
+   "sec": 9,
+   "mood": "high contrast with a single red accent",
+   "shot": "split",
+   "scene": "Two police officers walking SHIREEN and TABREZ in separate handcuffs in front of a court building",
+   "chars": [
+    "SHIREEN",
+    "TABREZ"
+   ],
+   "n": 28
+  },
+  {
+   "sec": 10,
+   "mood": "grey desaturated light, sad",
+   "shot": "wide",
+   "scene": "An empty family home courtyard with a parked used car under a tarpaulin, silent evening, soft light",
+   "chars": [],
+   "n": 29
+  },
+  {
+   "sec": 10,
+   "mood": "grey desaturated light, sad",
+   "shot": "close-up",
+   "scene": "A heavy iron prison gate closing, soft focus, cold light",
+   "chars": [],
+   "n": 30
+  }
+ ]
+}
