@@ -1,0 +1,42 @@
+{
+ "hook": {
+  "style": "Narrate like a gripping Tamil crime-show storyteller: low, tense, slow build, a sharp pause before 'what happened inside that house froze even the police'. End with a quiet, challenging 'watch till the end'.",
+  "tags": {}
+ },
+ "raheem": {
+  "style": "Calm, plain storytelling, natural variation in pitch, warm and ordinary, then a slight foreboding drop on the last line.",
+  "tags": {}
+ },
+ "morning": {
+  "style": "Suspenseful and low, slower and quieter as the stranger enters, tension rising line by line; the hammer line sharp and hard with a pause before it; the final line grave and flat.",
+  "tags": {}
+ },
+ "escape": {
+  "style": "Fast, urgent, breathless short lines, then a sudden slow tense stop on the camera line.",
+  "tags": {}
+ },
+ "police": {
+  "style": "Serious investigative tone, steady pace, a little weary, building determination on the last line.",
+  "tags": {}
+ },
+ "cctv": {
+  "style": "Focused, tense and precise like a detective watching footage frame by frame; slow on 'the face is not visible'.",
+  "tags": {}
+ },
+ "questioning": {
+  "style": "Measured and quietly intense; slow and heavy on the last line about the unknown name.",
+  "tags": {}
+ },
+ "tabrez": {
+  "style": "Brisk, confident police-procedural pace; list the recovered items clearly, then a sharper surprised tone on the stolen motorcycle.",
+  "tags": {}
+ },
+ "climax": {
+  "style": "Dramatic reveal: a long pause before 'inside that house itself'; slow, heavy, shocked on the wife's name and 'the one who opened the door'; then calm, factual, careful 'alleged' tone.",
+  "tags": {}
+ },
+ "ending": {
+  "style": "Reflective and sad for the three children, serious for the disclaimer, then warm and friendly for the like and subscribe call.",
+  "tags": {}
+ }
+}

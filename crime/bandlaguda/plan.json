@@ -1,0 +1,192 @@
+{
+ "bgm_volume": 0.13,
+ "motion": true,
+ "tags": [
+  {
+   "sec": "02",
+   "cue": null,
+   "text": "வழக்கு விசாரணையில் உள்ளது · குற்றம் நிரூபிக்கப்படவில்லை\\Nபடங்கள்: சித்தரிப்பு ஓவியங்கள்",
+   "for": 8,
+   "style": "card",
+   "delay": 0
+  },
+  {
+   "sec": "03",
+   "cue": "இரண்டாயிரத்து இருபத்தாறு",
+   "text": "நவம்பர் 27 · பண்ட்லகுடா, ஹைதராபாத்",
+   "for": 4,
+   "style": "big"
+  },
+  {
+   "sec": "08",
+   "cue": "டிசம்பர் ஒண்ணாம்",
+   "text": "டிசம்பர் 1 · தப்ரேஸ் கைது",
+   "for": 4
+  }
+ ],
+ "music": [
+  {
+   "sec": "01",
+   "cue": null,
+   "track": 1,
+   "from": 30,
+   "vol": 0.9
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "track": 3,
+   "from": 0,
+   "vol": 0.7
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "track": 3,
+   "from": 40,
+   "vol": 0.7
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "track": 2,
+   "from": 60,
+   "vol": 0.8
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "track": 2,
+   "from": 150,
+   "vol": 0.8
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "track": 2,
+   "from": 200,
+   "vol": 0.8
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "track": 4,
+   "from": 90,
+   "vol": 0.85
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "track": 1,
+   "from": 70,
+   "vol": 0.95
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "track": 3,
+   "from": 60,
+   "vol": 0.7
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "track": 3,
+   "from": 110,
+   "vol": 0.7
+  }
+ ],
+ "swells": [
+  {
+   "sec": "09",
+   "cue": "ரஹீமோட மனைவி",
+   "for": 8,
+   "gain": 0.9
+  }
+ ],
+ "dips": [
+  {
+   "sec": "09",
+   "cue": "ரஹீமோட மனைவி",
+   "for": 1.6,
+   "delay": -1.2
+  }
+ ],
+ "sfx": [],
+ "buttons": [
+  {
+   "sec": "05",
+   "cue": null,
+   "clip": "like"
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "clip": "sub"
+  },
+  {
+   "sec": "10",
+   "cue": "லைக் பண்ணுங்க",
+   "clip": "both"
+  }
+ ],
+ "animations": [],
+ "episode": {
+  "num": 31,
+  "title": "THE BANDLAGUDA CASE",
+  "sub": "HYDERABAD | 2026"
+ },
+ "pictures": [
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 1,
+   "fx": "zoomin"
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "n": 2
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 3
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 4
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 5
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 6
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 7
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 8
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 9
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 10
+  }
+ ]
+}
