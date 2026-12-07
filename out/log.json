@@ -1,0 +1,37 @@
+[
+ {
+  "img": "crime/hfclips/02.jpg",
+  "ok": true,
+  "sec": 39.6
+ },
+ {
+  "img": "crime/hfclips/13.jpg",
+  "ok": false,
+  "err": "You have exceeded your free ZeroGPU quota (68s requested vs. 37s left). Try again in 9:38:34. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU",
+  "sec": 0.7
+ },
+ {
+  "img": "crime/hfclips/14.jpg",
+  "ok": false,
+  "err": "You have exceeded your free ZeroGPU quota (68s requested vs. 37s left). Try again in 9:38:33. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU",
+  "sec": 0.7
+ },
+ {
+  "img": "crime/hfclips/10.jpg",
+  "ok": false,
+  "err": "You have exceeded your free ZeroGPU quota (68s requested vs. 37s left). Try again in 9:38:32. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU",
+  "sec": 0.8
+ },
+ {
+  "img": "crime/hfclips/29.jpg",
+  "ok": false,
+  "err": "You have exceeded your free ZeroGPU quota (68s requested vs. 37s left). Try again in 9:38:31. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU",
+  "sec": 0.7
+ },
+ {
+  "img": "crime/hfclips/30.jpg",
+  "ok": false,
+  "err": "You have exceeded your free ZeroGPU quota (68s requested vs. 37s left). Try again in 9:38:31. Subscribe to Hugging Face PRO to get 40 min of ZeroGPU quota a day - https://huggingface.co/subscribe/pro?from=ZeroGPU",
+  "sec": 0.7
+ }
+]
