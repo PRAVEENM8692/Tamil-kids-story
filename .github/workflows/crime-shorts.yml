@@ -8,6 +8,9 @@ on:
       narrator:
         description: "closing line voice: myvoice = owner's own AI voice (default), gemini = Charon"
         default: "myvoice"
+      lang:
+        description: "caption language of the Shorts: ta (default) or en"
+        default: "ta"
 permissions:
   contents: write
 jobs:
@@ -23,6 +26,8 @@ jobs:
       MYVOICE_KEY: ${{ secrets.MYVOICE_KEY }}
       NARRATOR: ${{ github.event.inputs.narrator || 'myvoice' }}
       OUTRO_VOICE: /tmp/outro_voice.mp3
+      SUBS_LANG: ${{ github.event.inputs.lang || 'ta' }}
+      OUTRO_TEXT: ${{ (github.event.inputs.lang || 'ta') == 'en' && 'Watch the full video\\Nlink in the related video' || '' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,7 +41,8 @@ jobs:
         if: ${{ (github.event.inputs.narrator || 'myvoice') == 'myvoice' }}
         run: bash crime/myvoice_setup.sh
       - name: Closing voice line for the Shorts
-        run: python3 crime/outro_voice.py /tmp/outro_voice.mp3
+        run: |
+          if [ "$SUBS_LANG" = en ]; then python3 crime/outro_voice.py /tmp/outro_voice.mp3 "Watch the full video. The link is in the related video."; else python3 crime/outro_voice.py /tmp/outro_voice.mp3 "முழுமையான வீடியோவுக்கு ரிலேட்டட் லிங்கைப் பார்க்கவும்."; fi
       - name: Get the finished episode
         run: |
           mkdir -p ep

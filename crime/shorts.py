@@ -17,7 +17,7 @@ def sec(s):
 def ts(t):
     t = max(t, 0); return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 cues = {}
-for b in open(f"crime/{CASE}/subs_ta.srt", encoding="utf-8").read().strip().split("\n\n"):
+for b in open(f"crime/{CASE}/subs_{os.environ.get('SUBS_LANG') or 'ta'}.srt", encoding="utf-8").read().strip().split("\n\n"):
     l = b.split("\n"); a, e = l[1].split(" --> "); cues[int(l[0])] = (sec(a), sec(e), " ".join(l[2:]))
 def add_outro(sid, t1):
     """Closing card (about 7 s): dark blurred picture, a text card with the line, the closing voice, LIKE + SUBSCRIBE buttons at the bottom."""
