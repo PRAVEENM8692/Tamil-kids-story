@@ -1,0 +1,42 @@
+{
+ "hook": {
+  "style": "Narrate like a gripping Tamil crime-show storyteller: low, tense voice, slow build, a sharp pause before the shocking line 'a six-year-old girl lay lifeless', then fast and urgent. End with a quiet, challenging 'stay till the end'.",
+  "tags": {}
+ },
+ "wedding": {
+  "style": "Calm, warm storytelling at first (festive village wedding), natural variation in pitch, clear and steady; slightly softer as the family is introduced.",
+  "tags": {}
+ },
+ "found": {
+  "style": "Rising panic and urgency: quick, breathless on the search, a hushed heavy pause before the discovery of the child, then slow and grief-stricken for the doctors' words.",
+  "tags": {}
+ },
+ "doubt": {
+  "style": "Serious and thoughtful, then firm and determined for the grandfather's words; the line 'This is murder' is sharp and strong.",
+  "tags": {}
+ },
+ "clues": {
+  "style": "Curious, sharp and investigative, emphasise each clue, build suspense; the two clue sentences land with weight and a short pause before the conclusion.",
+  "tags": {}
+ },
+ "cctv": {
+  "style": "Tense, methodical, hushed; slow build as each question is asked, a pause, then a cold emphasis on the aunt's name Poonam, then quiet suspicious tone.",
+  "tags": {}
+ },
+ "arrest": {
+  "style": "Firm, fast and decisive for the arrest, measured for the confession, then a slow dramatic pause and a chilling low voice for 'it was only the beginning'.",
+  "tags": {}
+ },
+ "twist": {
+  "style": "Shocked, low and chilling, slow with heavy dramatic pauses; each death stated with grave weight; the final question about her own son is hushed and horrified.",
+  "tags": {}
+ },
+ "motive": {
+  "style": "Disturbed, serious and weighty; incredulous on 'jealousy', measured through the relatives' statements, sombre and restrained, no melodrama.",
+  "tags": {}
+ },
+ "ending": {
+  "style": "Reflective and serious, slower, then thoughtful for the retired policeman's instinct, ending warm and friendly for the call to subscribe.",
+  "tags": {}
+ }
+}
