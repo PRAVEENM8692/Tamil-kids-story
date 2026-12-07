@@ -1,0 +1,43 @@
+name: Crime Fetch Clips
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: "case folder name (clips go to the clips-<case> branch)"
+        default: "panipat"
+      clips:
+        description: "Lines of NN=URL (video links to download, convert and add)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CASE: ${{ github.event.inputs.case }}
+      CLIPS: ${{ github.event.inputs.clips }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bring back clips saved earlier
+        run: |
+          mkdir -p out
+          if git fetch -q --depth 1 origin clips-${CASE}; then git --work-tree=out checkout FETCH_HEAD -- . && git reset -q; fi
+      - name: Download and convert
+        run: |
+          mkdir -p dl
+          echo "$CLIPS" | while IFS='=' read -r n u; do
+            n=$(echo "$n" | tr -d ' \r'); u=$(echo "$u" | tr -d ' \r')
+            [ -z "$n" ] && continue
+            curl -fsSL --retry 3 -o "dl/$n.mp4" "$u" || { echo "FAILED $n"; continue; }
+            ffmpeg -y -loglevel error -i "dl/$n.mp4" -an -vf "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=24" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p "out/$n.mp4"
+            echo "ok $n"
+          done
+          ls -la out | head -80
+      - name: Save to the clips-${CASE} branch
+        run: |
+          ls out/*.mp4 >/dev/null 2>&1 || exit 0
+          mkdir -p /tmp/s && cp out/*.mp4 /tmp/s/
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan clips-${CASE} && git rm -rfq . && cp /tmp/s/*.mp4 . && git add *.mp4
+          git commit -qm "${CASE} clips" && git push -f origin clips-${CASE}
