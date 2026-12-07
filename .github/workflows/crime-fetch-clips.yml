@@ -23,6 +23,8 @@ jobs:
         run: |
           mkdir -p out
           if git fetch -q --depth 1 origin clips-${CASE}; then git --work-tree=out checkout FETCH_HEAD -- . && git reset -q; fi
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - name: Download and convert
         run: |
           mkdir -p dl
