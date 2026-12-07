@@ -1,0 +1,49 @@
+name: Crime Fetch Audio
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: "case folder name (audio goes to the voice-<case> branch)"
+        default: "panipat_en"
+      clips:
+        description: "Lines of NN_name=URL (narration links to download as one mp3 per section)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CASE: ${{ github.event.inputs.case }}
+      CLIPS: ${{ github.event.inputs.clips }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Download and convert
+        run: |
+          mkdir -p dl out
+          echo "$CLIPS" | while IFS= read -r line; do
+            line=$(echo "$line" | tr -d '\r'); n="${line%%=*}"; u="${line#*=}"; n=$(echo "$n" | tr -d ' ')
+            [ -z "$n" ] && continue
+            curl -fsSL --retry 3 -o "dl/$n.src" "$u" || { echo "FAILED $n"; continue; }
+            ffmpeg -y -loglevel error -i "dl/$n.src" -vn -ac 1 -ar 44100 -b:a 128k "out/$n.mp3"
+            echo "ok $n"
+          done
+          python3 - <<'PY'
+          import glob, json, os, subprocess
+          d = {}
+          for f in sorted(glob.glob("out/*.mp3")):
+              s = float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f]).decode().strip())
+              d[os.path.basename(f)[:-4]] = round(s, 1)
+          d["total"] = round(sum(d.values()), 1)
+          json.dump(d, open("out/durations.json","w"), indent=1)
+          print(d)
+          PY
+      - name: Save to the voice-${CASE} branch
+        run: |
+          mkdir -p /tmp/s && cp out/* /tmp/s/
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan voice-${CASE} && git rm -rfq . && cp /tmp/s/* . && git add *.mp3 durations.json
+          git commit -qm "${CASE} voice" && git push -f origin voice-${CASE}
