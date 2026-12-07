@@ -26,8 +26,8 @@ jobs:
       - name: Download and convert
         run: |
           mkdir -p dl
-          echo "$CLIPS" | while IFS='=' read -r n u; do
-            n=$(echo "$n" | tr -d ' \r'); u=$(echo "$u" | tr -d ' \r')
+          echo "$CLIPS" | while IFS= read -r line; do
+            line=$(echo "$line" | tr -d '\r'); n="${line%%=*}"; u="${line#*=}"; n=$(echo "$n" | tr -d ' ')
             [ -z "$n" ] && continue
             curl -fsSL --retry 3 -o "dl/$n.mp4" "$u" || { echo "FAILED $n"; continue; }
             ffmpeg -y -loglevel error -i "dl/$n.mp4" -an -vf "scale=1280:720:force_original_aspect_ratio=increase,crop=1280:720,fps=24" -c:v libx264 -preset veryfast -crf 20 -pix_fmt yuv420p "out/$n.mp4"
