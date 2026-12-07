@@ -67,7 +67,12 @@ if USE_CLIPS:
             d = max(end - ts, 0.5); F = int(round(d * FPS)); fx = FX.get(n) or cycle[k % 4]
             out = f"{WORK}/c{k:03d}.mp4"
             if n in HANDCLIPS:
-                fit = (f"[0:v]fps={FPS},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24,eq=brightness=-0.25[bg];"
+                cd = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", HANDCLIPS[n]]).decode().strip() or 0)
+                if cd > 0 and cd < d - 0.05:    # clip shorter than its scene: slow it a little (max 1.4x), then play forward-and-back instead of freezing on the last frame
+                    sl = min(1.4, d / cd)
+                    pre = f"[0:v]fps={FPS},setpts={sl:.3f}*PTS,split[pf][pr];[pr]reverse[prr];[pf][prr]concat=n=2:v=1:a=0,loop=loop=-1:size=32767:start=0,trim=duration={d:.3f},setpts=PTS-STARTPTS[m];[m]"
+                else: pre = f"[0:v]"
+                fit = (f"{pre}fps={FPS},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24,eq=brightness=-0.25[bg];"
                        f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,tpad=stop_mode=clone:stop_duration={d:.2f},setsar=1,format=yuv420p[v]")
                 run("ffmpeg", "-v", "error", "-y", "-i", HANDCLIPS[n], "-filter_complex", fit, "-map", "[v]", "-an",
                     "-frames:v", str(F), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", out)
