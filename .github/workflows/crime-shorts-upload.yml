@@ -7,6 +7,9 @@ on:
       full:
         description: "link of the full episode"
         default: "https://youtu.be/oYWyz1SFCK0"
+      ids:
+        description: "optional: only these short ids, comma separated (e.g. a or b)"
+        default: ""
       publish_at:
         description: "optional schedule, RFC3339 UTC e.g. 2026-12-06T19:30:00Z (private until then); empty = stays private"
         default: ""
@@ -23,6 +26,7 @@ jobs:
       CASE: ${{ github.event.inputs.case }}
       PUBLISH_AT: ${{ github.event.inputs.publish_at }}
       FULL: ${{ github.event.inputs.full }}
+      IDS: ${{ github.event.inputs.ids }}
     steps:
       - uses: actions/checkout@v4
       - run: pip install requests
