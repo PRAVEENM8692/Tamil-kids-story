@@ -144,49 +144,21 @@
    "fx": "zoomin"
   },
   {
+   "sec": "01",
+   "cue": null,
+   "frac": 0.34,
+   "n": 11
+  },
+  {
+   "sec": "01",
+   "cue": null,
+   "frac": 0.67,
+   "n": 12
+  },
+  {
    "sec": "02",
    "cue": null,
    "n": 2
-  },
-  {
-   "sec": "03",
-   "cue": null,
-   "n": 3
-  },
-  {
-   "sec": "04",
-   "cue": null,
-   "n": 4
-  },
-  {
-   "sec": "05",
-   "cue": null,
-   "n": 5
-  },
-  {
-   "sec": "06",
-   "cue": null,
-   "n": 6
-  },
-  {
-   "sec": "07",
-   "cue": null,
-   "n": 7
-  },
-  {
-   "sec": "08",
-   "cue": null,
-   "n": 8
-  },
-  {
-   "sec": "09",
-   "cue": null,
-   "n": 9
-  },
-  {
-   "sec": "10",
-   "cue": null,
-   "n": 10
   },
   {
    "sec": "02",
@@ -197,6 +169,123 @@
    "sec": "02",
    "cue": "In that same house",
    "n": 14
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 3
+  },
+  {
+   "sec": "03",
+   "cue": "bolted the door",
+   "n": 15
+  },
+  {
+   "sec": "03",
+   "cue": "In his hand",
+   "n": 16
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 4
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "frac": 0.34,
+   "n": 17
+  },
+  {
+   "sec": "04",
+   "cue": "But in that moment",
+   "n": 18
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 5
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "frac": 0.34,
+   "n": 19
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "frac": 0.67,
+   "n": 20
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 6
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "frac": 0.34,
+   "n": 21
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "frac": 0.67,
+   "n": 22
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 7
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "frac": 0.34,
+   "n": 23
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "frac": 0.67,
+   "n": 24
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 8
+  },
+  {
+   "sec": "08",
+   "cue": "On the first of December",
+   "n": 25
+  },
+  {
+   "sec": "08",
+   "cue": "From him, police recovered",
+   "n": 26
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 9
+  },
+  {
+   "sec": "09",
+   "cue": "Raheem's wife",
+   "n": 27
+  },
+  {
+   "sec": "09",
+   "cue": "Today, both",
+   "n": 28
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 10
   },
   {
    "sec": "10",
