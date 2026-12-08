@@ -35,7 +35,7 @@ for k in range(0, len(ids), 50):
 print("public/unlisted videos:", len(vids))
 longs = sorted([v for v in vids.values() if dur(v["contentDetails"]["duration"]) >= 180], key=lambda v: v["snippet"]["publishedAt"])
 shorts = sorted([v for v in vids.values() if dur(v["contentDetails"]["duration"]) < 180], key=lambda v: v["snippet"]["publishedAt"])
-EN = {"aSQFwZo9hdE"}   # English-language episodes (Panipat EN); add new English video ids here
+EN = {"aSQFwZo9hdE", "xifFQdxv7uw"}   # English-language episodes (Panipat EN); add new English video ids here
 isen = lambda v: v["id"] in EN
 want = {"old": [v["id"] for v in longs if v["id"] in OLD and not isen(v)], "new": [v["id"] for v in longs if v["id"] not in OLD and not isen(v)], "en": [v["id"] for v in longs if isen(v)], "shorts": [v["id"] for v in shorts]}
 print({k: len(v) for k, v in want.items()})
