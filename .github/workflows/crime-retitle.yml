@@ -1,0 +1,24 @@
+name: Crime Retitle (prefix a title)
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "video ids, comma separated"
+      prefix:
+        description: "text put in front of the title"
+        default: "OLD - DELETE - "
+permissions:
+  contents: read
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      VIDEO_IDS: ${{ github.event.inputs.ids }}
+      TITLE_PREFIX: ${{ github.event.inputs.prefix }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python crime/yt_retitle.py
