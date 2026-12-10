@@ -18,7 +18,20 @@ dt = torch.float16
 vae = AutoencoderKLWan.from_pretrained(mid, subfolder="vae", torch_dtype=torch.float32)
 # picture mode loads ONLY the image-to-video pipeline (a second pipeline on top ran Kaggle out of RAM)
 PIC_MODE = bool(cfg.get("clips"))
-pipe = (WanImageToVideoPipeline if PIC_MODE else WanPipeline).from_pretrained(mid, vae=vae, torch_dtype=dt)
+EMB = {}
+if PIC_MODE:
+    # Kaggle has ~29 GB RAM and a 16 GB T4: encode every prompt with the 11 GB text encoder FIRST,
+    # throw the encoder away, and only then load the 10 GB video transformer.
+    enc = WanImageToVideoPipeline.from_pretrained(mid, transformer=None, vae=None, torch_dtype=dt).to("cuda")
+    with torch.no_grad():
+        for c in cfg["clips"]:
+            pe, ne = enc.encode_prompt(c.get("prompt") or PROMPT, negative_prompt=NEG, do_classifier_free_guidance=True, device="cuda")
+            EMB[c["name"]] = (pe.cpu(), ne.cpu())
+    del enc; import gc; gc.collect(); torch.cuda.empty_cache()
+    log("prompts encoded, text encoder freed")
+    pipe = WanImageToVideoPipeline.from_pretrained(mid, vae=vae, text_encoder=None, tokenizer=None, torch_dtype=dt)
+else:
+    pipe = WanPipeline.from_pretrained(mid, vae=vae, torch_dtype=dt)
 pipe.enable_model_cpu_offload()
 try:
     pipe.vae.enable_tiling(); pipe.vae.enable_slicing()   # VAE decode in tiles: keeps the 16 GB T4 from running out
@@ -49,13 +62,9 @@ for name, img, prompt in jobs:
                     i2v_pipe.enable_model_cpu_offload()
                 run = i2v_pipe
         if PIC_MODE:
-            # Encode the text first, then push the 11 GB text encoder back to CPU: in image-to-video the VAE
-            # runs before the transformer, so the offload hooks would otherwise keep both on the 16 GB T4.
-            with torch.no_grad():
-                pe, ne = run.encode_prompt(prompt, negative_prompt=NEG, do_classifier_free_guidance=True, device="cuda")
-            run.maybe_free_model_hooks(); torch.cuda.empty_cache()
+            pe, ne = EMB[name]
             kw.pop("prompt"); kw.pop("negative_prompt")
-            kw["prompt_embeds"], kw["negative_prompt_embeds"] = pe, ne
+            kw["prompt_embeds"], kw["negative_prompt_embeds"] = pe.to("cuda"), ne.to("cuda")
         frames = run(**kw).frames[0]
         p = f"/kaggle/working/out/{name}.mp4"
         export_to_video(frames, p, fps=24)
