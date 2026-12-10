@@ -1,0 +1,20 @@
+{
+ "gpu": "Tesla T4",
+ "w": 832,
+ "h": 480,
+ "frames": 81,
+ "steps": 30,
+ "lalitha2_01": 852.8,
+ "lalitha2_06": 842.4,
+ "lalitha2_14": 842.2,
+ "lalitha2_24": 842.6,
+ "lalitha2_26": 842.4,
+ "lalitha2_31": 842.5,
+ "lalitha2_37": 842.3,
+ "lalitha2_46": 842.5,
+ "lalitha2_56": 841.3,
+ "lalitha2_59": 842.9,
+ "lalitha2_66": 842.7,
+ "lalitha2_67": 841.9,
+ "total_s": 10432.3
+}
