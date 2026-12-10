@@ -28,6 +28,30 @@ def strip_tail(x, sr):
         return int((len(x) - cut) * 1000 / sr)
     return 0
 
+
+def strip_tail_loud(x, sr):
+    """Second pass for end bursts that come in two pieces (e.g. 40 ms + 30 ms gap + 100 ms), which strip_tail misses: after the last stretch of
+    at least 50 ms near-silence (< 300), a tail of at most 450 ms whose loud frames average above 13000 (speech here stays under about 11000)
+    is the Gemini squeak and is silenced. Returns ms silenced."""
+    h = sr // 100; n = len(x) // h
+    if n < 60: return 0
+    r = np.sqrt((x[:n * h].reshape(n, h).astype(float) ** 2).mean(1))
+    loud = np.where(r > 150)[0]
+    if not len(loud): return 0
+    last = int(loud[-1]); j = last; quiet = 0
+    while j > 0 and last - j < 60:
+        j -= 1; quiet = quiet + 1 if r[j] < 300 else 0
+        if quiet >= 5: break
+    else:
+        return 0
+    start = j + quiet
+    while start < last and r[start] < 150: start += 1
+    seg = r[start:last + 1]; lf = seg[seg > 150]
+    if len(lf) and lf.mean() > 13000 and (last - start + 1) <= 45:
+        cut = max(0, start - 1) * h; x[cut:] = 0
+        return int((len(x) - cut) * 1000 / sr)
+    return 0
+
 def strip_all(x, sr):
     """Clips made of several pieces (a 0.35 s digital-silence gap between pieces) have a burst at the end of every piece, not only at the end of the file.
     Silences the burst before every long digital silence and at the end. Returns the number of bursts silenced."""
@@ -43,4 +67,6 @@ def strip_all(x, sr):
         else: i += 1
     cnt = 0
     for e in ends: cnt += 1 if strip_tail(x[:e * h], sr) else 0
-    return cnt + (1 if strip_tail(x, sr) else 0)
+    a = 1 if strip_tail(x, sr) else 0
+    b = 1 if strip_tail_loud(x, sr) else 0
+    return cnt + a + b

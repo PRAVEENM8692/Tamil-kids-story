@@ -76,8 +76,10 @@ if USE_CLIPS:
                     sl = min(8.0, d / cd)
                     pre = f"[0:v]fps={FPS},setpts={sl:.3f}*PTS,minterpolate=fps={FPS}:mi_mode=blend,setpts=PTS-STARTPTS[m];[m]"
                 else: pre = f"[0:v]"
+                zq = f"1+0.07*on/{F}" if k % 2 == 0 else f"1.07-0.07*on/{F}"
                 fit = (f"{pre}fps={FPS},split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=24,eq=brightness=-0.25[bg];"
-                       f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,tpad=stop_mode=clone:stop_duration={d:.2f},setsar=1,format=yuv420p[v]")
+                       f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,tpad=stop_mode=clone:stop_duration={d:.2f},setsar=1,"
+                       f"scale={W*2}:{H*2},zoompan=z='{zq}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS},format=yuv420p[v]")      # slow push-in / pull-out on top of the slowed clip, so it never looks stuck (owner 2026-12-10)
                 run("ffmpeg", "-v", "error", "-y", "-i", HANDCLIPS[n], "-filter_complex", fit, "-map", "[v]", "-an",
                     "-frames:v", str(F), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", out)
                 cf.write(f"file '{os.path.abspath(out)}'\n"); continue
@@ -161,6 +163,10 @@ if plan.get("music"):
         t1 = ms[k + 1][0] if k + 1 < len(ms) else TL
         d = t1 - t0 + (XF if k + 1 < len(ms) else 0); f = f"{WORK}/m{k}.wav"
         src = glob.glob(f"crime/assets/bgm/{m['track']}_*.mp3")[0]
+        if m.get("seamless") and not os.path.exists(f"{WORK}/ext{m['track']}.wav"):      # a short track repeated with 3 s crossfades (no jump at the loop point)
+            reps = 5; run("ffmpeg", "-v", "error", "-y", *sum([["-i", src] for _ in range(reps)], []), "-filter_complex",
+                          ";".join(f"[{'x' + str(i - 1) if i > 1 else '0'}][{i}]acrossfade=d=3:c1=tri:c2=tri[x{i}]" for i in range(1, reps)), "-map", f"[x{reps - 1}]", f"{WORK}/ext{m['track']}.wav")
+        if m.get("seamless"): src = f"{WORK}/ext{m['track']}.wav"
         run("ffmpeg", "-v", "error", "-y", "-stream_loop", "-1", "-ss", str(m.get("from", 0)), "-i", src, "-t", f"{d:.2f}", "-af",
             f"loudnorm=I=-14:TP=-2:LRA=20,volume={m.get('vol', 1.0)},aresample=44100,aformat=channel_layouts=stereo", f, )
         segs.append(f)
@@ -203,7 +209,7 @@ if os.environ.get("RJ_VOICE", "1") != "0":
     sys.path.insert(0, "crime"); import rj_voice
     fc = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1,{rj_voice.chain(os.environ.get('RJ_PRESET', 'male'))},asplit=2[v][sc];" \
          f"{mus},volume={plan.get('bgm_volume', 0.07) * 1.6:.3f}{dipx},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];" \
-         f"[m][sc]sidechaincompress=threshold=0.06:ratio=2.5:attack=150:release=1200:knee=6:makeup=1[md];[v][md]amix=inputs=2:duration=first:normalize=0[vm]"
+         f"[m][sc]sidechaincompress=threshold=0.05:ratio=1.7:attack=400:release=1800:knee=8:makeup=1[md];[v][md]amix=inputs=2:duration=first:normalize=0[vm]"
 else:
     fc = ";".join(parts) + ";" + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1,highpass=f=70,loudnorm=I=-16:TP=-1.5:LRA=9[v];" \
          f"{mus},volume={plan.get('bgm_volume', 0.07)}{dipx},afade=t=in:d=2,afade=t=out:st={TOTAL - 2.5:.2f}:d=4[m];[v][m]amix=inputs=2:duration=first:normalize=0[vm]"
