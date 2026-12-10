@@ -48,6 +48,14 @@ for name, img, prompt in jobs:
                     i2v_pipe = WanImageToVideoPipeline.from_pipe(pipe)
                     i2v_pipe.enable_model_cpu_offload()
                 run = i2v_pipe
+        if PIC_MODE:
+            # Encode the text first, then push the 11 GB text encoder back to CPU: in image-to-video the VAE
+            # runs before the transformer, so the offload hooks would otherwise keep both on the 16 GB T4.
+            with torch.no_grad():
+                pe, ne = run.encode_prompt(prompt, negative_prompt=NEG, do_classifier_free_guidance=True, device="cuda")
+            run.maybe_free_model_hooks(); torch.cuda.empty_cache()
+            kw.pop("prompt"); kw.pop("negative_prompt")
+            kw["prompt_embeds"], kw["negative_prompt_embeds"] = pe, ne
         frames = run(**kw).frames[0]
         p = f"/kaggle/working/out/{name}.mp4"
         export_to_video(frames, p, fps=24)
