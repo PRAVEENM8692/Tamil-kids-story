@@ -39,6 +39,9 @@ def frame(n):
     out = f"{WORK}/f{n:02d}.jpg"
     src = f"{PICS}/{n:02d}.jpg"
     if not os.path.exists(src): src = f"{D}/extra/{n:02d}.jpg"      # extra cards (e.g. the headphone card) live next to plan.json
+    if not os.path.exists(src):      # a hand clip with no picture of its own: use the clip's first frame as the still
+        cp = f"{os.environ.get('CLIPS') or 'clips'}/{n:02d}.mp4"; src = f"{WORK}/first{n:02d}.jpg"
+        run("ffmpeg", "-v", "error", "-y", "-i", cp, "-frames:v", "1", src)
     im = Image.open(src).convert("RGB")
     if im.width > im.height * 1.5:          # a 16:9 picture (FLUX.2 klein): fill the whole frame, trimming the thin light border the model draws
         m = 14; im.crop((m, m, im.width - m, im.height - m)).resize((W, H), Image.LANCZOS).save(out, quality=92); return out
