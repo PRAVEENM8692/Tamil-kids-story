@@ -16,7 +16,9 @@ NEG = "blurry, distorted face, extra limbs, text, watermark, low quality, static
 mid = "Wan-AI/Wan2.2-TI2V-5B-Diffusers"
 dt = torch.float16
 vae = AutoencoderKLWan.from_pretrained(mid, subfolder="vae", torch_dtype=torch.float32)
-pipe = WanPipeline.from_pretrained(mid, vae=vae, torch_dtype=dt)
+# picture mode loads ONLY the image-to-video pipeline (a second pipeline on top ran Kaggle out of RAM)
+PIC_MODE = bool(cfg.get("clips"))
+pipe = (WanImageToVideoPipeline if PIC_MODE else WanPipeline).from_pretrained(mid, vae=vae, torch_dtype=dt)
 pipe.enable_model_cpu_offload()
 log("model loaded")
 res = {"gpu": torch.cuda.get_device_name(0), "w": W, "h": H, "frames": FRAMES, "steps": STEPS}
@@ -35,10 +37,13 @@ for name, img, prompt in jobs:
         run = pipe
         if img:
             kw["image"] = load_image(img).convert("RGB").resize((W, H))
-            if i2v_pipe is None:
-                i2v_pipe = WanImageToVideoPipeline.from_pipe(pipe)   # same 5B weights, image-to-video mode
-                i2v_pipe.enable_model_cpu_offload()
-            run = i2v_pipe
+            if PIC_MODE:
+                run = pipe
+            else:
+                if i2v_pipe is None:
+                    i2v_pipe = WanImageToVideoPipeline.from_pipe(pipe)
+                    i2v_pipe.enable_model_cpu_offload()
+                run = i2v_pipe
         frames = run(**kw).frames[0]
         p = f"/kaggle/working/out/{name}.mp4"
         export_to_video(frames, p, fps=24)
