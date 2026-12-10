@@ -1,0 +1,30 @@
+name: Crime Series Playlist
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: "case folder with youtube.json playlist block, e.g. lalitha1"
+        default: "lalitha1"
+      series:
+        description: "series key in crime/series.json (its parts are added to the playlist)"
+        default: "lalitha"
+      privacy:
+        description: "public (default) or private"
+        default: "public"
+permissions:
+  contents: read
+jobs:
+  playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      CASE: ${{ github.event.inputs.case }}
+      SERIES: ${{ github.event.inputs.series }}
+      PRIVACY: ${{ github.event.inputs.privacy }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python crime/series_playlist.py
