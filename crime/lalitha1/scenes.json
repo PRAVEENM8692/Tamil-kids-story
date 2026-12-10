@@ -6,7 +6,7 @@
    "sec": 1,
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
-   "scene": "Tiruchirappalli city at 2 in the night, empty wet streets, closed shops, a lone streetlight, a three-storey jewellery showroom building in the distance",
+   "scene": "Tiruchirappalli at 2 in the night, empty wet streets, a lone streetlight, a three-storey jewellery showroom in the distance",
    "chars": [],
    "n": 1
   },
@@ -14,26 +14,25 @@
    "sec": 1,
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "medium",
-   "scene": "A narrow gap beside a showroom wall, a small hole at the base of the wall, faint light spilling out of it",
+   "scene": "A small hole at the base of a showroom wall, faint light spilling from it",
    "chars": [],
    "n": 2
   },
   {
    "sec": 1,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium",
-   "scene": "CAT crawling through a small hole in a wall into a dark showroom, the duffel bag dragged behind him",
-   "chars": [
-    "CAT"
-   ],
+   "shot": "closeup",
+   "scene": "A rubber cat mask and a rubber dog mask lying side by side on dark ground",
+   "chars": [],
    "n": 3
   },
   {
    "sec": 1,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "close-up",
-   "scene": "DOG's rubber dog mask face in the dark, eyes glinting through the eye holes, a torch beam below",
+   "shot": "medium",
+   "scene": "Two masked men inside a dark jewellery showroom, torch beams on glass cases",
    "chars": [
+    "CAT",
     "DOG"
    ],
    "n": 4
@@ -41,18 +40,16 @@
   {
    "sec": 1,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium",
-   "scene": "A glass jewellery counter lit by a single beam, gold necklaces gleaming, a gloved hand reaching in",
-   "chars": [
-    "CAT"
-   ],
+   "shot": "topdown",
+   "scene": "A CCTV-style frame of the showroom floor, empty display cases, no people",
+   "chars": [],
    "n": 5
   },
   {
    "sec": 1,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide",
-   "scene": "Six night security guards sitting outside a showroom entrance drinking tea, unaware, the showroom glass front behind them",
+   "mood": "tense neutral tones, low light",
+   "shot": "low",
+   "scene": "Six security guards standing outside the closed showroom, unaware",
    "chars": [
     "GUARD"
    ],
@@ -60,95 +57,97 @@
   },
   {
    "sec": 1,
-   "mood": "high contrast with a single red accent",
+   "mood": "warm natural daylight",
    "shot": "wide",
-   "scene": "An empty glass jewellery display case with the shelf cloth bare, morning light, a hole visible in the far wall",
-   "chars": [],
+   "scene": "Morning, employees staring at completely empty display cases",
+   "chars": [
+    "EMPLOYEE"
+   ],
    "n": 7
   },
   {
    "sec": 2,
    "mood": "warm natural daylight",
    "shot": "wide",
-   "scene": "Chathiram bus stand area in Tiruchirappalli in daylight, crowded with buses, autos and people, a three-storey jewellery showroom beside it",
+   "scene": "Busy Chathiram bus stand Tiruchirappalli in daytime, crowds, buses",
    "chars": [],
    "n": 8
   },
   {
    "sec": 2,
    "mood": "warm natural daylight",
-   "shot": "medium",
-   "scene": "The showroom front with glass doors and a large hoarding without readable text, customers entering, a security guard at the door",
-   "chars": [
-    "GUARD"
-   ],
+   "shot": "wide",
+   "scene": "A three-storey famous jewellery showroom facade with big glass front, customers entering",
+   "chars": [],
    "n": 9
   },
   {
    "sec": 2,
-   "mood": "warm natural daylight",
-   "shot": "medium",
-   "scene": "Inside the showroom by day, glittering gold display counters, saleswomen in maroon sarees serving customers",
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "The same showroom at night, shutters down, quiet street, a guard at the gate",
    "chars": [
-    "EMPLOYEE"
+    "GUARD"
    ],
    "n": 10
   },
   {
    "sec": 2,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide",
-   "scene": "The same showroom building at night, shutters down, lights off, a guard sitting on a stool",
-   "chars": [
-    "GUARD"
-   ],
+   "shot": "closeup",
+   "scene": "Security cameras and a locked shutter at night",
+   "chars": [],
    "n": 11
   },
   {
-   "sec": 2,
+   "sec": 3,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "top-down",
-   "scene": "A bunch of showroom keys and a heavy padlock on a shutter at night",
+   "shot": "wide",
+   "scene": "An empty plot beside the showroom at night, a compound wall, bushes",
    "chars": [],
    "n": 12
   },
   {
    "sec": 3,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide",
-   "scene": "A dark empty plot of land beside the showroom with a compound wall, scrub and parked vehicles, the showroom side wall rising above it",
+   "shot": "medium",
+   "scene": "A small one-square-foot hole being drilled in a wall, dust falling",
    "chars": [],
    "n": 13
   },
   {
    "sec": 3,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium",
-   "scene": "Two silhouetted men crouching behind a compound wall in the dark plot beside the showroom, bags beside them",
-   "chars": [],
+   "shot": "closeup",
+   "scene": "Gloved hands drilling through bricks with a hand drill",
+   "chars": [
+    "CAT"
+   ],
    "n": 14
   },
   {
    "sec": 3,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "close-up",
-   "scene": "Gloved hands chipping at a brick wall with a hand chisel, dust falling, a small hole forming",
+   "shot": "topdown",
+   "scene": "A security camera field-of-view sketch feeling, the hidden spot beside the wall outside camera reach",
    "chars": [],
    "n": 15
   },
   {
    "sec": 3,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "extreme close-up",
-   "scene": "A hole in a wall about one foot square, just big enough for a man to crawl, seen from outside, brick dust around it",
-   "chars": [],
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "scene": "Red chilli powder sprinkled on the ground by gloved hands",
+   "chars": [
+    "DOG"
+   ],
    "n": 16
   },
   {
    "sec": 3,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide",
-   "scene": "The hole in the wall half hidden by the compound wall, a camera mounted high on the building pointing the other way",
+   "mood": "tense neutral tones, low light",
+   "shot": "extreme",
+   "scene": "Black work gloves pressed on a wall leaving no marks",
    "chars": [],
    "n": 17
   },
@@ -156,41 +155,45 @@
    "sec": 3,
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "medium",
-   "scene": "DOG measuring with his hand the distance from a security camera to the wall, studying the angle",
-   "chars": [
-    "DOG"
-   ],
+   "scene": "A police sniffer dog confused near chilli powder on the ground",
+   "chars": [],
    "n": 18
   },
   {
-   "sec": 3,
+   "sec": 4,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "close-up",
-   "scene": "A hand sprinkling red chilli powder along the ground in the dark, red powder on the dust",
-   "chars": [],
+   "shot": "medium",
+   "scene": "A masked man crawling through a small hole into the showroom",
+   "chars": [
+    "CAT"
+   ],
    "n": 19
   },
   {
-   "sec": 3,
+   "sec": 4,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "extreme close-up",
-   "scene": "Thick black work gloves being pulled onto hands, fingers flexing",
-   "chars": [],
+   "shot": "over",
+   "scene": "A masked man holding a duffel bag open at a display case",
+   "chars": [
+    "DOG"
+   ],
    "n": 20
   },
   {
-   "sec": 3,
-   "mood": "high contrast with a single red accent",
-   "shot": "close-up",
-   "scene": "A rubber cat mask and a rubber dog mask lying side by side on a rock in the dark",
-   "chars": [],
+   "sec": 4,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "Gold necklaces and diamond sets sliding from mannequins into a bag",
+   "chars": [
+    "CAT"
+   ],
    "n": 21
   },
   {
-   "sec": 3,
+   "sec": 4,
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
-   "scene": "Two masked men standing by the hole in the dark plot, calm and unhurried, bags ready",
+   "scene": "Two masked men calmly emptying glass cases on the ground floor",
    "chars": [
     "CAT",
     "DOG"
@@ -200,18 +203,19 @@
   {
    "sec": 4,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium",
-   "scene": "CAT's head and shoulders emerging through the hole into the dark showroom, mask facing the camera",
+   "shot": "low",
+   "scene": "Two masked men climbing the stairs to the first floor with heavy bags",
    "chars": [
-    "CAT"
+    "CAT",
+    "DOG"
    ],
    "n": 23
   },
   {
    "sec": 4,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide",
-   "scene": "Inside the showroom at night, rows of dark glass counters, only emergency exit lights glowing, two masked figures standing among them",
+   "shot": "medium",
+   "scene": "First floor, bare mannequins, men calmly working",
    "chars": [
     "CAT",
     "DOG"
@@ -220,362 +224,402 @@
   },
   {
    "sec": 4,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "over-the-shoulder",
-   "scene": "Over the shoulder of DOG holding an open duffel bag, CAT in front of a mannequin wearing a gold necklace",
-   "chars": [
-    "DOG",
-    "CAT"
-   ],
-   "n": 25
-  },
-  {
-   "sec": 4,
-   "mood": "red and orange tones, tense",
-   "shot": "close-up",
-   "scene": "A gloved hand unclasping a heavy gold necklace from a mannequin neck",
-   "chars": [
-    "CAT"
-   ],
-   "n": 26
-  },
-  {
-   "sec": 4,
-   "mood": "red and orange tones, tense",
-   "shot": "extreme close-up",
-   "scene": "Gold and diamond necklaces sliding into a black duffel bag, glittering",
-   "chars": [
-    "DOG"
-   ],
-   "n": 27
-  },
-  {
-   "sec": 4,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium",
-   "scene": "Rows of mannequins wearing gold jewellery, one already stripped bare, CAT moving to the next one",
-   "chars": [
-    "CAT"
-   ],
-   "n": 28
-  },
-  {
-   "sec": 4,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "low-angle",
-   "scene": "DOG's mask looming over a glass counter, gold bangles gleaming below him",
-   "chars": [
-    "DOG"
-   ],
-   "n": 29
-  },
-  {
-   "sec": 4,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "top-down",
-   "scene": "A glass counter being opened, trays of diamond rings, a gloved hand sweeping them into a bag",
-   "chars": [
-    "CAT"
-   ],
-   "n": 30
-  },
-  {
-   "sec": 4,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "close-up",
-   "scene": "A security camera lens glowing with a small red light, reflecting a masked face",
-   "chars": [
-    "DOG"
-   ],
-   "n": 31
-  },
-  {
-   "sec": 4,
-   "mood": "red and orange tones, tense",
-   "shot": "medium",
-   "scene": "Both masked men lifting the full heavy duffel bags, shoulders straining",
-   "chars": [
-    "CAT",
-    "DOG"
-   ],
-   "n": 32
-  },
-  {
-   "sec": 4,
-   "mood": "cold blue and teal tones, deep shadows",
+   "mood": "tense neutral tones, low light",
    "shot": "wide",
-   "scene": "The showroom floor seen from above, emptied counters in rows, two small masked figures at the far end",
-   "chars": [
-    "CAT",
-    "DOG"
-   ],
-   "n": 33
+   "scene": "Outside the showroom a road with passing vehicles, shutters shut, nobody suspects",
+   "chars": [],
+   "n": 25
   },
   {
    "sec": 4,
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "silhouette",
-   "scene": "Silhouettes of two men crawling out through the hole in the wall into the dark plot, bags pushed ahead",
-   "chars": [],
-   "n": 34
+   "scene": "Two masked silhouettes crawling out through the hole into darkness",
+   "chars": [
+    "CAT",
+    "DOG"
+   ],
+   "n": 26
   },
   {
    "sec": 5,
    "mood": "warm natural daylight",
    "shot": "wide",
-   "scene": "Early morning sunlight on the showroom front, shutters being raised by employees",
-   "chars": [
-    "EMPLOYEE"
-   ],
-   "n": 35
+   "scene": "Showroom shutter opening at morning, staff arriving",
+   "chars": [],
+   "n": 27
   },
   {
    "sec": 5,
    "mood": "warm natural daylight",
    "shot": "medium",
-   "scene": "EMPLOYEE standing frozen at the doorway, hand over her mouth, looking inside",
+   "scene": "Mannequins stripped bare, empty velvet trays, shocked staff",
    "chars": [
     "EMPLOYEE"
    ],
+   "n": 28
+  },
+  {
+   "sec": 5,
+   "mood": "warm natural daylight",
+   "shot": "closeup",
+   "scene": "Owner staring at empty shelves, hand on forehead",
+   "chars": [
+    "OWNER"
+   ],
+   "n": 29
+  },
+  {
+   "sec": 5,
+   "mood": "warm natural daylight",
+   "shot": "medium",
+   "scene": "Owner at a police station giving a complaint",
+   "chars": [
+    "OWNER",
+    "POLICEMAN"
+   ],
+   "n": 30
+  },
+  {
+   "sec": 5,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "scene": "A TV screen showing a blurred CCTV image of two masked men, no text",
+   "chars": [],
+   "n": 31
+  },
+  {
+   "sec": 5,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "scene": "Crowd gathered outside the showroom, police barricade",
+   "chars": [],
+   "n": 32
+  },
+  {
+   "sec": 5,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "scene": "Newspaper-style spread photos on a table, masks in the photos, no readable text",
+   "chars": [],
+   "n": 33
+  },
+  {
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "scene": "Police commissioner briefing officers around a table in an office",
+   "chars": [
+    "COMMISSIONER"
+   ],
+   "n": 34
+  },
+  {
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "scene": "Seven police teams leaving in jeeps at dawn",
+   "chars": [],
+   "n": 35
+  },
+  {
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "scene": "Police checking a lodge register at a reception desk",
+   "chars": [],
    "n": 36
   },
   {
-   "sec": 5,
-   "mood": "grey desaturated tones, soft light",
-   "shot": "wide",
-   "scene": "The showroom interior in morning light, mannequins stripped bare, empty counters with open trays",
-   "chars": [],
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "scene": "An officer watching CCTV footage on a monitor, tired eyes",
+   "chars": [
+    "POLICEMAN"
+   ],
    "n": 37
   },
   {
-   "sec": 5,
-   "mood": "grey desaturated tones, soft light",
-   "shot": "close-up",
-   "scene": "A bare velvet display neck stand with nothing on it, a single dropped gold thread on the floor",
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "scene": "A cheap lodge in Pudukkottai, a room with five men and blankets stacked",
    "chars": [],
    "n": 38
   },
   {
-   "sec": 5,
-   "mood": "grey desaturated tones, soft light",
-   "shot": "medium",
-   "scene": "OWNER walking between empty counters, hands on his head, staff gathered behind him",
-   "chars": [
-    "OWNER"
-   ],
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "low",
+   "scene": "Police bringing six men to a station for questioning",
+   "chars": [],
    "n": 39
   },
   {
-   "sec": 5,
-   "mood": "warm natural daylight",
-   "shot": "medium",
-   "scene": "Police officers examining a one-foot hole in the showroom wall from inside, torch light",
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "scene": "Commissioner looking at a map with pins, no readable text",
    "chars": [
     "COMMISSIONER"
    ],
    "n": 40
   },
   {
-   "sec": 5,
-   "mood": "grey desaturated tones, soft light",
-   "shot": "close-up",
-   "scene": "OWNER speaking to police with a notebook held by an officer, worried face",
-   "chars": [
-    "OWNER"
-   ],
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "scene": "An old bank wall with a similar hole at the base",
+   "chars": [],
    "n": 41
   },
   {
-   "sec": 5,
-   "mood": "warm natural daylight",
-   "shot": "wide",
-   "scene": "A crowd of curious people and TV cameras gathered outside the showroom, police barricades",
-   "chars": [],
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "scene": "A superintendent comparing two crime scene photos on a table",
+   "chars": [
+    "SP"
+   ],
    "n": 42
   },
   {
-   "sec": 5,
-   "mood": "high contrast with a single red accent",
-   "shot": "close-up",
-   "scene": "A mobile phone screen glowing in a hand, the paused CCTV frame of two masked men inside a jewellery shop, no text",
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "scene": "Two photos side by side of similar wall holes, no text",
    "chars": [],
    "n": 43
   },
   {
-   "sec": 6,
-   "mood": "warm natural daylight",
-   "shot": "medium",
-   "scene": "COMMISSIONER standing before a map board with seven police teams around him, briefing them",
+   "sec": 7,
+   "mood": "red and orange tones, motion blur",
+   "shot": "closeup",
+   "scene": "Superintendent looking up, a realisation on his face",
    "chars": [
-    "COMMISSIONER"
+    "SP"
    ],
    "n": 44
   },
   {
-   "sec": 6,
-   "mood": "red and orange tones, tense",
+   "sec": 8,
+   "mood": "warm natural daylight",
    "shot": "wide",
-   "scene": "Seven police jeeps leaving a police headquarters gate at dawn, sirens lit",
+   "scene": "Vilamal junction, Tiruvarur district, a police checkpoint on the road in daytime",
    "chars": [],
    "n": 45
   },
   {
-   "sec": 6,
-   "mood": "cold blue and teal tones, deep shadows",
+   "sec": 8,
+   "mood": "warm natural daylight",
    "shot": "medium",
-   "scene": "Police officers checking a lodge register at a reception desk in a Tamil Nadu lodge, a worried manager",
-   "chars": [],
+   "scene": "Policemen stopping vehicles with raised batons",
+   "chars": [
+    "POLICEMAN"
+   ],
    "n": 46
   },
   {
-   "sec": 6,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide",
-   "scene": "Police team walking up a lodge corridor towards a closed room door at night, torch in hand",
+   "sec": 8,
+   "mood": "red and orange tones, motion blur",
+   "shot": "medium",
+   "scene": "A bike with two riders and a big bag on the back approaching fast",
    "chars": [],
    "n": 47
   },
   {
-   "sec": 6,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium",
-   "scene": "Five men sitting on a lodge room floor among folded blankets, looking up startled as police enter",
-   "chars": [],
+   "sec": 8,
+   "mood": "red and orange tones, motion blur",
+   "shot": "closeup",
+   "scene": "Policeman raising his hand to stop the bike",
+   "chars": [
+    "POLICEMAN"
+   ],
    "n": 48
   },
   {
-   "sec": 6,
-   "mood": "grey desaturated tones, soft light",
-   "shot": "medium",
-   "scene": "Police officers inside a control room watching CCTV footage on several monitors, analysing frames",
-   "chars": [
-    "COMMISSIONER"
-   ],
+   "sec": 8,
+   "mood": "red and orange tones, motion blur",
+   "shot": "low",
+   "scene": "The bike speeding past the checkpoint, policeman jumping aside",
+   "chars": [],
    "n": 49
   },
   {
-   "sec": 6,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "close-up",
-   "scene": "A freeze-framed CCTV monitor showing street footage near the showroom, a blurry figure on the pavement",
+   "sec": 9,
+   "mood": "red and orange tones, motion blur",
+   "shot": "wide",
+   "scene": "Police jeep chasing a bike on a village road",
    "chars": [],
    "n": 50
   },
   {
-   "sec": 6,
-   "mood": "red and orange tones, tense",
-   "shot": "wide",
-   "scene": "Police vehicles checking vehicles at a highway checkpoint at night, barricades, torches",
-   "chars": [],
+   "sec": 9,
+   "mood": "red and orange tones, motion blur",
+   "shot": "medium",
+   "scene": "Rider looking back over his shoulder at the police",
+   "chars": [
+    "MANIKANDAN"
+   ],
    "n": 51
   },
   {
-   "sec": 6,
-   "mood": "grey desaturated tones, soft light",
-   "shot": "medium",
-   "scene": "Men being questioned in a bare police interrogation room, an officer standing over a table",
+   "sec": 9,
+   "mood": "red and orange tones, motion blur",
+   "shot": "closeup",
+   "scene": "Bike tyre and police jeep wheel close on the road, dust flying",
    "chars": [],
    "n": 52
   },
   {
-   "sec": 6,
-   "mood": "grey desaturated tones, soft light",
-   "shot": "wide",
-   "scene": "An investigation board with scattered photos of the hole and the showroom, a tired officer staring at it",
+   "sec": 9,
+   "mood": "red and orange tones, motion blur",
+   "shot": "medium",
+   "scene": "A pillion rider leaping off the moving bike",
    "chars": [
-    "COMMISSIONER"
+    "SURESH"
    ],
    "n": 53
   },
   {
-   "sec": 7,
+   "sec": 9,
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium",
-   "scene": "An officer comparing two photographs of holes in walls on a table, one showroom hole and one bank wall hole",
-   "chars": [],
+   "shot": "wide",
+   "scene": "A man vanishing into bushes at night",
+   "chars": [
+    "SURESH"
+   ],
    "n": 54
   },
   {
-   "sec": 7,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide",
-   "scene": "A bank building at night in a small town near Tiruchirappalli, a hole in its rear wall, police tape",
-   "chars": [],
+   "sec": 9,
+   "mood": "red and orange tones, motion blur",
+   "shot": "medium",
+   "scene": "Police stopping the bike and holding the rider",
+   "chars": [
+    "MANIKANDAN",
+    "POLICEMAN"
+   ],
    "n": 55
   },
   {
-   "sec": 7,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "close-up",
-   "scene": "Two photographs side by side, both showing a neat square hole in brick wall, an officer's finger tapping between them",
-   "chars": [],
+   "sec": 10,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "scene": "A policeman unzipping a bag on the roadside",
+   "chars": [
+    "POLICEMAN"
+   ],
    "n": 56
   },
   {
-   "sec": 7,
-   "mood": "high contrast with a single red accent",
-   "shot": "medium",
-   "scene": "COMMISSIONER looking at the board, eyes narrowing, the connection dawning",
-   "chars": [
-    "COMMISSIONER"
-   ],
+   "sec": 10,
+   "mood": "warm gold light",
+   "shot": "extreme",
+   "scene": "Gold jewellery glittering inside the bag",
+   "chars": [],
    "n": 57
   },
   {
-   "sec": 7,
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "silhouette",
-   "scene": "A shadowy silhouette of an unknown man standing in the dark, face unseen, behind a wall of photographs",
-   "chars": [],
+   "sec": 10,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "scene": "Manikandan in custody looking down",
+   "chars": [
+    "MANIKANDAN"
+   ],
    "n": 58
   },
   {
-   "sec": 8,
+   "sec": 10,
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
-   "scene": "A lonely highway checkpoint at Vilamal junction in Tiruvarur at night, barricades, police torches",
+   "scene": "Police searching bushes with torches at night",
    "chars": [],
    "n": 59
   },
   {
-   "sec": 8,
-   "mood": "red and orange tones, tense",
-   "shot": "medium",
-   "scene": "Police constables raising their hands at a checkpoint as a speeding motorbike with two riders approaches",
-   "chars": [],
+   "sec": 10,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "scene": "Suresh breathing hard hiding behind a tree",
+   "chars": [
+    "SURESH"
+   ],
    "n": 60
   },
   {
-   "sec": 8,
-   "mood": "red and orange tones, tense",
-   "shot": "close-up",
-   "scene": "A motorbike headlight blazing straight at the camera, two riders behind it, a cardboard box tied at the back",
-   "chars": [],
+   "sec": 11,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "scene": "Interrogation room, Manikandan at a table, an officer asking questions",
+   "chars": [
+    "MANIKANDAN",
+    "SP"
+   ],
    "n": 61
   },
   {
-   "sec": 8,
-   "mood": "red and orange tones, tense",
-   "shot": "low-angle",
-   "scene": "The motorbike roaring past the barricade as police leap aside",
-   "chars": [],
+   "sec": 11,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "scene": "Kanagavalli at her house door, police arriving",
+   "chars": [
+    "KANAGAVALLI",
+    "POLICEMAN"
+   ],
    "n": 62
   },
   {
-   "sec": 8,
-   "mood": "red and orange tones, tense",
-   "shot": "wide",
-   "scene": "A police motorbike turning to chase the speeding bike down a dark road",
+   "sec": 11,
+   "mood": "warm gold light",
+   "shot": "closeup",
+   "scene": "A small pile of recovered jewellery on a table",
    "chars": [],
    "n": 63
   },
   {
-   "sec": 8,
-   "mood": "high contrast with a single red accent",
-   "shot": "close-up",
-   "scene": "A cardboard box on the back seat of a speeding bike, tied with rope, its flap half open",
+   "sec": 11,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "scene": "Police taking more people into custody outside a house",
    "chars": [],
    "n": 64
+  },
+  {
+   "sec": 11,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "scene": "A table with a pile of recovered gold weighed on a scale beside empty space for the rest",
+   "chars": [],
+   "n": 65
+  },
+  {
+   "sec": 12,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "Commissioner staring at the recovered jewellery, thinking",
+   "chars": [
+    "COMMISSIONER"
+   ],
+   "n": 66
+  },
+  {
+   "sec": 12,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low",
+   "scene": "A shadowy man standing in a dark doorway, face hidden",
+   "chars": [],
+   "n": 67
+  },
+  {
+   "sec": 12,
+   "mood": "red and orange tones, motion blur",
+   "shot": "extreme",
+   "scene": "A single red-tinted wall with a small hole in it",
+   "chars": [],
+   "n": 68
   }
  ]
 }

@@ -4,5 +4,10 @@
  "OWNER": "the jewellery showroom owner, a Tamil businessman about 45, fair skin, neat moustache, white shirt, gold ring, worried face",
  "COMMISSIONER": "a Tamil Nadu city police commissioner about 50, grey khaki uniform with peaked cap and shoulder stars, firm face, trimmed moustache",
  "EMPLOYEE": "a showroom employee, a Tamil woman about 30 in a maroon saree uniform with a name badge, shocked face",
- "GUARD": "a night security guard about 55 in a grey uniform and cap, holding a torch, sleepy face"
+ "GUARD": "a night security guard about 55 in a grey uniform and cap, holding a torch, sleepy face",
+ "MANIKANDAN": "a lean Tamil man about 28, short black hair, stubble, checked half-sleeve shirt, jeans, scared sweating face",
+ "SURESH": "a wiry Tamil man about 30, medium hair, thin moustache, dark T-shirt and jeans, wild alert eyes",
+ "KANAGAVALLI": "a Tamil woman about 55 in a faded cotton saree, grey-streaked hair in a bun, tired frightened face",
+ "POLICEMAN": "a Tamil Nadu traffic policeman about 35 in khaki uniform with cap and belt, holding a baton",
+ "SP": "a Tamil Nadu district police superintendent about 45 in khaki uniform with shoulder stars, sharp thoughtful face"
 }
