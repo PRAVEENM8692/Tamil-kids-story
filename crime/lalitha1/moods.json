@@ -1,0 +1,50 @@
+{
+ "hook": {
+  "style": "Gripping Tamil crime-show storyteller: low, tense, slow build; a sharp pause before the amount lost; the last line quiet and heavy, naming the cat-dog robbery.",
+  "tags": {}
+ },
+ "idam": {
+  "style": "Calm, plain storytelling with a little warmth for the busy daytime; then slower and quieter, foreboding, on the last two lines.",
+  "tags": {}
+ },
+ "thulai": {
+  "style": "Low, precise and unhurried, admiring the planning in a cold way; a short pause before each precaution; 'இது திட்டம்' slow, flat and grave.",
+  "tags": {}
+ },
+ "ulle": {
+  "style": "Suspenseful hushed narration, slow and deliberate like watching the thieves work; the 'தன் வீட்டு அலமாரியைத் திறப்பது போல' line slow and chilling; end fading into darkness.",
+  "tags": {}
+ },
+ "kaalai": {
+  "style": "Rising shock: calm at the shutter opening, then incredulous and heavy on the empty shelves and the amount; end with a hushed, questioning 'எப்படி?'.",
+  "tags": {}
+ },
+ "vettai": {
+  "style": "Serious investigative tone, steady brisk pace, building determination; slightly weary on 'உறுதியான துப்பு இல்லை'.",
+  "tags": {}
+ },
+ "otrumai": {
+  "style": "Measured and quietly intense, like an officer slowly connecting dots; slow on the questions; the last line low and ominous.",
+  "tags": {}
+ },
+ "sothanai": {
+  "style": "Starts ordinary and calm, then tension tightens line by line; 'பைக் நிற்கவில்லை' sharp, then fast.",
+  "tags": {}
+ },
+ "thuratthal": {
+  "style": "Fast, urgent, breathless short lines, the gap closing; a sudden sharp beat on the jump; then a short held breath.",
+  "tags": {}
+ },
+ "pidi": {
+  "style": "Brisk triumphant police-procedural pace on the capture and the jewellery; then a tense, slower search for the man who ran.",
+  "tags": {}
+ },
+ "valai": {
+  "style": "Steady, matter-of-fact investigative pace as the chain links; the questions about the remaining jewellery slow and heavy; last line ominous.",
+  "tags": {}
+ },
+ "mudivu": {
+  "style": "Dramatic reveal: slow, heavy, a long pause before the name; the final name 'முருகன்' delivered low and flat, then silence.",
+  "tags": {}
+ }
+}
