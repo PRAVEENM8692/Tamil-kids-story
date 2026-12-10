@@ -20,6 +20,10 @@ vae = AutoencoderKLWan.from_pretrained(mid, subfolder="vae", torch_dtype=torch.f
 PIC_MODE = bool(cfg.get("clips"))
 pipe = (WanImageToVideoPipeline if PIC_MODE else WanPipeline).from_pretrained(mid, vae=vae, torch_dtype=dt)
 pipe.enable_model_cpu_offload()
+try:
+    pipe.vae.enable_tiling(); pipe.vae.enable_slicing()   # VAE decode in tiles: keeps the 16 GB T4 from running out
+except Exception as e:
+    log("vae tiling not available:", e)
 log("model loaded")
 res = {"gpu": torch.cuda.get_device_name(0), "w": W, "h": H, "frames": FRAMES, "steps": STEPS}
 os.makedirs("/kaggle/working/out", exist_ok=True)
@@ -53,7 +57,8 @@ for name, img, prompt in jobs:
     except Exception as e:
         traceback.print_exc()
         res[name] = "FAILED: " + str(e)[:300]
-    torch.cuda.empty_cache()
+        e = None
+    import gc; gc.collect(); torch.cuda.empty_cache()
 res["total_s"] = round(time.time() - t0, 1)
 json.dump(res, open("/kaggle/working/out/result.json", "w"), indent=1)
 log(res)
