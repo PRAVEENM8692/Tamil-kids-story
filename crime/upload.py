@@ -23,6 +23,15 @@ while True:
     page = d.get("nextPageToken")
     if not page: break
 
+PLID = None
+if meta.get("playlist"):     # playlist block in youtube.json: the public playlist (made by crime/series_playlist.py) gives {PLAYLIST_URL}; the new video joins it after the upload
+    tok = None
+    while not PLID:
+        d = requests.get(f"{API}/playlists", headers=H, params={"part": "snippet", "mine": "true", "maxResults": 50, **({"pageToken": tok} if tok else {})}, timeout=60).json()
+        PLID = next((i["id"] for i in d.get("items", []) if i["snippet"]["title"] == meta["playlist"]["title"]), None)
+        tok = d.get("nextPageToken")
+        if not tok: break
+    meta["description"] = meta["description"].replace("{PLAYLIST_URL}", (f"https://www.youtube.com/playlist?list={PLID}" if PLID else ""))
 body = {"snippet": {"title": meta["title"], "description": meta["description"], "tags": meta["tags"], "categoryId": "22", "defaultLanguage": meta.get("lang", "ta"), "defaultAudioLanguage": meta.get("lang", "ta")},
         "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, **({"publishAt": os.environ["PUBLISH_AT"]} if os.environ.get("PUBLISH_AT") else {})}}   # PUBLISH_AT (RFC3339, e.g. 2026-12-06T19:30:00Z) = private now, goes public by itself at that time (only when the owner asks for a schedule)
 size = os.path.getsize(VIDEO)
@@ -42,3 +51,7 @@ print("privacy now:", requests.get(f"{API}/videos", headers=H, params={"part": "
 
 if os.path.exists(f"crime/{CASE}/subs_ta.srt"):     # Tamil + English subtitle tracks (crime/subs.py), when the episode has them
     import sys; sys.path.insert(0, "crime"); import captions; captions.H = H; captions.upload_captions(vid, CASE)
+
+if PLID:
+    a = requests.post(f"{API}/playlistItems", headers=H, params={"part": "snippet"}, timeout=60, json={"snippet": {"playlistId": PLID, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+    print("playlist add:", a.status_code, "" if a.status_code < 400 else a.text[:200])
