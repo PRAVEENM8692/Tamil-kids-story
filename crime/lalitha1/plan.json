@@ -1,0 +1,557 @@
+{
+ "bgm_volume": 0.2,
+ "motion": true,
+ "tags": [
+  {
+   "sec": "02",
+   "cue": null,
+   "text": "வழக்கு விசாரணையில் உள்ளது · குற்றம் நிரூபிக்கப்படவில்லை\\Nபடங்கள்: சித்தரிப்பு ஓவியங்கள்",
+   "for": 8,
+   "style": "card",
+   "delay": 0
+  },
+  {
+   "sec": "03",
+   "cue": "அக்டோபர் ஒன்றாம்",
+   "text": "அக்டோபர் 2, 2019 · திருச்சி",
+   "for": 4,
+   "style": "big"
+  },
+  {
+   "sec": "05",
+   "cue": "தரைத்தளம்",
+   "text": "சுமார் 35 கிலோ · 13 கோடி ரூபாய்",
+   "for": 4
+  },
+  {
+   "sec": "08",
+   "cue": "அக்டோபர் மூன்று",
+   "text": "அக்டோபர் 3 · விளமல், திருவாரூர்",
+   "for": 4
+  }
+ ],
+ "music": [
+  {
+   "sec": "01",
+   "cue": null,
+   "track": 3,
+   "from": 0,
+   "vol": 0.7
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "track": 3,
+   "from": 40,
+   "vol": 0.7
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "track": 2,
+   "from": 60,
+   "vol": 0.8
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "track": 2,
+   "from": 120,
+   "vol": 0.8
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "track": 3,
+   "from": 100,
+   "vol": 0.75
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "track": 6,
+   "from": 50,
+   "vol": 0.85
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "track": 6,
+   "from": 65,
+   "vol": 0.85
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "track": 1,
+   "from": 20,
+   "vol": 0.9
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "track": 1,
+   "from": 55,
+   "vol": 0.95
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "track": 4,
+   "from": 90,
+   "vol": 0.95
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "track": 6,
+   "from": 75,
+   "vol": 0.85
+  },
+  {
+   "sec": "12",
+   "cue": null,
+   "track": 3,
+   "from": 110,
+   "vol": 0.7
+  }
+ ],
+ "swells": [
+  {
+   "sec": "12",
+   "cue": "அவர் பெயர்",
+   "for": 6,
+   "gain": 0.9
+  }
+ ],
+ "dips": [
+  {
+   "sec": "12",
+   "cue": "அவர் பெயர்",
+   "for": 1.6,
+   "delay": -1.2
+  }
+ ],
+ "sfx": [],
+ "buttons": [
+  {
+   "sec": "05",
+   "cue": null,
+   "clip": "like"
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "clip": "sub"
+  },
+  {
+   "sec": "11",
+   "cue": "மீதி நகை",
+   "clip": "both"
+  }
+ ],
+ "animations": [],
+ "episode": {
+  "num": 32,
+  "title": "THE LALITHA JEWELLERY CASE",
+  "sub": "TRICHY | 2019"
+ },
+ "pictures": [
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 99
+  },
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 69,
+   "frac": 0.0575
+  },
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 70,
+   "frac": 0.2759
+  },
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 6,
+   "frac": 0.5402
+  },
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 71,
+   "frac": 0.6695
+  },
+  {
+   "sec": "01",
+   "cue": null,
+   "n": 3,
+   "frac": 0.8937
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "n": 72
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "n": 73,
+   "frac": 0.2831
+  },
+  {
+   "sec": "02",
+   "cue": null,
+   "n": 74,
+   "frac": 0.5737
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 75
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 76,
+   "frac": 0.1775
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 15,
+   "frac": 0.5034
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 77,
+   "frac": 0.6372
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 17,
+   "frac": 0.8089
+  },
+  {
+   "sec": "03",
+   "cue": null,
+   "n": 12,
+   "frac": 0.9107
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 78
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 20,
+   "frac": 0.0884
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 80,
+   "frac": 0.2677
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 79,
+   "frac": 0.392
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 81,
+   "frac": 0.5403
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 82,
+   "frac": 0.6502
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 25,
+   "frac": 0.7697
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 22,
+   "frac": 0.7889
+  },
+  {
+   "sec": "04",
+   "cue": null,
+   "n": 83,
+   "frac": 0.8606
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 84
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 85,
+   "frac": 0.272
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 30,
+   "frac": 0.5467
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 86,
+   "frac": 0.6881
+  },
+  {
+   "sec": "05",
+   "cue": null,
+   "n": 32,
+   "frac": 0.8758
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 87
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 88,
+   "frac": 0.1418
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 89,
+   "frac": 0.378
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 36,
+   "frac": 0.6282
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 38,
+   "frac": 0.6838
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 39,
+   "frac": 0.8367
+  },
+  {
+   "sec": "06",
+   "cue": null,
+   "n": 40,
+   "frac": 0.9312
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 42
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 41,
+   "frac": 0.0926
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 90,
+   "frac": 0.3348
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 43,
+   "frac": 0.5449
+  },
+  {
+   "sec": "07",
+   "cue": null,
+   "n": 44,
+   "frac": 0.6446
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 45
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 91,
+   "frac": 0.1995
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 92,
+   "frac": 0.4751
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 48,
+   "frac": 0.7032
+  },
+  {
+   "sec": "08",
+   "cue": null,
+   "n": 49,
+   "frac": 0.8504
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 93
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 94,
+   "frac": 0.2846
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 95,
+   "frac": 0.5226
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 54,
+   "frac": 0.7512
+  },
+  {
+   "sec": "09",
+   "cue": null,
+   "n": 55,
+   "frac": 0.8585
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 58
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 96,
+   "frac": 0.0775
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 97,
+   "frac": 0.2442
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 46,
+   "frac": 0.4651
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 98,
+   "frac": 0.7016
+  },
+  {
+   "sec": "10",
+   "cue": null,
+   "n": 59,
+   "frac": 0.8566
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "n": 61
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "n": 62,
+   "frac": 0.0881
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "n": 63,
+   "frac": 0.1608
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "n": 64,
+   "frac": 0.3025
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "n": 66,
+   "frac": 0.5247
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "n": 65,
+   "frac": 0.6127
+  },
+  {
+   "sec": "11",
+   "cue": null,
+   "n": 67,
+   "frac": 0.8004
+  },
+  {
+   "sec": "12",
+   "cue": null,
+   "n": 68
+  },
+  {
+   "sec": "12",
+   "cue": null,
+   "n": 66,
+   "frac": 0.3731
+  },
+  {
+   "sec": "12",
+   "cue": null,
+   "n": 41,
+   "frac": 0.6638
+  },
+  {
+   "sec": "12",
+   "cue": null,
+   "n": 67,
+   "frac": 0.9254
+  }
+ ]
+}
