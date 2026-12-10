@@ -52,6 +52,27 @@ def strip_tail_loud(x, sr):
         return int((len(x) - cut) * 1000 / sr)
     return 0
 
+
+def strip_tail_hiss(x, sr):
+    """Third pass: the end squeak that follows the last word with almost no quiet stretch before it (strip_tail and strip_tail_loud need 50-80 ms).
+    It is a flat, very loud block (14000-23000, little level change from frame to frame) of at most 0.3 s that runs to the end of the sound,
+    possibly in two pieces with a gap under 40 ms, and starts right after a frame below 1000. Speech is never that flat and that loud at its very end."""
+    h = sr // 100; n = len(x) // h
+    r = np.sqrt((x[:n * h].reshape(n, h).astype(float) ** 2).mean(1))
+    nz = np.where(r > 150)[0]
+    if not len(nz): return 0
+    last = int(nz[-1]); hi = np.where(r > 12000)[0]
+    if not len(hi) or last - hi[-1] > 4: return 0
+    last = int(hi[-1]); j = last
+    while j > 0 and last - j < 32 and (r[j] > 12000 or (r[j] < 1000 and r[max(0, j - 4):j + 1].max() > 12000)): j -= 1
+    start = j + 1
+    while start <= last and r[start] < 12000: start += 1
+    seg = r[start:last + 1]; lf = seg[seg > 12000]
+    if len(lf) >= 8 and last - start + 1 <= 32 and r[start - 1] < 2500 and lf.mean() > 14000 and lf.std() < 3000:
+        cut = max(0, start - 1) * h; x[cut:] = 0
+        return int((len(x) - cut) * 1000 / sr)
+    return 0
+
 def strip_all(x, sr):
     """Clips made of several pieces (a 0.35 s digital-silence gap between pieces) have a burst at the end of every piece, not only at the end of the file.
     Silences the burst before every long digital silence and at the end. Returns the number of bursts silenced."""
@@ -69,4 +90,5 @@ def strip_all(x, sr):
     for e in ends: cnt += 1 if strip_tail(x[:e * h], sr) else 0
     a = 1 if strip_tail(x, sr) else 0
     b = 1 if strip_tail_loud(x, sr) else 0
-    return cnt + a + b
+    c = 1 if strip_tail_hiss(x, sr) else 0
+    return cnt + a + b + c
