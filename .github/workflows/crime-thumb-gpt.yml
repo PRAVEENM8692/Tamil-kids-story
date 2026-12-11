@@ -1,0 +1,52 @@
+name: Crime Thumbnail (GPT Image 2 via Cloudflare)
+on:
+  workflow_dispatch:
+    inputs:
+      case: { description: "case folder, e.g. lalitha2", default: "lalitha2" }
+      prompt: { description: "image prompt (Tamil headline spelled exactly inside quotes)", default: "" }
+      images: { description: "comma-separated reference image URLs (up to 4)", default: "" }
+      quality: { description: "low | medium | high", default: "medium" }
+permissions:
+  contents: write
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          CASE: ${{ github.event.inputs.case }}
+          PROMPT: ${{ github.event.inputs.prompt }}
+          IMAGES: ${{ github.event.inputs.images }}
+          QUALITY: ${{ github.event.inputs.quality }}
+        run: |
+          python - <<'PY'
+          import os, json, base64, urllib.request
+          imgs = []
+          for u in [x.strip() for x in os.environ.get("IMAGES","").split(",") if x.strip()]:
+              b = urllib.request.urlopen(u, timeout=60).read()
+              imgs.append("data:image/jpeg;base64," + base64.b64encode(b).decode())
+          inp = {"prompt": os.environ["PROMPT"], "quality": os.environ.get("QUALITY") or "medium", "size": "1536x864", "output_format": "jpeg", "output_compression": 90}
+          if imgs: inp["images"] = imgs
+          req = urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/ai/run",
+              data=json.dumps({"model": "openai/gpt-image-2", "input": inp}).encode(),
+              headers={"Authorization": "Bearer " + os.environ["CF_API_TOKEN"], "Content-Type": "application/json"})
+          try:
+              r = json.load(urllib.request.urlopen(req, timeout=300))
+          except urllib.error.HTTPError as e:
+              print("HTTP", e.code, e.read().decode()[:1500]); raise SystemExit(1)
+          print({k: (v if k != "result" else "...") for k, v in r.items()})
+          res = r.get("result", r)
+          im = res.get("image") if isinstance(res, dict) else None
+          if not im: print(json.dumps(r)[:1500]); raise SystemExit(1)
+          data = base64.b64decode(im.split(",", 1)[1]) if im.startswith("data:") else urllib.request.urlopen(im, timeout=120).read()
+          os.makedirs("out", exist_ok=True); open("out/thumb.jpg", "wb").write(data); print("saved", len(data))
+          PY
+      - name: Save to branch
+        run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git checkout --orphan thumbgpt-${{ github.event.inputs.case }}
+          git rm -rf . -q; git add -f out/thumb.jpg
+          git commit -qm "gpt thumbnail test"; git push -f origin thumbgpt-${{ github.event.inputs.case }}
