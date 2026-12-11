@@ -1,0 +1,33 @@
+name: Crime Thumbnail Base (FLUX.2 with references)
+on:
+  workflow_dispatch:
+    inputs:
+      case: { default: "lalitha2" }
+      prompt: { default: "" }
+      images: { description: "comma-separated reference image URLs (max 4)", default: "" }
+      models: { default: "flux-2-dev,flux-2-klein-9b" }
+permissions:
+  contents: write
+jobs:
+  thumb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      PROMPT: ${{ github.event.inputs.prompt }}
+      IMAGES: ${{ github.event.inputs.images }}
+      MODELS: ${{ github.event.inputs.models }}
+      CASE: ${{ github.event.inputs.case }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python crime/thumb_flux.py
+      - name: Save branch
+        if: always()
+        run: |
+          ls out/thumb_*.jpg >/dev/null 2>&1 || exit 0
+          mkdir -p /tmp/s && cp out/thumb_*.jpg /tmp/s/
+          git config user.name github-actions && git config user.email actions@github.com
+          git checkout -q --orphan thumbflux-${CASE} && git rm -rfq . && cp /tmp/s/*.jpg . && git add *.jpg
+          git commit -qm "flux thumb base" && git push -f origin thumbflux-${CASE}
