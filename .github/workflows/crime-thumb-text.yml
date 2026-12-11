@@ -1,0 +1,29 @@
+name: Crime Thumbnail Text (Tamil headline overlay)
+on:
+  workflow_dispatch:
+    inputs:
+      case: { default: "lalitha2" }
+      base: { description: "base picture URL", default: "" }
+      line1: { default: "" }
+      line2: { default: "" }
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    env:
+      BASE: ${{ github.event.inputs.base }}
+      LINE1: ${{ github.event.inputs.line1 }}
+      LINE2: ${{ github.event.inputs.line2 }}
+      CASE: ${{ github.event.inputs.case }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -y && sudo apt-get install -y fonts-noto-core libraqm0
+          pip install pillow
+          python crime/thumb_text.py
+      - run: |
+          mkdir -p /tmp/s && cp out/thumb_final.jpg /tmp/s/
+          git config user.name github-actions && git config user.email actions@github.com
+          git checkout -q --orphan thumbtext-${CASE} && git rm -rfq . && cp /tmp/s/thumb_final.jpg . && git add thumb_final.jpg
+          git commit -qm "thumb text" && git push -f origin thumbtext-${CASE}
