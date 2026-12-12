@@ -1,0 +1,50 @@
+{
+ "hook": {
+  "style": "Gripping Tamil crime-show storyteller: low, tense, a slow build; a sharp pause after 'மருத்துவர்கள் சொன்ன ஒரு தகவல்'; the question 'தங்கை, எங்கே?' quiet and heavy; end with a flat, grave 'பாகம் ஒன்று'.",
+  "tags": {}
+ },
+ "hospital": {
+  "style": "Calm, measured and sombre; the discovery at the hospital delivered slowly with a heavy pause; low and serious, no melodrama.",
+  "tags": {}
+ },
+ "instagram": {
+  "style": "Serious storytelling, a little cold; 'இன்ஸ்டாகிராமில்' flat; the last line quiet and ominous.",
+  "tags": {}
+ },
+ "kallakurichi": {
+  "style": "Hushed and tense, steady pace; slow and heavy on 'அவள் திரும்பவில்லை'.",
+  "tags": {}
+ },
+ "missing": {
+  "style": "Urgent but controlled; the officer's question slow and gripping; the complaint scene brisk and factual.",
+  "tags": {}
+ },
+ "teams": {
+  "style": "Fast-paced and driven like a chase begins; clipped, determined, rising energy.",
+  "tags": {}
+ },
+ "house": {
+  "style": "Tense, whispered build; hushed at the confession; a long pause before 'அவள் புதைக்கப்பட்டிருக்கிறாள்'.",
+  "tags": {}
+ },
+ "exhume": {
+  "style": "Grave and sorrowful, slow and heavy; restrained, never sensational; the last question soft and aching.",
+  "tags": {}
+ },
+ "arrest": {
+  "style": "Steady investigative pace, building tension; quick on the search, a held breath at 'ஒரு அரசுப் பேருந்தில்'.",
+  "tags": {}
+ },
+ "encounter": {
+  "style": "Thrilling, fast and sharp for the action; then slows to a flat, factual police-account tone; short pause before 'அவன் அந்த இடத்திலேயே இறந்தான்'.",
+  "tags": {}
+ },
+ "questions": {
+  "style": "Measured and analytical; neutral on the controversy; heavier on the last question.",
+  "tags": {}
+ },
+ "end": {
+  "style": "Low, grave and thoughtful; slow questions that hang in the air; end quietly on 'அடுத்த பாகத்தில்'.",
+  "tags": {}
+ }
+}

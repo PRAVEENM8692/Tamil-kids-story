@@ -1,0 +1,591 @@
+{
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic rural Tamil Nadu, South India setting (Thiruvarur, Nagapattinam, Kallakurichi), documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty, tasteful, no nudity, no graphic injury. Faces of children are never shown (seen from behind, far away or in shadow). Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "A government hospital corridor at night in Tamil Nadu, a lone teenage girl on a bench seen from behind",
+   "chars": [
+    "ELDER"
+   ],
+   "n": 1
+  },
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "A hospital doctor's hands holding a medical report, grave mood",
+   "chars": [
+    "DOCTOR"
+   ],
+   "n": 2
+  },
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "An empty child's bed with a school bag beside it in a dim village room, nobody in the frame",
+   "chars": [],
+   "n": 3
+  },
+  {
+   "sec": 1,
+   "mood": "high contrast with a single red accent",
+   "shot": "wide",
+   "scene": "A small child's slipper lying alone on a dusty village path at dusk",
+   "chars": [],
+   "n": 4
+  },
+  {
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low",
+   "scene": "A police jeep waiting outside a quiet village house in the dark",
+   "chars": [],
+   "n": 5
+  },
+  {
+   "sec": 2,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "Thiruvarur government hospital entrance, morning, people queueing, auto-rickshaws outside",
+   "chars": [],
+   "n": 6
+  },
+  {
+   "sec": 2,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "medium",
+   "scene": "A teenage girl sitting doubled over on a hospital bench holding her stomach, seen from the side with her face hidden",
+   "chars": [
+    "ELDER"
+   ],
+   "n": 7
+  },
+  {
+   "sec": 2,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "A woman doctor looking at a scan screen, her expression changing to shock",
+   "chars": [
+    "DOCTOR"
+   ],
+   "n": 8
+  },
+  {
+   "sec": 2,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "medium",
+   "scene": "A child protection officer receiving a phone call and standing up quickly in an office",
+   "chars": [
+    "OFFICER"
+   ],
+   "n": 9
+  },
+  {
+   "sec": 2,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "A modest children's care home building in Nagapattinam, evening, a gate and a courtyard",
+   "chars": [],
+   "n": 10
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "A phone screen in a dark room glowing with a chat, the girl's hand holding it, face not shown",
+   "chars": [
+    "ELDER"
+   ],
+   "n": 11
+  },
+  {
+   "sec": 3,
+   "mood": "natural warm daylight",
+   "shot": "medium",
+   "scene": "A Theni town street, a slim young man in a dark T-shirt on a bike looking at his phone",
+   "chars": [
+    "GAUTHAM"
+   ],
+   "n": 12
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "The young man's smiling face in the phone light, a calculating stare",
+   "chars": [
+    "GAUTHAM"
+   ],
+   "n": 13
+  },
+  {
+   "sec": 3,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "Two girls, one teenager and one small child, walking on a village road with a small bag, seen from far behind",
+   "chars": [
+    "ELDER",
+    "YOUNGER"
+   ],
+   "n": 14
+  },
+  {
+   "sec": 3,
+   "mood": "natural warm daylight",
+   "shot": "medium",
+   "scene": "A Tamil Nadu government bus stand, two girls boarding a bus, seen from behind",
+   "chars": [
+    "ELDER",
+    "YOUNGER"
+   ],
+   "n": 15
+  },
+  {
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "over",
+   "scene": "Over-the-shoulder view from a bus window of fields and coconut trees passing in the dusk",
+   "chars": [],
+   "n": 16
+  },
+  {
+   "sec": 4,
+   "mood": "natural warm daylight",
+   "shot": "wide",
+   "scene": "Chinnasalem near Kallakurichi, a narrow village lane with tiled-roof houses, afternoon",
+   "chars": [],
+   "n": 17
+  },
+  {
+   "sec": 4,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "A small village house with a closed door at dusk, a single bulb outside",
+   "chars": [],
+   "n": 18
+  },
+  {
+   "sec": 4,
+   "mood": "red and orange accents, tense night light",
+   "shot": "medium",
+   "scene": "Two young men talking in low voices outside a house at night",
+   "chars": [
+    "GAUTHAM",
+    "VIJAY"
+   ],
+   "n": 19
+  },
+  {
+   "sec": 4,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "low",
+   "scene": "A middle-aged village woman standing at a doorway watching silently",
+   "chars": [
+    "UMADEVI"
+   ],
+   "n": 20
+  },
+  {
+   "sec": 4,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "A teenage girl alone at a bus stop at dawn heading back, seen from behind",
+   "chars": [
+    "ELDER"
+   ],
+   "n": 21
+  },
+  {
+   "sec": 4,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "A small child's silhouette left standing alone at a doorway at night, face hidden",
+   "chars": [
+    "YOUNGER"
+   ],
+   "n": 22
+  },
+  {
+   "sec": 5,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "medium",
+   "scene": "A child protection officer questioning a teenage girl in a bare room, the girl seen from behind",
+   "chars": [
+    "OFFICER",
+    "ELDER"
+   ],
+   "n": 23
+  },
+  {
+   "sec": 5,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "closeup",
+   "scene": "The officer's face, stunned, writing in a file",
+   "chars": [
+    "OFFICER"
+   ],
+   "n": 24
+  },
+  {
+   "sec": 5,
+   "mood": "natural warm daylight",
+   "shot": "wide",
+   "scene": "A rural family home in Thiruvarur district, a mother and father sitting outside looking worried, faces turned away",
+   "chars": [],
+   "n": 25
+  },
+  {
+   "sec": 5,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "medium",
+   "scene": "A police station notice board in Thiruvarur Town with a missing child poster, face blurred",
+   "chars": [],
+   "n": 26
+  },
+  {
+   "sec": 5,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "A hand signing a complaint at a police station desk",
+   "chars": [
+    "OFFICER"
+   ],
+   "n": 27
+  },
+  {
+   "sec": 5,
+   "mood": "red and orange accents, tense night light",
+   "shot": "wide",
+   "scene": "Thiruvarur Town police station at night with lights on, a jeep outside",
+   "chars": [],
+   "n": 28
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "A police inspector briefing two small teams around a table with a map",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 29
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "top",
+   "scene": "A top-down view of a district map with pins on Kallakurichi, Thiruvarur and Theni",
+   "chars": [],
+   "n": 30
+  },
+  {
+   "sec": 6,
+   "mood": "red and orange accents, tense night light",
+   "shot": "low",
+   "scene": "Two police jeeps leaving the police station at night with headlights on",
+   "chars": [],
+   "n": 31
+  },
+  {
+   "sec": 6,
+   "mood": "red and orange accents, tense night light",
+   "shot": "wide",
+   "scene": "A highway at night, a police jeep speeding past a signboard silhouette",
+   "chars": [],
+   "n": 32
+  },
+  {
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "A police officer's hands holding a mobile phone with a location map, tense",
+   "chars": [],
+   "n": 33
+  },
+  {
+   "sec": 7,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "A village house near Chinnasalem at dawn with police jeeps arriving, mist on the ground",
+   "chars": [],
+   "n": 34
+  },
+  {
+   "sec": 7,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "Two nervous people, a young man and his mother, standing at their doorway facing police",
+   "chars": [
+    "VIJAY",
+    "UMADEVI"
+   ],
+   "n": 35
+  },
+  {
+   "sec": 7,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "closeup",
+   "scene": "The young man's sweating face as a police inspector questions him",
+   "chars": [
+    "VIJAY",
+    "INSPECTOR"
+   ],
+   "n": 36
+  },
+  {
+   "sec": 7,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "over",
+   "scene": "Over-the-shoulder view of the inspector listening to a confession in a bare room",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 37
+  },
+  {
+   "sec": 7,
+   "mood": "red and orange accents, tense night light",
+   "shot": "low",
+   "scene": "The back yard of a village house, a patch of freshly disturbed earth, a cold blue dawn light",
+   "chars": [],
+   "n": 38
+  },
+  {
+   "sec": 7,
+   "mood": "high contrast with a single red accent",
+   "shot": "closeup",
+   "scene": "A police officer looking at the disturbed patch of earth, face stone cold",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 39
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "Police and officials cordoning a village back yard, villagers watching from a distance, morning",
+   "chars": [],
+   "n": 40
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "medium",
+   "scene": "Government workers with spades digging at the cordoned spot, police standing guard",
+   "chars": [],
+   "n": 41
+  },
+  {
+   "sec": 8,
+   "mood": "high contrast with a single red accent",
+   "shot": "closeup",
+   "scene": "A hand covering a mouth in shock, a villager watching from behind the cordon",
+   "chars": [],
+   "n": 42
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "A white ambulance leaving the village with police escort on a dusty road",
+   "chars": [],
+   "n": 43
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "Kallakurichi Government Medical College Hospital building, grey sky",
+   "chars": [],
+   "n": 44
+  },
+  {
+   "sec": 8,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "closeup",
+   "scene": "A small child's frock folded on a table under a white cloth, a police officer standing silently",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 45
+  },
+  {
+   "sec": 9,
+   "mood": "red and orange accents, tense night light",
+   "shot": "medium",
+   "scene": "Police taking a young man away in handcuffs from his house, his mother crying behind",
+   "chars": [
+    "VIJAY",
+    "UMADEVI"
+   ],
+   "n": 46
+  },
+  {
+   "sec": 9,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "closeup",
+   "scene": "A woman in a faded saree being led by women police, head bowed, face partly hidden",
+   "chars": [
+    "UMADEVI"
+   ],
+   "n": 47
+  },
+  {
+   "sec": 9,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "A police inspector at a desk with phone, tracking the third accused on a map",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 48
+  },
+  {
+   "sec": 9,
+   "mood": "red and orange accents, tense night light",
+   "shot": "wide",
+   "scene": "Thanjavur bus stand at night, a government bus about to leave, police in plain clothes watching",
+   "chars": [],
+   "n": 49
+  },
+  {
+   "sec": 9,
+   "mood": "red and orange accents, tense night light",
+   "shot": "low",
+   "scene": "A government bus on a dark highway at night with a police vehicle following behind",
+   "chars": [],
+   "n": 50
+  },
+  {
+   "sec": 10,
+   "mood": "red and orange accents, tense night light",
+   "shot": "wide",
+   "scene": "A highway near Needamangalam at 5 am, a government bus stopped in the road, police vehicles around it",
+   "chars": [],
+   "n": 51
+  },
+  {
+   "sec": 10,
+   "mood": "red and orange accents, tense night light",
+   "shot": "medium",
+   "scene": "Armed police taking positions around the bus in cold blue early morning light",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "n": 52
+  },
+  {
+   "sec": 10,
+   "mood": "high contrast with a single red accent",
+   "shot": "closeup",
+   "scene": "A slim young man stepping down from the bus with a hidden hand, tense, in shadow",
+   "chars": [
+    "GAUTHAM"
+   ],
+   "n": 53
+  },
+  {
+   "sec": 10,
+   "mood": "red and orange accents, tense night light",
+   "shot": "medium",
+   "scene": "A flash of confusion near the bus door, police inspector stumbling back, a sharp edged weapon glinting in the dark",
+   "chars": [
+    "INSPECTOR",
+    "GAUTHAM"
+   ],
+   "n": 54
+  },
+  {
+   "sec": 10,
+   "mood": "high contrast with a single red accent",
+   "shot": "wide",
+   "scene": "Silhouetted police officers with raised pistols at dawn, muzzle flash, smoke in the air",
+   "chars": [],
+   "n": 55
+  },
+  {
+   "sec": 10,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "Dawn light on an empty road, police standing around a covered figure on the ground, an ambulance arriving",
+   "chars": [],
+   "n": 56
+  },
+  {
+   "sec": 11,
+   "mood": "natural warm daylight",
+   "shot": "medium",
+   "scene": "A senior police officer addressing the press with microphones and cameras in front of him",
+   "chars": [
+    "IG"
+   ],
+   "n": 57
+  },
+  {
+   "sec": 11,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "medium",
+   "scene": "A Tamil politician speaking to reporters, serious, microphones in front",
+   "chars": [],
+   "n": 58
+  },
+  {
+   "sec": 11,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "A Coimbatore street with people protesting silently holding candles at night",
+   "chars": [],
+   "n": 59
+  },
+  {
+   "sec": 11,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "scene": "A newspaper stack with blurred headlines on a tea shop counter",
+   "chars": [],
+   "n": 60
+  },
+  {
+   "sec": 11,
+   "mood": "grey desaturated tones, soft sombre light",
+   "shot": "wide",
+   "scene": "A group of schoolgirls walking home together under a grey sky, seen from behind",
+   "chars": [],
+   "n": 61
+  },
+  {
+   "sec": 12,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "scene": "A girl sitting alone in a care home courtyard at dusk, seen from behind, a wall in front of her",
+   "chars": [
+    "ELDER"
+   ],
+   "n": 62
+  },
+  {
+   "sec": 12,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "scene": "Two accused, a young man and his mother, sitting on a court corridor bench with police",
+   "chars": [
+    "VIJAY",
+    "UMADEVI"
+   ],
+   "n": 63
+  },
+  {
+   "sec": 12,
+   "mood": "high contrast with a single red accent",
+   "shot": "wide",
+   "scene": "An empty court hall with the judge's chair and a closed file on the desk, harsh light",
+   "chars": [],
+   "n": 64
+  }
+ ]
+}
