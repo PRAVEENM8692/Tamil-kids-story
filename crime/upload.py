@@ -42,8 +42,10 @@ done = requests.put(init.headers["Location"], data=open(VIDEO, "rb"), headers={"
 if done.status_code >= 400: raise SystemExit(f"upload failed: {done.status_code} {done.text[:400]}")
 vid = done.json()["id"]; print(f"uploaded (private): https://youtu.be/{vid}  size {size / 1e6:.1f} MB")
 
-t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", headers={**H, "Content-Type": "image/jpeg"}, data=open(THUMB, "rb").read(), timeout=180)
-print("thumbnail:", t.status_code, "" if t.status_code < 400 else t.text[:300])
+if os.path.exists(THUMB):
+    t = requests.post(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}", headers={**H, "Content-Type": "image/jpeg"}, data=open(THUMB, "rb").read(), timeout=180)
+    print("thumbnail:", t.status_code, "" if t.status_code < 400 else t.text[:300])
+else: print("no thumbnail file yet; it is set later")
 
 c = requests.post(f"{API}/commentThreads?part=snippet", headers=H, timeout=60, json={"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": meta["pinned_comment"]}}}})
 print("comment:", c.status_code, "" if c.status_code < 400 else c.text[:300])
