@@ -80,9 +80,9 @@ def build(shot):
     txt = (shot["scene"] + " " + " ".join(shot.get("chars", []))).lower(); mood = shot["mood"].lower()
     w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
     col = (0.04, 0.08, 0.12) if "blue" in mood or "teal" in mood else (0.18, 0.05, 0.04) if "red" in mood else (0.35, 0.28, 0.15) if "gold" in mood or "warm" in mood else (0.12, 0.12, 0.12)
-    w.node_tree.nodes["Background"].inputs[0].default_value = (*col, 1); w.node_tree.nodes["Background"].inputs[1].default_value = 1.0
+    w.node_tree.nodes["Background"].inputs[0].default_value = (*col, 1); w.node_tree.nodes["Background"].inputs[1].default_value = 2.0
     bpy.ops.object.light_add(type="SUN", rotation=(0.8, 0.2, 0.6)); bpy.context.object.data.energy = 2.5
-    ground = get("ground", tuple(c * 1.4 + 0.05 for c in col)); bpy.ops.mesh.primitive_plane_add(size=120); put(bpy.context.object, ground)
+    ground = get("ground", tuple(c * 0.5 + 0.06 for c in col)); bpy.ops.mesh.primitive_plane_add(size=120); put(bpy.context.object, ground)
     rnd = random.Random(shot["n"])
     has = lambda *ws: any(k in txt for k in ws)
     # layout
@@ -115,10 +115,8 @@ def build(shot):
     if has("gate") and not has("tiger"): gate(5, 6)
     if has("road", "highway", "street", "divider"):
         box((0, 0, 0.01), (40, 3.5, 0.01), get("road", (0.08, 0.08, 0.09))); box((0, 0, 0.12), (40, 0.12, 0.1), get("wall", (0.55, 0.53, 0.5)))
-    if has("drone", "aerial", "canopy", "top-down", "overhead"):
-        for i in range(160): tree(rnd.uniform(-25, 25), rnd.uniform(-25, 25), rnd.uniform(0.8, 1.4))
-    elif has("forest", "jungle", "trees", "undergrowth", "bush", "trail", "camera trap", "night", "dawn", "dusk") or not has("room", "office", "lab", "control"):
-        for i in range(30): tree(rnd.choice([-1, 1]) * rnd.uniform(6, 26), rnd.uniform(-20, 25), rnd.uniform(0.8, 1.5))
+    aerial = has("drone", "aerial", "canopy", "top-down", "overhead")
+    forest = has("forest", "jungle", "trees", "undergrowth", "bush", "trail", "camera trap", "night", "dawn", "dusk") or not has("room", "office", "lab", "control")
     # camera
     shot_t = shot["shot"]; cam_t = shot.get("cam", "").lower()
     dist, h, lens = {"closeup": (2.6, 1.0, 50), "extreme closeup": (1.4, 0.9, 50), "wide": (13, 3, 28), "medium": (6, 1.6, 35), "low": (5, 0.25, 24),
@@ -136,6 +134,18 @@ def build(shot):
     elif "tilt down" in cam_t: a[1], b[1] = h * 1.5, h * 0.7
     elif "pan" in cam_t or "track" in cam_t or "orbit" in cam_t or "arc" in cam_t: a[2], b[2] = -dist * 0.35, dist * 0.35
     else: a[0], b[0] = dist * 1.12, dist * 0.92
+    far = max(a[0], b[0]); cx, cy = math.cos(az), math.sin(az)
+    def clear(x, y):  # keep trees out of the subject area and the camera corridor
+        if math.hypot(x - subject[0], y - subject[1]) < 4.5: return False
+        t = max(0, min(far + 2, (x - subject[0]) * cx + (y - subject[1]) * cy))
+        return math.hypot(x - subject[0] - t * cx, y - subject[1] - t * cy) > 3.5
+    if aerial:
+        for i in range(160): tree(rnd.uniform(-25, 25), rnd.uniform(-25, 25), rnd.uniform(0.8, 1.4))
+    elif forest:
+        k = 0
+        while k < 34:
+            x, y = rnd.uniform(-28, 28), rnd.uniform(-28, 28)
+            if clear(x, y): tree(x, y, rnd.uniform(0.8, 1.5)); k += 1
     bpy.ops.object.empty_add(location=subject); tgt = bpy.context.object
     cam = bpy.data.cameras.new("c"); cam.lens = lens; co = bpy.data.objects.new("c", cam); sc.collection.objects.link(co); sc.camera = co
     tc = co.constraints.new("TRACK_TO"); tc.target = tgt; tc.track_axis = "TRACK_NEGATIVE_Z"; tc.up_axis = "UP_Y"
