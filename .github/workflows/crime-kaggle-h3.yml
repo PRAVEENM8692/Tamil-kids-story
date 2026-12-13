@@ -98,5 +98,5 @@ jobs:
           mkdir -p /tmp/s; find out -type f \( -name '*.mp4' -o -name '*.json' -o -name '*.log' \) -exec cp {} /tmp/s/ \; 2>/dev/null || true
           ls /tmp/s/* >/dev/null 2>&1 || exit 0
           git config user.name "github-actions" && git config user.email "actions@github.com"
-          git checkout -q --orphan h3-out-tmp && git rm -rfq . && cp /tmp/s/* . && git add -A
+          git checkout -q --orphan h3-out-tmp && git rm -rfq . && cp /tmp/s/* . && git add -- $(ls /tmp/s)
           git commit -qm "kaggle h3 ${{ github.event.inputs.slug }}" && git push -f origin h3-out-tmp:h3-out-${{ github.event.inputs.slug }}
