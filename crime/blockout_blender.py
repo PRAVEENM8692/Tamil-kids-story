@@ -121,7 +121,7 @@ def build(shot):
     shot_t = shot["shot"]; cam_t = shot.get("cam", "").lower()
     dist, h, lens = {"closeup": (2.6, 1.0, 50), "extreme closeup": (1.4, 0.9, 50), "wide": (13, 3, 28), "medium": (6, 1.6, 35), "low": (5, 0.25, 24),
                      "top": (3, 15, 30), "pov": (4, 1.6, 30), "over": (4, 1.9, 40), "silhouette": (9, 0.6, 35), "establishing": (15, 4, 25)}.get(shot_t, (7, 1.8, 32))
-    if "top" in shot_t or "aerial" in txt or "overhead" in txt: dist, h, lens = 3, 16, 30
+    if "top" in shot_t or "aerial" in txt or "overhead" in txt: dist, h, lens = 3, 24, 30
     az = math.radians(rnd.choice([-40, -20, 20, 40, 65, -65]) if shot_t not in ("pov",) else 0) + math.pi * 1.5
     if shot['n'] in (17, 28, 44): az += 1.3; dist *= 1.6
     def place(d, hh, lat=0.0):
@@ -141,7 +141,9 @@ def build(shot):
         t = max(0, min(far + 2, (x - subject[0]) * cx + (y - subject[1]) * cy))
         return math.hypot(x - subject[0] - t * cx, y - subject[1] - t * cy) > 3.5
     if aerial:
-        for i in range(160): tree(rnd.uniform(-25, 25), rnd.uniform(-25, 25), rnd.uniform(0.8, 1.4))
+        for i in range(160):
+            x, y = rnd.uniform(-25, 25), rnd.uniform(-25, 25)
+            if math.hypot(x - subject[0], y - subject[1]) > 4.5: tree(x, y, rnd.uniform(0.8, 1.4))
     elif forest:
         k = 0
         while k < 34:
