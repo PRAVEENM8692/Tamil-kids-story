@@ -1,0 +1,28 @@
+name: Crime Blender Block-out
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        default: "vandalurtiger"
+      only:
+        description: "scene numbers, comma separated (empty = all)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  blockout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: sudo apt-get update -y && sudo apt-get install -y blender
+      - name: Render block-outs
+        run: blender -b -noaudio -P crime/blockout_blender.py -- "${{ github.event.inputs.case }}" "${{ github.event.inputs.only }}" 2>&1 | grep -E "^(ok|FAILED)|Error|Traceback" | tail -120
+      - name: Save to the blockout-${{ github.event.inputs.case }} branch
+        run: |
+          ls out | wc -l
+          mkdir -p /tmp/s && cp out/* /tmp/s/
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan blockout-tmp && git rm -rfq . && cp /tmp/s/* . && git add -A
+          git commit -qm "block-outs" && git push -f origin "blockout-tmp:blockout-${{ github.event.inputs.case }}"
