@@ -22,8 +22,8 @@ WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: cap,{FONT},50,{col[0]},{col[1]},{col[2]},&H80000000&,1,1,0,0,100,100,0.5,0,1,3,2,2,90,90,430,1
-Style: hook,{FONT},56,{col[1]},{col[1]},{col[2]},&H80000000&,1,1,0,0,100,100,0.5,0,1,3,2,8,80,80,170,1
+Style: cap,{FONT},54,{col[0]},{col[1]},{col[2]},&H80000000&,1,1,0,0,100,100,0,0,1,3,2,2,90,90,470,1
+Style: hook,{FONT},58,{col[1]},{col[1]},{col[2]},&H80000000&,1,1,0,0,100,100,0,0,1,3,2,8,80,80,170,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
