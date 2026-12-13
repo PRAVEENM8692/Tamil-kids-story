@@ -1,0 +1,107 @@
+{
+ "gpu": "Tesla T4, 15360 MiB\nTesla T4, 15360 MiB",
+ "build_sec": 3159,
+ "devices": [
+  "CUDA0",
+  "CUDA1",
+  "CPU"
+ ],
+ "backend": "--backend te=CUDA1,diffusion=CUDA0,vae=CUDA0",
+ "download_sec": 147,
+ "vandalurtiger_37": {
+  "mode": "turbo8",
+  "sec": 856,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_38": {
+  "mode": "turbo8",
+  "sec": 857,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_39": {
+  "mode": "turbo8",
+  "sec": 853,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_40": {
+  "mode": "turbo8",
+  "sec": 852,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_41": {
+  "mode": "turbo8",
+  "sec": 852,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_42": {
+  "mode": "turbo8",
+  "sec": 852,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_43": {
+  "mode": "turbo8",
+  "sec": 850,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_44": {
+  "mode": "turbo8",
+  "sec": 852,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_45": {
+  "mode": "turbo8",
+  "sec": 850,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_46": {
+  "mode": "turbo8",
+  "sec": 851,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_47": {
+  "mode": "turbo8",
+  "sec": 851,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_48": {
+  "mode": "turbo8",
+  "sec": 850,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_49": {
+  "mode": "turbo8",
+  "sec": 851,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_50": {
+  "mode": "turbo8",
+  "sec": 851,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_51": {
+  "mode": "turbo8",
+  "sec": 850,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_52": {
+  "mode": "turbo8",
+  "sec": 851,
+  "frames": 97,
+  "size": "832x480"
+ }
+}
