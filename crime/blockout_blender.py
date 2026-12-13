@@ -123,6 +123,7 @@ def build(shot):
                      "top": (3, 15, 30), "pov": (4, 1.6, 30), "over": (4, 1.9, 40), "silhouette": (9, 0.6, 35), "establishing": (15, 4, 25)}.get(shot_t, (7, 1.8, 32))
     if "top" in shot_t or "aerial" in txt or "overhead" in txt: dist, h, lens = 3, 16, 30
     az = math.radians(rnd.choice([-40, -20, 20, 40, 65, -65]) if shot_t not in ("pov",) else 0) + math.pi * 1.5
+    if shot['n'] in (17, 28, 44): az += 1.3; dist *= 1.6
     def place(d, hh, lat=0.0):
         return (subject[0] + math.cos(az) * d + lat * math.cos(az + math.pi / 2), subject[1] + math.sin(az) * d + lat * math.sin(az + math.pi / 2), hh)
     a = [dist, h, 0.0]; b = [dist, h, 0.0]
