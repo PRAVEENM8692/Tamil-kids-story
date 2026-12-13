@@ -33,7 +33,7 @@ if meta.get("playlist"):     # playlist block in youtube.json: the public playli
         if not tok: break
     meta["description"] = meta["description"].replace("{PLAYLIST_URL}", (f"https://www.youtube.com/playlist?list={PLID}" if PLID else ""))
 body = {"snippet": {"title": meta["title"], "description": meta["description"], "tags": meta["tags"], "categoryId": "22", "defaultLanguage": meta.get("lang", "ta"), "defaultAudioLanguage": meta.get("lang", "ta")},
-        "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True, **({"publishAt": os.environ["PUBLISH_AT"]} if os.environ.get("PUBLISH_AT") else {})}}   # PUBLISH_AT (RFC3339, e.g. 2026-12-06T19:30:00Z) = private now, goes public by itself at that time (only when the owner asks for a schedule)
+        "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True, **({"publishAt": os.environ["PUBLISH_AT"]} if os.environ.get("PUBLISH_AT") else {})}}   # PUBLISH_AT (RFC3339, e.g. 2026-12-06T19:30:00Z) = private now, goes public by itself at that time (only when the owner asks for a schedule)
 size = os.path.getsize(VIDEO)
 init = requests.post("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", timeout=120,
                      headers={**H, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Length": str(size), "X-Upload-Content-Type": "video/mp4"}, json=body)

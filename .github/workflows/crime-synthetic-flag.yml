@@ -1,0 +1,21 @@
+name: Crime mark synthetic
+on:
+  workflow_dispatch:
+    inputs:
+      video_ids:
+        description: "comma separated video ids"
+permissions:
+  contents: read
+jobs:
+  flag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      VIDEO_IDS: ${{ github.event.inputs.video_ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python crime/synthetic_flag.py

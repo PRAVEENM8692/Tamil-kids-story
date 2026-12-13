@@ -6,7 +6,7 @@ if r.status_code >= 400: raise SystemExit(f"key refused: {r.status_code}")
 H = {"Authorization": "Bearer " + r.json()["access_token"]}
 m = json.load(open(f"crime/{CASE}/youtube.json", encoding="utf-8"))
 body = {"snippet": {"title": m["title"], "description": m["description"], "tags": m["tags"], "categoryId": "25", "defaultLanguage": "ta", "defaultAudioLanguage": "ta"},
-        "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "embeddable": True}}
+        "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True, "embeddable": True}}
 f = "shorts/short.mp4"; size = os.path.getsize(f)
 i = requests.post(f"https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", timeout=120, headers={**H, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Length": str(size), "X-Upload-Content-Type": "video/mp4"}, json=body)
 if i.status_code >= 400: raise SystemExit(f"start refused: {i.status_code} {i.text[:300]}")
