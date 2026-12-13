@@ -92,3 +92,25 @@ def strip_all(x, sr):
     b = 1 if strip_tail_loud(x, sr) else 0
     c = 1 if strip_tail_hiss(x, sr) else 0
     return cnt + a + b + c
+
+
+def strip_tail_ratio(x, sr):
+    """For a short one-sentence clip (the Shorts closing line): the Gemini squeak after the last word can be quieter than 12000 and in several pieces.
+    Groups the sound in 10 ms frames (gaps under 60 ms stay in one group); a LAST group of at most 0.35 s that is at least 3x louder than the group before it
+    (and that is preceded by a gap) is the squeak: silenced. Returns ms silenced."""
+    h = sr // 100; n = len(x) // h
+    if n < 40: return 0
+    r = np.sqrt((x[:n * h].reshape(n, h).astype(float) ** 2).mean(1))
+    on = np.where(r > 150)[0]
+    if len(on) < 2: return 0
+    groups, s, p = [], on[0], on[0]
+    for i in on[1:]:
+        if i - p > 6: groups.append((s, p)); s = i
+        p = i
+    groups.append((s, p))
+    if len(groups) < 2: return 0
+    (a, b), (c, d) = groups[-2], groups[-1]
+    if (d - c + 1) <= 35 and r[c:d + 1].mean() > 3 * r[a:b + 1].mean():
+        cut = max(0, c - 1) * h; x[cut:] = 0
+        return int((len(x) - cut) * 1000 / sr)
+    return 0

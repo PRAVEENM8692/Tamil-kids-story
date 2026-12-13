@@ -21,7 +21,7 @@ for n in range(8):
             d = base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
             if d[:4] == b"RIFF":
                 i = d.find(b"data", 12); d = d[i + 8:]
-            x = np.frombuffer(d, dtype=np.int16).copy(); tts_clean.strip_tail(x, 24000)
+            x = np.frombuffer(d, dtype=np.int16).copy(); tts_clean.strip_all(x, 24000); tts_clean.strip_tail_ratio(x, 24000)
             with wave.open("/tmp/outro.wav", "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(x.tobytes())
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", "/tmp/outro.wav", "-b:a", "128k", OUT], check=True)
             print("outro voice", round(len(x) / 24000, 1), "s", model); sys.exit(0)
