@@ -16,21 +16,28 @@ def save(): json.dump(res, open(f"{OUT}/result.json", "w"), indent=1)
 
 # 1) build sd-cli with CUDA (T4 = sm_75, P100 = sm_60)
 tb = time.time()
-sh("cd /tmp && git clone -q --depth 1 https://github.com/leejet/stable-diffusion.cpp sd && cd sd && git submodule update -q --init --depth 1 ggml", check=True)
-arch = "60" if "P100" in res["gpu"] else "75"
-# Kaggle's CUDA toolkit has no libcuda stub, so CMake cannot make CUDA::cuda_driver: point it at the driver library.
-libs = subprocess.run("ls /usr/local/cuda/lib64/stubs/libcuda.so /usr/lib/x86_64-linux-gnu/libcuda.so* /usr/local/nvidia/lib64/libcuda.so* /usr/lib64-nvidia/libcuda.so* 2>/dev/null; find / -name 'libcuda.so*' -not -path '/proc/*' 2>/dev/null | head -5", shell=True, capture_output=True, text=True).stdout.split()
-log("libcuda candidates", libs)
-os.makedirs("/tmp/cudastub", exist_ok=True)
-DRV = ""
-if libs:
-    if not os.path.exists("/tmp/cudastub/libcuda.so"): os.symlink(libs[0], "/tmp/cudastub/libcuda.so")
-    DRV = "-DCUDA_cuda_driver_LIBRARY=/tmp/cudastub/libcuda.so"
-sh("nvcc --version | tail -2")
-r = sh(f"cd /tmp/sd && cmake -B build -DSD_CUDA=ON -DSD_CUDA_CUTLASS_PATH= {DRV} -DCMAKE_CUDA_ARCHITECTURES={arch} -DSD_WEBP=OFF -DSD_WEBM=OFF -DSD_OPENSSL=OFF -DCMAKE_BUILD_TYPE=Release > /tmp/cmake.log 2>&1 && cmake --build build --target sd-cli -j4 > /tmp/build.log 2>&1")
-if r.returncode:
-    sh("tail -60 /tmp/cmake.log; tail -80 /tmp/build.log 2>/dev/null"); res["error"] = "sd.cpp CUDA build failed"; save(); sys.exit(1)
-CLI = glob.glob("/tmp/sd/build/bin/sd-cli*")[0]; res["build_sec"] = round(time.time() - tb); log("built", CLI)
+# Cached build: if a Kaggle dataset with a prebuilt sd-cli is attached, skip the ~55 min CUDA build.
+cached = glob.glob("/kaggle/input/**/sd-cli", recursive=True)
+if cached:
+    os.makedirs("/tmp/sdbin", exist_ok=True); shutil.copy(cached[0], "/tmp/sdbin/sd-cli"); os.chmod("/tmp/sdbin/sd-cli", 0o755)
+    CLI = "/tmp/sdbin/sd-cli"; res["build_sec"] = 0; res["cached_build"] = True; log("using cached build", cached[0])
+else:
+  sh("cd /tmp && git clone -q --depth 1 https://github.com/leejet/stable-diffusion.cpp sd && cd sd && git submodule update -q --init --depth 1 ggml", check=True)
+  arch = "60" if "P100" in res["gpu"] else "75"
+  # Kaggle's CUDA toolkit has no libcuda stub, so CMake cannot make CUDA::cuda_driver: point it at the driver library.
+  libs = subprocess.run("ls /usr/local/cuda/lib64/stubs/libcuda.so /usr/lib/x86_64-linux-gnu/libcuda.so* /usr/local/nvidia/lib64/libcuda.so* /usr/lib64-nvidia/libcuda.so* 2>/dev/null; find / -name 'libcuda.so*' -not -path '/proc/*' 2>/dev/null | head -5", shell=True, capture_output=True, text=True).stdout.split()
+  log("libcuda candidates", libs)
+  os.makedirs("/tmp/cudastub", exist_ok=True)
+  DRV = ""
+  if libs:
+      if not os.path.exists("/tmp/cudastub/libcuda.so"): os.symlink(libs[0], "/tmp/cudastub/libcuda.so")
+      DRV = "-DCUDA_cuda_driver_LIBRARY=/tmp/cudastub/libcuda.so"
+  sh("nvcc --version | tail -2")
+  r = sh(f"cd /tmp/sd && cmake -B build -DSD_CUDA=ON -DSD_CUDA_CUTLASS_PATH= {DRV} -DCMAKE_CUDA_ARCHITECTURES={arch} -DSD_WEBP=OFF -DSD_WEBM=OFF -DSD_OPENSSL=OFF -DCMAKE_BUILD_TYPE=Release > /tmp/cmake.log 2>&1 && cmake --build build --target sd-cli -j4 > /tmp/build.log 2>&1")
+  if r.returncode:
+      sh("tail -60 /tmp/cmake.log; tail -80 /tmp/build.log 2>/dev/null"); res["error"] = "sd.cpp CUDA build failed"; save(); sys.exit(1)
+  CLI = glob.glob("/tmp/sd/build/bin/sd-cli*")[0]; res["build_sec"] = round(time.time() - tb); log("built", CLI)
+  os.makedirs("/kaggle/working/sdbin", exist_ok=True); shutil.copy(CLI, "/kaggle/working/sdbin/sd-cli")  # saved so it can become a dataset
 devs = [l.split("\t")[0].strip() for l in subprocess.run(f"{CLI} --list-devices", shell=True, capture_output=True, text=True).stdout.splitlines() if l.strip()]
 log("devices", devs); res["devices"] = devs
 gpus = [d for d in devs if "cuda" in d.lower()]

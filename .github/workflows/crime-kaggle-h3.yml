@@ -14,6 +14,9 @@ on:
       frames:
         description: "frames at 24 fps (97 = 4 s, 121 = 5 s)"
         default: "97"
+      slug:
+        description: "Kaggle kernel name (use a different one per parallel session)"
+        default: "h3-video-test"
 permissions:
   contents: write
 jobs:
@@ -36,6 +39,7 @@ jobs:
           FRAMES: ${{ github.event.inputs.frames }}
           EPISODE: ${{ github.event.inputs.episode }}
           PICS: ${{ github.event.inputs.pics }}
+          SLUG: ${{ github.event.inputs.slug }}
         run: |
           test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
           mkdir -p /tmp/k && cp crime/kaggle_h3/* /tmp/k/
@@ -57,13 +61,18 @@ jobs:
           p = "/tmp/k/h3_test.py"; s = open(p).read()
           open(p, "w").write(s.replace("cfg = {}  # __CFG__", "cfg = " + json.dumps(cfg)))
           m = "/tmp/k/kernel-metadata.json"; s = open(m).read()
-          open(m, "w").write(s.replace("KAGGLE_USER", os.environ["KAGGLE_USERNAME"]))
+          s = s.replace("KAGGLE_USER", os.environ["KAGGLE_USERNAME"]).replace("h3-video-test", os.environ["SLUG"])
+          import subprocess
+          st = subprocess.run(["kaggle", "datasets", "status", os.environ["KAGGLE_USERNAME"] + "/sd-cli-t4"], capture_output=True, text=True).stdout.lower()
+          if "ready" in st:
+              d = json.loads(s); d["dataset_sources"] = [os.environ["KAGGLE_USERNAME"] + "/sd-cli-t4"]; s = json.dumps(d, indent=1); print("using cached sd-cli dataset")
+          open(m, "w").write(s)
           print(cfg)
           PY
       - name: Push and run on Kaggle GPU
         run: |
           kaggle kernels push -p /tmp/k
-          K="$KAGGLE_USERNAME/h3-video-test"
+          K="$KAGGLE_USERNAME/${{ github.event.inputs.slug }}"
           sleep 60
           for i in $(seq 1 330); do
             S=$(kaggle kernels status "$K" 2>&1 || true); echo "$(date +%T) $S"
@@ -74,11 +83,20 @@ jobs:
           done
           kaggle kernels output "$K" -p out
           ls -laR out; cat out/out/result.json 2>/dev/null || find out -name result.json -exec cat {} \;
+      - name: Save the CUDA build as a Kaggle dataset (cache for later runs)
+        if: always()
+        run: |
+          B=$(find out -name sd-cli -type f | head -1)
+          [ -n "$B" ] || exit 0
+          kaggle datasets status "$KAGGLE_USERNAME/sd-cli-t4" 2>&1 | grep -qi ready && exit 0
+          mkdir -p /tmp/ds && cp "$B" /tmp/ds/sd-cli
+          printf '{"title":"sd-cli-t4","id":"%s/sd-cli-t4","licenses":[{"name":"CC0-1.0"}]}' "$KAGGLE_USERNAME" > /tmp/ds/dataset-metadata.json
+          kaggle datasets create -p /tmp/ds || true
       - name: Save to the h3-out branch
         if: always()
         run: |
           mkdir -p /tmp/s; find out -type f \( -name '*.mp4' -o -name '*.json' -o -name '*.log' \) -exec cp {} /tmp/s/ \; 2>/dev/null || true
           ls /tmp/s/* >/dev/null 2>&1 || exit 0
           git config user.name "github-actions" && git config user.email "actions@github.com"
-          git checkout -q --orphan h3-out && git rm -rfq . && cp /tmp/s/* . && git add -A
-          git commit -qm "kaggle h3 test" && git push -f origin h3-out
+          git checkout -q --orphan h3-out-tmp && git rm -rfq . && cp /tmp/s/* . && git add -A
+          git commit -qm "kaggle h3 ${{ github.event.inputs.slug }}" && git push -f origin h3-out-tmp:h3-out-${{ github.event.inputs.slug }}
