@@ -1,0 +1,51 @@
+name: Crime Kaggle H3 Fetch (collect a kernel that kept running on Kaggle)
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Kaggle kernel name to collect (e.g. h3-batch-b)"
+        default: "h3-batch-b"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U kaggle
+      - name: Kaggle auth
+        run: |
+          case "$KAGGLE_KEY" in KGAT_*) echo "KAGGLE_API_TOKEN=$KAGGLE_KEY" >> $GITHUB_ENV;; esac
+          mkdir -p ~/.kaggle && printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json && chmod 600 ~/.kaggle/kaggle.json
+      - name: Wait for the kernel to finish, then download its output
+        run: |
+          K="$KAGGLE_USERNAME/${{ github.event.inputs.slug }}"
+          for i in $(seq 1 340); do
+            S=$(kaggle kernels status "$K" 2>&1 || true); echo "$(date +%T) $S"
+            echo "$S" | grep -qiE 'complete' && break
+            echo "$S" | grep -qiE 'error|cancel' && { kaggle kernels output "$K" -p out || true; cat out/*.log 2>/dev/null | tail -80; exit 1; }
+            sleep 60
+          done
+          kaggle kernels output "$K" -p out
+          ls -laR out; find out -name result.json -exec cat {} \;
+      - name: Save the CUDA build as a Kaggle dataset (cache for later runs)
+        if: always()
+        run: |
+          B=$(find out -name sd-cli -type f | head -1)
+          [ -n "$B" ] || exit 0
+          kaggle datasets status "$KAGGLE_USERNAME/sd-cli-t4" 2>&1 | grep -qi ready && exit 0
+          mkdir -p /tmp/ds && cp "$B" /tmp/ds/sd-cli
+          printf '{"title":"sd-cli-t4","id":"%s/sd-cli-t4","licenses":[{"name":"CC0-1.0"}]}' "$KAGGLE_USERNAME" > /tmp/ds/dataset-metadata.json
+          kaggle datasets create -p /tmp/ds || true
+      - name: Save to the h3-out branch
+        if: always()
+        run: |
+          mkdir -p /tmp/s; find out -type f \( -name '*.mp4' -o -name '*.json' -o -name '*.log' \) -exec cp {} /tmp/s/ \; 2>/dev/null || true
+          ls /tmp/s/* >/dev/null 2>&1 || exit 0
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan h3-out-tmp && git rm -rfq . && cp /tmp/s/* . && git add -A
+          git commit -qm "kaggle h3 ${{ github.event.inputs.slug }} (fetched)" && git push -f origin h3-out-tmp:h3-out-${{ github.event.inputs.slug }}
