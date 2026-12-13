@@ -22,6 +22,12 @@ r = sh(f"cd /tmp/sd && cmake -B build -DSD_CUDA=ON -DSD_CUDA_CUTLASS_PATH= -DCMA
 if r.returncode:
     sh("tail -60 /tmp/cmake.log; tail -80 /tmp/build.log"); res["error"] = "sd.cpp CUDA build failed"; save(); sys.exit(1)
 CLI = glob.glob("/tmp/sd/build/bin/sd-cli*")[0]; res["build_sec"] = round(time.time() - tb); log("built", CLI)
+devs = [l.split("\t")[0].strip() for l in subprocess.run(f"{CLI} --list-devices", shell=True, capture_output=True, text=True).stdout.splitlines() if l.strip()]
+log("devices", devs); res["devices"] = devs
+gpus = [d for d in devs if "cuda" in d.lower()]
+# Two T4s on Kaggle: text encoder on the second card, video model on the first. One card: text encoder on CPU.
+BACKEND = f"--backend te={gpus[1]},diffusion={gpus[0]},vae={gpus[0]}" if len(gpus) > 1 else "--backend te=cpu"
+res["backend"] = BACKEND
 
 # 2) download weights (about 30 GB) in parallel with hf_transfer-free plain HTTP
 sh(f"{sys.executable} -m pip install -q -U huggingface_hub")
@@ -49,7 +55,7 @@ W, H = cfg.get("w", 832), cfg.get("h", 480)
 FR = cfg.get("frames", 97)
 clips = cfg.get("clips") or []
 base = (f'{CLI} -M vid_gen --diffusion-model {P["dit"]} --llm {P["te"]} --vae {P["vae"]} --audio-vae {P["avae"]} '
-        f'--backend te=cpu --offload-to-cpu --diffusion-fa --cfg-scale 1.0 -W {W} -H {H} --fps 24 --video-frames {FR} '
+        f'{BACKEND} --offload-to-cpu --diffusion-fa --cfg-scale 1.0 -W {W} -H {H} --fps 24 --video-frames {FR} '
         f'--rng cpu --seed 42 -v')
 turbo_ok = None
 for c in clips:
