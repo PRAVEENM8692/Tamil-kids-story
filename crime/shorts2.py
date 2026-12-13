@@ -42,7 +42,7 @@ Dialogue: 0,{ts(0)},{ts(OUTRO_LEN)},card,,0,0,0,,{{\\fad(250,300)}}{OUTRO_LINES}
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-t", str(OUTRO_LEN), "-i", f"{base}_last.png", "-i", BTN, "-i", OUTRO_VOICE, "-filter_complex", fc,
                     "-map", "[v]", "-map", "[a]", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "160k", "-t", str(OUTRO_LEN), f"{base}_outro.mp4"], check=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{base}.mp4", "-i", f"{base}_outro.mp4", "-filter_complex",
-                    "[0:v]fps=30,format=yuv420p[v0];[1:v]fps=30,format=yuv420p[v1];[0:a]aformat=sample_rates=44100:channel_layouts=stereo[a0];[1:a]aformat=sample_rates=44100:channel_layouts=stereo[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
+                    "[0:v]fps=30,setsar=1,format=yuv420p[v0];[1:v]fps=30,setsar=1,format=yuv420p[v1];[0:a]aformat=sample_rates=44100:channel_layouts=stereo[a0];[1:a]aformat=sample_rates=44100:channel_layouts=stereo[a1];[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]",
                     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-b:a", "160k", f"{base}_final.mp4"], check=True)
     for x in ("_last.png", "_outro.ass", "_outro.mp4"): os.remove(base + x)
     os.replace(f"{base}_final.mp4", f"{base}.mp4"); print(sid, "closing card added")
