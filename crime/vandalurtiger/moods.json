@@ -1,33 +1,65 @@
 {
  "hook": {
   "mood": "thrill",
-  "style": "Audio profile: a gripping Tamil crime-news narrator, breaking-news urgency. Slow and eerie for the quiet night, a hard pause, then shocked and hushed for the empty cage, final line low and ominous.",
+  "style": "Audio profile: a gripping Tamil crime-news narrator, breaking-news urgency. Slow and eerie, a hard pause before 'உள்ளே, புலி இல்லை', shocked and hushed there, then low and ominous for the last line.",
   "tags": {
-   "கூண்டு காலி": "[short pause] [shocked]"
+   "புலி இல்லை": "[short pause] [shocked]"
   }
+ },
+ "background": {
+  "mood": "calm",
+  "style": "Measured, serious storytelling, building steadily; the two deaths grave and slow, the hunt energetic, the capture a quiet relief, the name 'டி முப்பத்தேழு' low and heavy.",
+  "tags": {}
  },
  "escape": {
   "mood": "suspense",
-  "style": "Dark, tense storytelling, steady for the facts, then a sudden gasp of shock at the vanished tiger.",
+  "style": "Dark, tense storytelling; steady facts, a gasp of shock at the empty cage, a cold hush for the last two sentences.",
   "tags": {
-   "புலி மாயம்": "[short pause] [shocked]"
+   "புலி இல்லை": "[short pause] [shocked]"
   }
  },
- "search": {
-  "mood": "thrill",
-  "style": "Fast, urgent, breathless like live breaking news, rising energy through the list of drones, commandos and doctors.",
+ "clues": {
+  "mood": "suspense",
+  "style": "Tense and hushed, quick and urgent for the driver, a slow quiet awe for the 4:51 camera moment.",
   "tags": {}
  },
- "ending": {
+ "bait": {
   "mood": "suspense",
-  "style": "Calm and grave for the facts, then slow, hushed and chilling on the final question, with a long pause before the last line.",
+  "style": "Slow, eerie, puzzled; questions asked softly to the viewer.",
+  "tags": {}
+ },
+ "road": {
+  "mood": "thrill",
+  "style": "Fast, breathless news-flash energy; the leap and the horn sharp and quick, then a pause before the village orders.",
+  "tags": {}
+ },
+ "pressure": {
+  "mood": "thrill",
+  "style": "Rising pace and weight, authority in the court line, a proud, building list of forces ending on a hard final line.",
+  "tags": {}
+ },
+ "firstdart": {
+  "mood": "thrill",
+  "style": "Held breath, whispered build to the shot, an explosive 'ஊசி பாய்கிறது', then deflated and frustrated.",
   "tags": {
-   "ஒரே கேள்வி": "[short pause]"
+   "மயக்க ஊசி பாய்கிறது": "[short pause] [shocked]"
   }
  },
- "update": {
-  "mood": "thrill",
-  "style": "Clear, urgent breaking-news sign-off, confident and inviting.",
+ "saturday": {
+  "mood": "suspense",
+  "style": "Weary, patient, determined; slow and low, a quiet hope at the end.",
+  "tags": {}
+ },
+ "climax": {
+  "mood": "triumph",
+  "style": "Tense whisper building second by second, a sharp shot, then relief and triumph; the last lines calm and warm.",
+  "tags": {
+   "புலி பிடிபட்டது": "[short pause] [excited]"
+  }
+ },
+ "ending": {
+  "mood": "calm",
+  "style": "Thoughtful, serious questions, then warm and friendly for the closing call to comment and subscribe.",
   "tags": {}
  }
 }

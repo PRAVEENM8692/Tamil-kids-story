@@ -1,90 +1,694 @@
 {
- "style": "Indian graphic-novel comic art, bold black ink outlines, cel shading with dramatic shadows, dynamic action poses, motion lines, intense expressive faces, gritty thriller mood, rich detail, cinematic composition. ",
- "end": " Gritty and intense. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, natural realistic lighting, true-to-life textures, realistic Tamil Nadu South India setting (Vandalur near Chennai, Gudalur in the Nilgiris), documentary thriller look, shallow depth of field. ",
+ "end": " Realistic and gritty, tasteful. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
  "shots": [
   {
    "n": 1,
-   "scene": "Vandalur zoo rescue centre enclosure at dawn, a heavy iron cage door hanging open, empty cage, thin mist and long shadows",
-   "chars": [],
+   "sec": "hook",
+   "shot": "closeup",
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide"
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "Extreme close-up of a tiger's amber eyes in dim cage light, worn blunt teeth just visible",
+   "cam": "slow push-in"
   },
   {
    "n": 2,
-   "scene": "Extreme close-up of a broken iron latch hanging loose on a cage door, scratch marks, cold dawn light",
+   "sec": "hook",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
    "chars": [],
-   "mood": "high contrast with a single red accent",
-   "shot": "extreme close-up"
+   "scene": "A heavy iron cage inside a zoo rescue centre at pre-dawn, the door hanging wide open, mist on the ground",
+   "cam": "slow dolly forward"
   },
   {
    "n": 3,
-   "scene": "A huge tiger prowling through dense bushes at dusk, glowing amber eyes, branches parting, menacing",
-   "chars": [
-    "TIGER"
-   ],
-   "mood": "red and orange tones, motion lines",
-   "shot": "low angle"
+   "sec": "hook",
+   "shot": "low",
+   "mood": "high contrast with a single red accent",
+   "chars": [],
+   "scene": "Low angle on the empty cage floor with deep claw scratches in the concrete",
+   "cam": "slow tilt up"
   },
   {
    "n": 4,
-   "scene": "Zoo staff discovering the empty enclosure in the morning, shocked faces, one man pointing at the open cage",
-   "chars": [
-    "OFFICER"
-   ],
+   "sec": "hook",
+   "shot": "wide",
    "mood": "cold blue and teal tones, deep shadows",
-   "shot": "medium"
+   "chars": [],
+   "scene": "A dark forested campus boundary wall with the city lights of Chennai glowing faintly beyond it",
+   "cam": "slow crane up"
   },
   {
    "n": 5,
-   "scene": "Police vehicle with a loudspeaker and red flashing light in a village street, villagers hurrying indoors and shutting doors, tense dusk",
+   "sec": "hook",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
    "chars": [
-    "COP"
+    "TIGER"
    ],
-   "mood": "red and orange tones, motion lines",
-   "shot": "wide"
+   "scene": "A tiger walking silently through dark undergrowth, eyes catching the light",
+   "cam": "tracking alongside"
   },
   {
    "n": 6,
-   "scene": "Top-down drone view over a dense green zoo forest with a small orange shape of a tiger hidden between trees, drone light beam",
+   "sec": "background",
+   "shot": "wide",
+   "mood": "natural warm daylight",
    "chars": [],
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "top-down"
+   "scene": "Misty green coffee plantation hills at dawn in Gudalur, Nilgiris",
+   "cam": "slow aerial drift"
   },
   {
    "n": 7,
-   "scene": "Armed commandos and a veterinarian with a tranquilizer dart gun advancing through thick bushes, torches and rifles raised",
+   "sec": "background",
+   "shot": "medium",
+   "mood": "natural warm daylight",
    "chars": [
-    "OFFICER"
+    "WORKER"
    ],
-   "mood": "red and orange tones, motion lines",
-   "shot": "medium"
+   "scene": "A plantation worker walking a narrow estate path between coffee bushes, seen from behind",
+   "cam": "slow follow"
   },
   {
    "n": 8,
-   "scene": "The injured tiger limping through a thicket, swollen front leg, caught in a drone spotlight, snarling at the camera",
-   "chars": [
-    "TIGER"
-   ],
-   "mood": "red and orange tones, motion lines",
-   "shot": "close-up"
+   "sec": "background",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A quiet estate path at dusk with a dropped towel on the ground, nobody in frame",
+   "cam": "slow push-in"
   },
   {
    "n": 9,
-   "scene": "A closed zoo main gate with police barricades and tape at night, empty road, one flickering street lamp",
-   "chars": [
-    "COP"
-   ],
-   "mood": "cold blue and teal tones, deep shadows",
-   "shot": "wide"
+   "sec": "background",
+   "shot": "medium",
+   "mood": "tense red and orange tones",
+   "chars": [],
+   "scene": "Villagers blocking a hill road in protest, placards blurred, angry crowd seen from behind",
+   "cam": "handheld"
   },
   {
    "n": 10,
-   "scene": "Two glowing amber tiger eyes in pitch darkness among leaves, only eyes and faint stripes visible, silence",
+   "sec": "background",
+   "shot": "wide",
+   "mood": "natural warm daylight",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Forest officers in olive uniform fixing a large iron cage trap in a plantation clearing",
+   "cam": "slow orbit"
+  },
+  {
+   "n": 11,
+   "sec": "background",
+   "shot": "closeup",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A camera trap strapped to a tree trunk in the forest, infrared light glowing",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 12,
+   "sec": "background",
+   "shot": "wide",
+   "mood": "natural warm daylight",
+   "chars": [],
+   "scene": "A drone flying over thick forest canopy at morning",
+   "cam": "drone follow"
+  },
+  {
+   "n": 13,
+   "sec": "background",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [],
+   "scene": "Two kumki elephants with mahouts walking through a plantation lane",
+   "cam": "tracking"
+  },
+  {
+   "n": 14,
+   "sec": "background",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Early morning at Silver Cloud estate: a cage trap with a tiger inside, officers standing at a safe distance",
+   "cam": "slow dolly in"
+  },
+  {
+   "n": 15,
+   "sec": "background",
+   "shot": "closeup",
+   "mood": "cold blue and teal tones, deep shadows",
    "chars": [
     "TIGER"
    ],
+   "scene": "A tiger inside a cage, aggressive, snarling, worn teeth visible",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 16,
+   "sec": "background",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [
+    "VET"
+   ],
+   "scene": "A veterinarian examining a tranquillised tiger's mouth in a clinic, worn canine teeth",
+   "cam": "slow orbit"
+  },
+  {
+   "n": 17,
+   "sec": "background",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A forest department truck carrying a caged tiger on a night highway",
+   "cam": "side tracking"
+  },
+  {
+   "n": 18,
+   "sec": "escape",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "Vandalur zoo rescue centre enclosure at night, a keeper's torch beam on a heavy cage",
+   "cam": "slow dolly in"
+  },
+  {
+   "n": 19,
+   "sec": "escape",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A keeper placing meat inside a tiger cage at night, seen from behind, tiger eyes glowing in the dark",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 20,
+   "sec": "escape",
+   "shot": "closeup",
    "mood": "high contrast with a single red accent",
-   "shot": "extreme close-up"
+   "chars": [],
+   "scene": "A broken iron latch hanging loose on a cage door, scratch marks, cold dawn light",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 21,
+   "sec": "escape",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Forest staff stunned at an open empty cage door at dawn, one man pointing inside",
+   "cam": "handheld"
+  },
+  {
+   "n": 22,
+   "sec": "escape",
+   "shot": "wide",
+   "mood": "high contrast with a single red accent",
+   "chars": [],
+   "scene": "The zoo entrance gate closed with a big police barricade, early morning",
+   "cam": "slow pull-out"
+  },
+  {
+   "n": 23,
+   "sec": "escape",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "COP"
+   ],
+   "scene": "Police officers briefing villagers at a roadside near the zoo, warning gestures",
+   "cam": "slow pan"
+  },
+  {
+   "n": 24,
+   "sec": "escape",
+   "shot": "closeup",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A forest officer looking at a document with a grave face, office dimly lit",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 25,
+   "sec": "clues",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Forest officers kneeling beside large fresh pugmarks in soft soil near a compound wall",
+   "cam": "slow orbit"
+  },
+  {
+   "n": 26,
+   "sec": "clues",
+   "shot": "closeup",
+   "mood": "high contrast with a single red accent",
+   "chars": [],
+   "scene": "A tiger pugmark pressed deep into wet earth, torch beam across it",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 27,
+   "sec": "clues",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A CCTV monitor wall in a control room showing blurred night camera feeds, a shape moving in one",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 28,
+   "sec": "clues",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A thermal-vision night drone view of a forest, a bright orange tiger-shaped heat signature among cool blue trees",
+   "cam": "slow descent"
+  },
+  {
+   "n": 29,
+   "sec": "clues",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "DRIVER"
+   ],
+   "scene": "A driver sitting in a vehicle at night staring in shock at a tiger lunging at the iron grill outside",
+   "cam": "handheld shake"
+  },
+  {
+   "n": 30,
+   "sec": "clues",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "Armed commandos and forest teams walking in a line through dense forest at dawn",
+   "cam": "tracking behind"
+  },
+  {
+   "n": 31,
+   "sec": "clues",
+   "shot": "closeup",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "An infrared camera-trap frame style night image of a tiger walking between trees",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 32,
+   "sec": "clues",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger standing still inside the forest boundary at night, a distant wall behind it",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 33,
+   "sec": "bait",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "Goats tied as bait in a forest clearing at night",
+   "cam": "slow dolly in"
+  },
+  {
+   "n": 34,
+   "sec": "bait",
+   "shot": "closeup",
+   "mood": "high contrast with a single red accent",
+   "chars": [],
+   "scene": "Fresh raw meat on the ground inside a trap cage, untouched, flies around it",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 35,
+   "sec": "bait",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger watching from the bushes at the edge of a clearing, hidden, only its eyes visible",
+   "cam": "slow zoom"
+  },
+  {
+   "n": 36,
+   "sec": "bait",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Forest officers checking an empty cage with untouched bait in the morning, disappointed",
+   "cam": "handheld"
+  },
+  {
+   "n": 37,
+   "sec": "road",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "Vandalur to Kelambakkam road at dawn with an empty highway and a concrete divider, fog",
+   "cam": "slow dolly forward"
+  },
+  {
+   "n": 38,
+   "sec": "road",
+   "shot": "medium",
+   "mood": "tense red and orange tones",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger leaping over a concrete road divider, a white van stopped nearby, dawn light",
+   "cam": "slow-motion tracking"
+  },
+  {
+   "n": 39,
+   "sec": "road",
+   "shot": "closeup",
+   "mood": "tense red and orange tones",
+   "chars": [
+    "DRIVER"
+   ],
+   "scene": "A bus driver pressing the horn, terrified eyes, windscreen glow",
+   "cam": "push-in"
+  },
+  {
+   "n": 40,
+   "sec": "road",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger bounding back off the road into the dark forest edge",
+   "cam": "side tracking"
+  },
+  {
+   "n": 41,
+   "sec": "road",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [],
+   "scene": "Closed school gates in Vandalur with a police van parked outside, empty street",
+   "cam": "slow pan"
+  },
+  {
+   "n": 42,
+   "sec": "road",
+   "shot": "wide",
+   "mood": "natural warm daylight",
+   "chars": [
+    "COP"
+   ],
+   "scene": "Police and officials with loudspeakers asking villagers to stay indoors, empty village lane",
+   "cam": "slow dolly"
+  },
+  {
+   "n": 43,
+   "sec": "pressure",
+   "shot": "wide",
+   "mood": "natural warm daylight",
+   "chars": [],
+   "scene": "Madras High Court building exterior in the morning, Chennai",
+   "cam": "slow crane down"
+  },
+  {
+   "n": 44,
+   "sec": "pressure",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Two kumki elephants arriving by truck at a forest camp, mahouts unloading them",
+   "cam": "slow pan"
+  },
+  {
+   "n": 45,
+   "sec": "pressure",
+   "shot": "wide",
+   "mood": "natural warm daylight",
+   "chars": [],
+   "scene": "Hundreds of commandos, police and forest staff assembling in a clearing at dawn",
+   "cam": "slow crane up"
+  },
+  {
+   "n": 46,
+   "sec": "pressure",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [],
+   "scene": "Workers raising a tall green netting fence along a campus wall",
+   "cam": "slow dolly"
+  },
+  {
+   "n": 47,
+   "sec": "pressure",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A control room wall of camera-trap photos with many screens glowing",
+   "cam": "slow orbit"
+  },
+  {
+   "n": 48,
+   "sec": "pressure",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger moving through the forest, seen from a distant camera trap angle, tiny among trees",
+   "cam": "slow zoom in"
+  },
+  {
+   "n": 49,
+   "sec": "firstdart",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "VET"
+   ],
+   "scene": "A veterinarian on an elevated platform before dawn aiming a dart rifle into the forest, silhouette",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 50,
+   "sec": "firstdart",
+   "shot": "closeup",
+   "mood": "high contrast with a single red accent",
+   "chars": [
+    "VET"
+   ],
+   "scene": "A finger on the trigger of a tranquilliser rifle, tense, dawn grey",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 51,
+   "sec": "firstdart",
+   "shot": "medium",
+   "mood": "tense red and orange tones",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger startled, a dart hanging from its right shoulder, mid-turn",
+   "cam": "slow-motion"
+  },
+  {
+   "n": 52,
+   "sec": "firstdart",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger crashing into thick bushes at dawn, leaves flying",
+   "cam": "tracking"
+  },
+  {
+   "n": 53,
+   "sec": "firstdart",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Officers staring at the empty bushes, hands on heads, grey morning",
+   "cam": "slow pull-out"
+  },
+  {
+   "n": 54,
+   "sec": "saturday",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A search team in a thin line through thick undergrowth at dusk, torches",
+   "cam": "slow dolly"
+  },
+  {
+   "n": 55,
+   "sec": "saturday",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "An officer spreading a hand-drawn map across a jeep bonnet at night with pins marking routes",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 56,
+   "sec": "saturday",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A night forest with tiny torch lights of many search teams scattered",
+   "cam": "slow crane up"
+  },
+  {
+   "n": 57,
+   "sec": "saturday",
+   "shot": "closeup",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "Tired eyes of a forest guard in torchlight, sweat, determination",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 58,
+   "sec": "climax",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "The forest before sunrise, first grey light, tension, silent",
+   "cam": "slow dolly forward"
+  },
+  {
+   "n": 59,
+   "sec": "climax",
+   "shot": "closeup",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A monitor showing a moving heat signature, an officer's finger pointing at it",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 60,
+   "sec": "climax",
+   "shot": "medium",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [
+    "VET"
+   ],
+   "scene": "A veterinarian raising a dart rifle in blue pre-dawn light, steady breathing",
+   "cam": "slow orbit"
+  },
+  {
+   "n": 61,
+   "sec": "climax",
+   "shot": "medium",
+   "mood": "high contrast with a single red accent",
+   "chars": [
+    "TIGER"
+   ],
+   "scene": "A tiger staggering and sinking to the ground in the forest, dart mark on its shoulder",
+   "cam": "slow-motion"
+  },
+  {
+   "n": 62,
+   "sec": "climax",
+   "shot": "wide",
+   "mood": "tense red and orange tones",
+   "chars": [
+    "OFFICER",
+    "VET"
+   ],
+   "scene": "Officers and veterinarians running through the forest toward a fallen tiger",
+   "cam": "tracking behind"
+  },
+  {
+   "n": 63,
+   "sec": "climax",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Men lifting a sedated tiger onto a stretcher, carefully, ropes",
+   "cam": "slow orbit"
+  },
+  {
+   "n": 64,
+   "sec": "climax",
+   "shot": "wide",
+   "mood": "warm golden light",
+   "chars": [],
+   "scene": "A cage door closing on a sedated tiger inside a transport truck, first sunlight",
+   "cam": "slow pull-out"
+  },
+  {
+   "n": 65,
+   "sec": "climax",
+   "shot": "medium",
+   "mood": "warm golden light",
+   "chars": [
+    "VET"
+   ],
+   "scene": "A veterinarian giving an intravenous drip to a sedated tiger, calm professional scene",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 66,
+   "sec": "ending",
+   "shot": "wide",
+   "mood": "natural warm daylight",
+   "chars": [],
+   "scene": "Vandalur zoological park entrance reopening in morning light, calm",
+   "cam": "slow crane up"
+  },
+  {
+   "n": 67,
+   "sec": "ending",
+   "shot": "medium",
+   "mood": "natural warm daylight",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Officers inspecting a damaged cage lock at the rescue centre",
+   "cam": "slow orbit"
+  },
+  {
+   "n": 68,
+   "sec": "ending",
+   "shot": "closeup",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "A heavy cage lock mechanism, rusted and broken, extreme close-up",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 69,
+   "sec": "ending",
+   "shot": "wide",
+   "mood": "cold blue and teal tones, deep shadows",
+   "chars": [],
+   "scene": "An empty cage under a grey sky, the question hanging",
+   "cam": "slow pull-out"
   }
  ]
 }
