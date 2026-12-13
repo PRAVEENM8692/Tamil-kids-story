@@ -76,7 +76,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         lines = ["".join(f"{{\\kf{max(1, int(round((e - a) * 100 * (len(w) + 1) / tot)))}}}{w} " for w in ln).rstrip() for ln in wrap(words)]
         ass += f"Dialogue: 0,{ts(a - t0)},{ts(min(e, t1) - t0)},cap,,0,0,0,,{{\\fad(120,120)\\blur3}}" + "\\N".join(lines) + "\n"
     af = f"{OUT}/{sp['id']}.ass"; open(af, "w", encoding="utf-8").write(ass)
-    fc = ("[0:v]scale=-2:1920:flags=lanczos,unsharp=5:5:0.8:3:3:0.4,crop=1080:1920:x='(iw-1080)/2+150*sin(2*PI*t/10)':y=0,eq=contrast=1.06:saturation=1.1,vignette=PI/5[bg];"
+    fc = ("[0:v]scale=-2:1920:flags=lanczos,unsharp=5:5:0.8:3:3:0.4,crop=1080:1920:x='(iw-1080)/2+150*sin(2*PI*t/10)':y=0,setsar=1,eq=contrast=1.06:saturation=1.1,vignette=PI/5[bg];"
           "[1:v]scale=220:-1,format=rgba,colorchannelmixer=aa=0.5[lg];[bg][lg]overlay=W-w-40:H-h-300,"
           f"ass={af}:fontsdir={FONTSDIR},format=yuv420p[v];[0:a]afade=t=in:d=0.3,afade=t=out:st={t1 - t0 - 0.5:.2f}:d=0.5[a]")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t0:.2f}", "-t", f"{t1 - t0:.2f}", "-i", VIDEO, "-i", HLOGO, "-filter_complex", fc, "-map", "[v]", "-map", "[a]",
