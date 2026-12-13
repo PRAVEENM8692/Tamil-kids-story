@@ -1,0 +1,56 @@
+name: Crime Short (new full-screen style)
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        description: "case folder name under crime/ (needs crime/<case>/shorts.json and a built video-<case> branch)"
+        default: "uthra"
+      narrator:
+        description: "closing line voice: gemini = Charon (default)"
+        default: "gemini"
+      lang:
+        description: "caption language of the Shorts: ta (default) or en"
+        default: "ta"
+permissions:
+  contents: write
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      CASE: ${{ github.event.inputs.case }}
+      FONT: Noto Sans Tamil
+      FONTSDIR: /usr/share/fonts/truetype/noto
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      MYVOICE_KEY: ${{ secrets.MYVOICE_KEY }}
+      NARRATOR: ${{ github.event.inputs.narrator || 'gemini' }}
+      OUTRO_VOICE: /tmp/outro_voice.mp3
+      SUBS_LANG: ${{ github.event.inputs.lang || 'ta' }}
+      OUTRO_TEXT: ${{ (github.event.inputs.lang || 'ta') == 'en' && 'Watch the full video\\Nlink in the related video' || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg fonts-noto-core libass9
+          pip install requests numpy
+      - name: My own AI voice (decrypt reference, install voice tools)
+        if: ${{ (github.event.inputs.narrator || 'gemini') == 'myvoice' }}
+        run: bash crime/myvoice_setup.sh
+      - name: Closing voice line for the Shorts
+        run: |
+          if [ "$SUBS_LANG" = en ]; then python3 crime/outro_voice.py /tmp/outro_voice.mp3 "Watch the full video. The link is in the related video."; else python3 crime/outro_voice.py /tmp/outro_voice.mp3 "முழுமையான வீடியோவுக்கு ரிலேட்டட் லிங்கைப் பார்க்கவும்."; fi
+      - name: Get the finished episode
+        run: |
+          mkdir -p ep
+          git fetch -q --depth 1 origin video-${CASE} && git --work-tree=ep checkout FETCH_HEAD -- . && git reset -q
+      - run: python3 crime/shorts2.py ${CASE} ep/${CASE}.mp4 out
+      - name: Save the Shorts to the shorts-${CASE} branch
+        run: |
+          mkdir /tmp/sh && cp out/*.mp4 /tmp/sh/
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan shorts-${CASE} && git rm -rfq . && cp /tmp/sh/*.mp4 . && git add *.mp4
+          git commit -qm "${CASE} shorts" && git push -f origin shorts-${CASE}
