@@ -1,0 +1,41 @@
+name: Crime Shorts New Style Sample
+on:
+  workflow_dispatch:
+    inputs:
+      case:
+        default: "kallakurichi"
+      start:
+        default: "236"
+      dur:
+        default: "16"
+permissions:
+  contents: write
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg fonts-noto-core libass9
+          mkdir -p ~/.fonts
+          curl -sL "https://github.com/google/fonts/raw/main/ofl/anektamil/AnekTamil%5Bwdth%2Cwght%5D.ttf" -o ~/.fonts/AnekTamil.ttf || true
+          curl -sL "https://github.com/google/fonts/raw/main/ofl/muktamalar/MuktaMalar-Bold.ttf" -o ~/.fonts/MuktaMalar-Bold.ttf || true
+          fc-cache -f; fc-list | grep -iE "anek ?tamil|mukta ?malar" | head -3 || true
+      - name: Get the finished episode
+        run: |
+          mkdir -p ep
+          git fetch -q --depth 1 origin video-${{ github.event.inputs.case }} && git --work-tree=ep checkout FETCH_HEAD -- . && git reset -q
+      - run: |
+          C=${{ github.event.inputs.case }}; S=${{ github.event.inputs.start }}; D=${{ github.event.inputs.dur }}
+          mkdir -p out
+          python3 crime/shorts_sample.py ep/$C.mp4 crime/$C/subs_ta.srt $S $D out/A_noto_gold.mp4 "Noto Sans Tamil" gold
+          python3 crime/shorts_sample.py ep/$C.mp4 crime/$C/subs_ta.srt $S $D out/B_anek_cyan.mp4 "Anek Tamil" cyan || true
+          python3 crime/shorts_sample.py ep/$C.mp4 crime/$C/subs_ta.srt $S $D out/C_muktamalar_gold.mp4 "Mukta Malar" gold || true
+      - name: Save to branch
+        run: |
+          mkdir /tmp/sh && cp out/*.mp4 /tmp/sh/
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan shorts-sample && git rm -rfq . && cp /tmp/sh/*.mp4 . && git add *.mp4
+          git commit -qm "sample" && git push -f origin shorts-sample
