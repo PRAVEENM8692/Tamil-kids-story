@@ -18,7 +18,7 @@ def save(): json.dump(res, open(f"{OUT}/result.json", "w"), indent=1)
 tb = time.time()
 sh("cd /tmp && git clone -q --depth 1 https://github.com/leejet/stable-diffusion.cpp sd && cd sd && git submodule update -q --init --depth 1 ggml", check=True)
 arch = "60" if "P100" in res["gpu"] else "75"
-r = sh(f"cd /tmp/sd && cmake -B build -DSD_CUDA=ON -DCMAKE_CUDA_ARCHITECTURES={arch} -DSD_WEBP=OFF -DSD_WEBM=OFF -DSD_OPENSSL=OFF -DCMAKE_BUILD_TYPE=Release > /tmp/cmake.log 2>&1 && cmake --build build --target sd-cli -j4 > /tmp/build.log 2>&1")
+r = sh(f"cd /tmp/sd && cmake -B build -DSD_CUDA=ON -DSD_CUDA_CUTLASS_PATH= -DCMAKE_CUDA_ARCHITECTURES={arch} -DSD_WEBP=OFF -DSD_WEBM=OFF -DSD_OPENSSL=OFF -DCMAKE_BUILD_TYPE=Release > /tmp/cmake.log 2>&1 && cmake --build build --target sd-cli -j4 > /tmp/build.log 2>&1")
 if r.returncode:
     sh("tail -60 /tmp/cmake.log; tail -80 /tmp/build.log"); res["error"] = "sd.cpp CUDA build failed"; save(); sys.exit(1)
 CLI = glob.glob("/tmp/sd/build/bin/sd-cli*")[0]; res["build_sec"] = round(time.time() - tb); log("built", CLI)
