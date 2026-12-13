@@ -1,0 +1,84 @@
+name: Crime Kaggle H3 Test (free GPU, MiniMax H3 GGUF)
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode folder (e.g. lalitha2)"
+        default: "lalitha2"
+      pics:
+        description: "picture numbers, e.g. 4,14"
+        default: "4,14"
+      size:
+        description: "WxH"
+        default: "832x480"
+      frames:
+        description: "frames at 24 fps (97 = 4 s, 121 = 5 s)"
+        default: "97"
+permissions:
+  contents: write
+jobs:
+  kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U kaggle
+      - name: Kaggle auth (old json key or new KGAT token)
+        run: |
+          case "$KAGGLE_KEY" in KGAT_*) echo "KAGGLE_API_TOKEN=$KAGGLE_KEY" >> $GITHUB_ENV;; esac
+          mkdir -p ~/.kaggle && printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json && chmod 600 ~/.kaggle/kaggle.json
+      - name: Prepare kernel
+        env:
+          SIZE: ${{ github.event.inputs.size }}
+          FRAMES: ${{ github.event.inputs.frames }}
+          EPISODE: ${{ github.event.inputs.episode }}
+          PICS: ${{ github.event.inputs.pics }}
+        run: |
+          test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
+          mkdir -p /tmp/k && cp crime/kaggle_h3/* /tmp/k/
+          python - <<'PY'
+          import json, os
+          w, h = os.environ["SIZE"].lower().split("x")
+          cfg = {"w": int(w), "h": int(h), "frames": int(os.environ["FRAMES"])}
+          ep = os.environ.get("EPISODE")
+          if ep:
+              sc = json.load(open(f"crime/{ep}/scenes.json"))
+              shots = {x["n"]: x for x in sc["shots"]}
+              nums = []
+              for part in (os.environ.get("PICS") or "1-%d" % max(shots)).split(","):
+                  a, _, b = part.partition("-"); nums += range(int(a), int(b or a) + 1)
+              base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/pics-{ep}"
+              cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": f"{base}/{n:02d}.jpg",
+                               "prompt": sc["style"] + shots[n]["scene"] + ", " + shots[n].get("mood", "") +
+                                         ", natural realistic motion, slow cinematic camera move, keep the same people, faces and art style as the first frame, no text, no subtitles"} for n in nums if n in shots]
+          p = "/tmp/k/h3_test.py"; s = open(p).read()
+          open(p, "w").write(s.replace("cfg = {}  # __CFG__", "cfg = " + json.dumps(cfg)))
+          m = "/tmp/k/kernel-metadata.json"; s = open(m).read()
+          open(m, "w").write(s.replace("KAGGLE_USER", os.environ["KAGGLE_USERNAME"]))
+          print(cfg)
+          PY
+      - name: Push and run on Kaggle GPU
+        run: |
+          kaggle kernels push -p /tmp/k
+          K="$KAGGLE_USERNAME/h3-video-test"
+          sleep 60
+          for i in $(seq 1 330); do
+            S=$(kaggle kernels status "$K" 2>&1 || true); echo "$(date +%T) $S"
+            echo "$S" | grep -qiE 'complete' && break
+            if echo "$S" | grep -qi 'queued'; then Q=$((${Q:-0}+1)); [ $Q -ge 40 ] && { echo "Still QUEUED after 40 min: Kaggle gave no GPU (check phone verification / weekly GPU quota)"; exit 1; }; fi
+            echo "$S" | grep -qiE 'error|cancel' && { kaggle kernels output "$K" -p out || true; cat out/*.log 2>/dev/null | tail -80; exit 1; }
+            sleep 60
+          done
+          kaggle kernels output "$K" -p out
+          ls -laR out; cat out/out/result.json 2>/dev/null || find out -name result.json -exec cat {} \;
+      - name: Save to the h3-out branch
+        if: always()
+        run: |
+          mkdir -p /tmp/s; find out -type f \( -name '*.mp4' -o -name '*.json' -o -name '*.log' \) -exec cp {} /tmp/s/ \; 2>/dev/null || true
+          ls /tmp/s/* >/dev/null 2>&1 || exit 0
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan h3-out && git rm -rfq . && cp /tmp/s/* . && git add -A
+          git commit -qm "kaggle h3 test" && git push -f origin h3-out
