@@ -1,0 +1,119 @@
+{
+ "gpu": "Tesla T4, 15360 MiB\nTesla T4, 15360 MiB",
+ "build_sec": 3272,
+ "devices": [
+  "CUDA0",
+  "CUDA1",
+  "CPU"
+ ],
+ "backend": "--backend te=CUDA1,diffusion=CUDA0,vae=CUDA0",
+ "download_sec": 131,
+ "vandalurtiger_19": {
+  "mode": "turbo8",
+  "sec": 900,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_20": {
+  "mode": "turbo8",
+  "sec": 886,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_21": {
+  "mode": "turbo8",
+  "sec": 886,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_22": {
+  "mode": "turbo8",
+  "sec": 884,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_23": {
+  "mode": "turbo8",
+  "sec": 884,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_24": {
+  "mode": "turbo8",
+  "sec": 883,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_25": {
+  "mode": "turbo8",
+  "sec": 885,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_26": {
+  "mode": "turbo8",
+  "sec": 884,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_27": {
+  "mode": "turbo8",
+  "sec": 884,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_28": {
+  "mode": "turbo8",
+  "sec": 883,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_29": {
+  "mode": "turbo8",
+  "sec": 886,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_30": {
+  "mode": "turbo8",
+  "sec": 886,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_31": {
+  "mode": "turbo8",
+  "sec": 886,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_32": {
+  "mode": "turbo8",
+  "sec": 885,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_33": {
+  "mode": "turbo8",
+  "sec": 885,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_34": {
+  "mode": "turbo8",
+  "sec": 885,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_35": {
+  "mode": "turbo8",
+  "sec": 886,
+  "frames": 97,
+  "size": "832x480"
+ },
+ "vandalurtiger_36": {
+  "mode": "turbo8",
+  "sec": 884,
+  "frames": 97,
+  "size": "832x480"
+ }
+}

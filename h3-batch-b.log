@@ -1,0 +1,118 @@
+[{"stream_name":"stdout","time":1.189871988,"data":"[    0.0s] GPU Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.189929373,"data":"Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":1.189935028,"data":"[    0.0s] $ free -g; df -h /kaggle/tmp /tmp /kaggle/working 2\u003e/dev/null\n"}
+,{"stream_name":"stdout","time":1.234868687,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.234905968,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.234911391,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":1.238834198,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.238858022,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.238861961,"data":"/dev/loop2       20G  140K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.239348225,"data":"[    0.1s] $ cd /tmp \u0026\u0026 git clone -q --depth 1 https://github.com/leejet/stable-diffusion.cpp sd \u0026\u0026 cd sd \u0026\u0026 git submodule update -q --init --depth 1 ggml\n"}
+,{"stream_name":"stdout","time":47.457481551,"data":"[   46.3s] libcuda candidates ['/usr/local/nvidia/lib64/libcuda.so', '/usr/local/nvidia/lib64/libcuda.so.1', '/usr/local/nvidia/lib64/libcuda.so.580.178.04', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.1', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so', '/root/.julia/artifacts/5bf47e8b1f0daf3dafb58ff7f319899fecdd4372/lib/libcuda.so.610.57.04', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.1', '/root/.julia/artifacts/2c8e4324b86fc70a7c041ce8dc72b5f9b41a7a98/lib/libcuda.so.610.43.02']\n"}
+,{"stream_name":"stdout","time":47.457724346,"data":"[   46.3s] $ nvcc --version | tail -2\n"}
+,{"stream_name":"stdout","time":47.475545002,"data":"Cuda compilation tools, release 13.0, V13.0.88\n"}
+,{"stream_name":"stdout","time":47.475568572,"data":"Build cuda_13.0.r13.0/compiler.36424714_0\n"}
+,{"stream_name":"stdout","time":47.47588535,"data":"[   46.3s] $ cd /tmp/sd \u0026\u0026 cmake -B build -DSD_CUDA=ON -DSD_CUDA_CUTLASS_PATH= -DCUDA_cuda_driver_LIBRARY=/tmp/cudastub/libcuda.so -DCMAKE_CUDA_ARCHITECTURES=75 -DSD_WEBP=OFF -DSD_WEBM=OFF -DSD_OPENSSL=OFF -DCMAKE_BUILD_TYPE=Release \u003e /tmp/cmake.log 2\u003e\u00261 \u0026\u0026 cmake --build build --target sd-cli -j4 \u003e /tmp/build.lo\n"}
+,{"stream_name":"stdout","time":3273.172412456,"data":"[ 3272.0s] built /tmp/sd/build/bin/sd-cli\n"}
+,{"stream_name":"stdout","time":3276.766441032,"data":"[ 3275.6s] devices ['CUDA0', 'CUDA1', 'CPU']\n"}
+,{"stream_name":"stdout","time":3276.766485038,"data":"[ 3275.6s] $ /usr/bin/python3 -m pip install -q -U huggingface_hub\n"}
+,{"stream_name":"stderr","time":3281.498335349,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":3281.498367662,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.7.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":3281.498372686,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.7.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":3281.498376105,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":3282.396856119,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":3412.627216447,"data":"[ 3411.5s] got dit 10.64 GiB\n"}
+,{"stream_name":"stdout","time":3412.63174777,"data":"[ 3411.5s] got te 12.2 GiB\n"}
+,{"stream_name":"stdout","time":3412.631761336,"data":"[ 3411.5s] got vae 4.85 GiB\n"}
+,{"stream_name":"stdout","time":3412.631765674,"data":"[ 3411.5s] got avae 0.56 GiB\n"}
+,{"stream_name":"stdout","time":3412.631769464,"data":"[ 3411.5s] got lora 1.82 GiB\n"}
+,{"stream_name":"stdout","time":3434.143713042,"data":"[ 3433.0s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":4334.505792918,"data":"[ 4333.4s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_19_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_19.mp4\n"}
+,{"stream_name":"stdout","time":4337.776336965,"data":"[ 4336.6s] vandalurtiger_19 done turbo8 900 s\n"}
+,{"stream_name":"stdout","time":4337.996456325,"data":"[ 4336.9s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":5223.763681671,"data":"[ 5222.6s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_20_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_20.mp4\n"}
+,{"stream_name":"stdout","time":5226.678882774,"data":"[ 5225.5s] vandalurtiger_20 done turbo8 886 s\n"}
+,{"stream_name":"stdout","time":5226.953118469,"data":"[ 5225.8s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":6112.513452743,"data":"[ 6111.4s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_21_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_21.mp4\n"}
+,{"stream_name":"stdout","time":6115.80899116,"data":"[ 6114.7s] vandalurtiger_21 done turbo8 886 s\n"}
+,{"stream_name":"stdout","time":6116.015632731,"data":"[ 6114.9s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":7000.270458817,"data":"[ 6999.1s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_22_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_22.mp4\n"}
+,{"stream_name":"stdout","time":7003.404855328,"data":"[ 7002.3s] vandalurtiger_22 done turbo8 884 s\n"}
+,{"stream_name":"stdout","time":7003.568688787,"data":"[ 7002.4s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":7887.713540184,"data":"[ 7886.6s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_23_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_23.mp4\n"}
+,{"stream_name":"stdout","time":7890.765231249,"data":"[ 7889.6s] vandalurtiger_23 done turbo8 884 s\n"}
+,{"stream_name":"stdout","time":7890.914724861,"data":"[ 7889.8s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":8774.102847438,"data":"[ 8773.0s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_24_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_24.mp4\n"}
+,{"stream_name":"stdout","time":8776.945091385,"data":"[ 8775.8s] vandalurtiger_24 done turbo8 883 s\n"}
+,{"stream_name":"stdout","time":8777.166507196,"data":"[ 8776.0s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":9661.9815924,"data":"[ 9660.8s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_25_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_25.mp4\n"}
+,{"stream_name":"stdout","time":9665.227765732,"data":"[ 9664.1s] vandalurtiger_25 done turbo8 885 s\n"}
+,{"stream_name":"stdout","time":9665.410665744,"data":"[ 9664.3s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":10549.668066848,"data":"[10548.5s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_26_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_26.mp4\n"}
+,{"stream_name":"stdout","time":10552.623465744,"data":"[10551.5s] vandalurtiger_26 done turbo8 884 s\n"}
+,{"stream_name":"stdout","time":10552.854239302,"data":"[10551.7s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":11437.349129476,"data":"[11436.2s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_27_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_27.mp4\n"}
+,{"stream_name":"stdout","time":11440.326219092,"data":"[11439.2s] vandalurtiger_27 done turbo8 884 s\n"}
+,{"stream_name":"stdout","time":11440.530939549,"data":"[11439.4s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":12323.969765199,"data":"[12322.8s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_28_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_28.mp4\n"}
+,{"stream_name":"stdout","time":12327.342877679,"data":"[12326.2s] vandalurtiger_28 done turbo8 883 s\n"}
+,{"stream_name":"stdout","time":12327.512870352,"data":"[12326.4s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":13213.57156619,"data":"[13212.4s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_29_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_29.mp4\n"}
+,{"stream_name":"stdout","time":13216.594017926,"data":"[13215.4s] vandalurtiger_29 done turbo8 886 s\n"}
+,{"stream_name":"stdout","time":13216.780550593,"data":"[13215.6s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":14102.295887027,"data":"[14101.1s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_30_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_30.mp4\n"}
+,{"stream_name":"stdout","time":14105.641692531,"data":"[14104.5s] vandalurtiger_30 done turbo8 886 s\n"}
+,{"stream_name":"stdout","time":14105.93336557,"data":"[14104.8s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":14991.674865434,"data":"[14990.5s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_31_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_31.mp4\n"}
+,{"stream_name":"stdout","time":14994.89186215,"data":"[14993.7s] vandalurtiger_31 done turbo8 886 s\n"}
+,{"stream_name":"stdout","time":14995.05362618,"data":"[14993.9s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":15880.184226062,"data":"[15879.0s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_32_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_32.mp4\n"}
+,{"stream_name":"stdout","time":15883.458240695,"data":"[15882.3s] vandalurtiger_32 done turbo8 885 s\n"}
+,{"stream_name":"stdout","time":15883.692846827,"data":"[15882.5s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":16769.052428708,"data":"[16767.9s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_33_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_33.mp4\n"}
+,{"stream_name":"stdout","time":16772.222564311,"data":"[16771.1s] vandalurtiger_33 done turbo8 885 s\n"}
+,{"stream_name":"stdout","time":16772.429962437,"data":"[16771.3s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":17657.32974519,"data":"[17656.2s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_34_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_34.mp4\n"}
+,{"stream_name":"stdout","time":17660.192762525,"data":"[17659.0s] vandalurtiger_34 done turbo8 885 s\n"}
+,{"stream_name":"stdout","time":17660.393792467,"data":"[17659.2s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":18546.547070461,"data":"[18545.4s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_35_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_35.mp4\n"}
+,{"stream_name":"stdout","time":18549.932654255,"data":"[18548.8s] vandalurtiger_35 done turbo8 886 s\n"}
+,{"stream_name":"stdout","time":18550.14220983,"data":"[18549.0s] $ /tmp/sd/build/bin/sd-cli -M vid_gen --diffusion-model /tmp/models/minimax_h3_fl2va_pruned-Q4_K_M.gguf --llm /tmp/models/qwen3vl_32b_minimax_h3-Q2_K_M.gguf --vae /tmp/models/vae/minimax_h3_video_vae_fp16.safetensors --audio-vae /tmp/models/vae/minimax_h3_audio_vae_fp32.safetensors --backend te=CUDA1,\n"}
+,{"stream_name":"stdout","time":19434.190835566,"data":"[19433.0s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_36_turbo8.avi -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_36.mp4\n"}
+,{"stream_name":"stdout","time":19437.401337895,"data":"[19436.3s] vandalurtiger_36 done turbo8 884 s\n"}
+,{"stream_name":"stdout","time":19437.404785858,"data":"[19436.3s] $ nvidia-smi; free -g\n"}
+,{"stream_name":"stdout","time":19437.458900229,"data":"Mon Dec 14 02:12:51 2026       \n"}
+,{"stream_name":"stdout","time":19437.458924433,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19437.458929934,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":19437.458936618,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19437.458944536,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":19437.458947557,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":19437.458950617,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":19437.458953565,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":19437.501453108,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":19437.501475237,"data":"| N/A   72C    P8             18W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":19437.501480766,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":19437.501486886,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19437.501494801,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":19437.501497871,"data":"| N/A   48C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":19437.501500924,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":19437.501503986,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":19437.502028911,"data":"\n"}
+,{"stream_name":"stdout","time":19437.502043054,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19437.502047577,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":19437.502051271,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":19437.502054889,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":19437.502058812,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":19437.503484917,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":19437.503498806,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":19437.93932303,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":19437.939363321,"data":"Mem:              31           1          17           0          12          29\n"}
+,{"stream_name":"stdout","time":19437.939367141,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":19437.939967196,"data":"[19436.8s] all done\n"}
+,{"stream_name":"stderr","time":19440.619430733,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":19440.619461634,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":19440.956088043,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":19440.956112575,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":19442.840222268,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19443.897083191,"data":"[NbConvertApp] Writing 326526 bytes to __results__.html\n"}
+]
