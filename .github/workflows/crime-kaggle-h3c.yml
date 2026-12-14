@@ -17,6 +17,9 @@ on:
       instances:
         description: "ComfyUI servers side by side (1 or 2, one per T4)"
         default: "1"
+      control_pics:
+        description: "pictures to ALSO make with ControlNet, using the existing clip of the same number (branch clips-<episode>) as the camera/layout reference"
+        default: "40"
       slug:
         description: "Kaggle kernel name (use a different one per parallel session)"
         default: "h3-comfy"
@@ -44,6 +47,7 @@ jobs:
           PICS: ${{ github.event.inputs.pics }}
           SLUG: ${{ github.event.inputs.slug }}
           INSTANCES: ${{ github.event.inputs.instances }}
+          CONTROL_PICS: ${{ github.event.inputs.control_pics }}
         run: |
           test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
           mkdir -p /tmp/k && cp crime/kaggle_h3c/* /tmp/k/
@@ -62,6 +66,12 @@ jobs:
               cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": f"{base}/{n:02d}.jpg",
                                "prompt": sc["style"] + shots[n]["scene"] + ", " + shots[n].get("mood", "") +
                                          ", natural realistic motion, slow cinematic camera move, keep the same people, faces and art style as the first frame, no text, no subtitles"} for n in nums if n in shots]
+          cp = [int(x) for x in (os.environ.get("CONTROL_PICS") or "").split(",") if x.strip()]
+          if ep and cp:
+              for n in cp:
+                  if n in shots:
+                      cfg["clips"].append({"name": f"{ep}_{n:02d}_cn", "image_url": f"{base}/{n:02d}.jpg", "control_url": f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/clips-{ep}/{n:02d}.mp4",
+                                           "prompt": sc["style"] + shots[n]["scene"] + ", " + shots[n].get("mood", "") + ", natural realistic motion, keep the same people, faces and art style as the first frame, no text, no subtitles"})
           p = "/tmp/k/h3_comfy.py"; s = open(p).read()
           open(p, "w").write(s.replace("cfg = {}  # __CFG__", "cfg = " + json.dumps(cfg)))
           m = "/tmp/k/kernel-metadata.json"; s = open(m).read()

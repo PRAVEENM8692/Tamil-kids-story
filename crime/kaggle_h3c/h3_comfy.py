@@ -38,6 +38,7 @@ F = {
   "vae":  ("Comfy-Org/MiniMax-H3", "vae/minimax_h3_video_vae_fp16.safetensors", "vae"),
   "avae": ("Comfy-Org/MiniMax-H3", "vae/minimax_h3_audio_vae_fp32.safetensors", "vae"),
   "lora": ("Comfy-Org/MiniMax-H3", "loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors", "loras"),
+  "cn":   ("Comfy-Org/MiniMax-H3", "model_patches/minimax_h3_fun_controlnet_union_pruned_int8_convrot.safetensors", "model_patches"),
 }
 P = {}
 def dl(k):
@@ -45,7 +46,7 @@ def dl(k):
     p = hf_hub_download(repo, fn, local_dir="/tmp/hfdl"); dst = f"{d}/{os.path.basename(fn)}"
     if not os.path.exists(dst): os.symlink(p, dst)
     return os.path.basename(fn)
-with ThreadPoolExecutor(5) as ex:
+with ThreadPoolExecutor(6) as ex:
     futs = {k: ex.submit(dl, k) for k in F}
     for k, f in futs.items():
         try: P[k] = f.result(); log("got", k, P[k])
@@ -69,7 +70,7 @@ for i in range(N):
     if not ok: sh("tail -40 /tmp/comfy_%d.log" % i); shutil.copy(f"/tmp/comfy_{i}.log", OUT); res["error"] = "comfy did not start"; save(); sys.exit(1)
 
 W, H = cfg.get("w", 832), cfg.get("h", 480); FR = cfg.get("frames", 97)
-def graph(prompt, seed, te_mode, image):
+def graph(prompt, seed, te_mode, image, control=""):
     g = {
       "1": {"class_type": "UnetLoaderGGUF", "inputs": {"unet_name": P["unet"]}},
       "2": {"class_type": "LoraLoaderModelOnly", "inputs": {"model": ["1", 0], "lora_name": P["lora"], "strength_model": 1}},
@@ -87,12 +88,23 @@ def graph(prompt, seed, te_mode, image):
       "15": {"class_type": "SaveVideo", "inputs": {"video": ["14", 0], "filename_prefix": "h3c/clip", "format": "auto", "codec": "auto"}},
       "20": {"class_type": "LoadImage", "inputs": {"image": image}},
     }
+    if control:   # petti / reference video -> Fun ControlNet (edges), no turbo LoRA, 20 steps (as in MiniMax-H3-Studio)
+        g["30"] = {"class_type": "ModelPatchLoader", "inputs": {"name": P["cn"]}}
+        g["31"] = {"class_type": "LoadVideo", "inputs": {"file": control}}
+        g["32"] = {"class_type": "GetVideoComponents", "inputs": {"video": ["31", 0]}}
+        g["33"] = {"class_type": "MiniMaxH3FunControlNetApply", "inputs": {"model": ["1", 0], "model_patch": ["30", 0], "vae": ["4", 0], "strength": 0.6, "start_percent": 0.0, "end_percent": 0.5, "control_video": ["32", 0]}}
+        g["9"]["inputs"]["model"] = ["33", 0]; g["9"]["inputs"]["steps"] = 20
+        g["10"]["inputs"]["model"] = ["33", 0]
     g["3"] = ({"class_type": "CLIPLoaderGGUF", "inputs": {"clip_name": P["te"], "type": "minimax"}} if te_mode == "gguf"
               else {"class_type": "CLIPLoader", "inputs": {"clip_name": P["te"], "type": "minimax", "device": "default"}})
     return g
 def run_one(port, c, te_mode):
     img = f"/tmp/comfy/input/{c['name']}.jpg"; urllib.request.urlretrieve(c["image_url"], img)
-    body = json.dumps({"prompt": graph(c["prompt"].replace('"', "'"), 42, te_mode, f"{c['name']}.jpg"), "client_id": str(uuid.uuid4())}).encode()
+    ctl = ""
+    if c.get("control_url"):   # edge video (canny) made from a reference clip, same size as the generation
+        src = f"/tmp/{c['name']}_src.mp4"; urllib.request.urlretrieve(c["control_url"], src); ctl = f"{c['name']}_cam.mp4"
+        sh(f'ffmpeg -nostdin -loglevel error -y -i {src} -an -vf "fps=24,scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},edgedetect=low=0.08:high=0.22,format=yuv420p" -frames:v {FR} -c:v libx264 -crf 14 /tmp/comfy/input/{ctl}')
+    body = json.dumps({"prompt": graph(c["prompt"].replace('"', "'"), 42, te_mode, f"{c['name']}.jpg", ctl), "client_id": str(uuid.uuid4())}).encode()
     try: r = urllib.request.urlopen(urllib.request.Request(f"http://127.0.0.1:{port}/prompt", body, {"Content-Type": "application/json"}), timeout=60)
     except urllib.error.HTTPError as e: return None, e.read().decode()[:1500]
     pid = json.load(r)["prompt_id"]
@@ -106,11 +118,12 @@ def run_one(port, c, te_mode):
                     p = f"/tmp/comfy/output/{v.get('subfolder','')}/{v['filename']}"
                     if p.endswith((".mp4", ".webm", ".avi", ".mkv")): return p, ""
             return None, "no video in outputs"
-clips = cfg.get("clips") or []
+allclips = cfg.get("clips") or []
+clips = [c for c in allclips if not c.get("control_url")]; ctlclips = [c for c in allclips if c.get("control_url")]
 te_mode = "gguf"; lock = threading.Lock()
-def worker(i):
+def worker(i, lst=None):
     global te_mode
-    for c in clips[i::N]:
+    for c in (lst if lst is not None else clips[i::N]):
         tc = time.time(); mode = te_mode
         p, err = run_one(8188 + i, c, mode)
         if not p and i == 0 and mode == "gguf":      # first clip failed: look at the error, try the safetensors text encoder name
@@ -118,8 +131,11 @@ def worker(i):
         res[c["name"]] = {"inst": i, "sec": round(time.time() - tc), "ok": bool(p), "err": err[:600] if not p else ""}
         if p: sh(f'ffmpeg -nostdin -loglevel error -y -i "{p}" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac {OUT}/{c["name"]}.mp4')
         log(c["name"], "inst", i, res[c["name"]]); save()
+tp = time.time()
 ths = [threading.Thread(target=worker, args=(i,)) for i in range(N)]
 [t.start() for t in ths]; [t.join() for t in ths]
+res["phase1_wall_sec"] = round(time.time() - tp); res["instances"] = N; save()
+if ctlclips: worker(0, ctlclips)
 for i in range(N): shutil.copy(f"/tmp/comfy_{i}.log", OUT)
 sh("nvidia-smi; free -g"); log("all done"); res["total_sec"] = round(time.time() - t0); save()
 for p in procs: p.terminate()
