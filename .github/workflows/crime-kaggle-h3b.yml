@@ -51,7 +51,7 @@ jobs:
           import json, os
           w, h = os.environ["SIZE"].lower().split("x")
           cfg = {"w": int(w), "h": int(h), "frames": int(os.environ["FRAMES"])}
-          if os.environ.get("SERIAL_ALL") == "yes": cfg["serial_all"] = True
+          if os.environ.get("SERIAL_ALL") == "yes": cfg["serial_all"] = 1
           ep = os.environ.get("EPISODE")
           if ep:
               sc = json.load(open(f"crime/{ep}/scenes.json"))
