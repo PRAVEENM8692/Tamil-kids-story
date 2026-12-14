@@ -1,0 +1,29 @@
+{
+ "gpu": "Tesla T4, 15360 MiB\nTesla T4, 15360 MiB",
+ "build_sec": 0,
+ "cached_build": true,
+ "devices": [
+  "CUDA0",
+  "CUDA1",
+  "CPU"
+ ],
+ "backend": "--backend te=CUDA1,diffusion=CUDA0,vae=CUDA0",
+ "download_sec": 134,
+ "mmap_flag": true,
+ "S_serial_turbo4": {
+  "clip": "vandalurtiger_05",
+  "sec": 437,
+  "ok": true
+ },
+ "P_parallel_turbo4": {
+  "wall_sec": 926,
+  "each_sec": {
+   "vandalurtiger_40": 906,
+   "vandalurtiger_41": 926
+  },
+  "ok": {
+   "vandalurtiger_40": true,
+   "vandalurtiger_41": true
+  }
+ }
+}
