@@ -34,7 +34,7 @@ from huggingface_hub import hf_hub_download
 from concurrent.futures import ThreadPoolExecutor
 F = {
   "unet": ("molbal/MiniMax-H3-GGUF", "minimax_h3_fl2va_pruned_fp8_Q4_0.gguf", "unet"),
-  "te":   ("leejet/MiniMax-H3-GGUF", "qwen3vl_32b_minimax_h3-Q2_K_M.gguf", "text_encoders"),
+  "te":   ("realrebelai/MiniMax-H3_GGUFs", "qwen3vl-32B-MiniMax-H3-Q2_K.gguf", "text_encoders"),   # llama.cpp-format Qwen3-VL TE (leejet file is sd.cpp format, ComfyUI-GGUF rejects it)
   "vae":  ("Comfy-Org/MiniMax-H3", "vae/minimax_h3_video_vae_fp16.safetensors", "vae"),
   "avae": ("Comfy-Org/MiniMax-H3", "vae/minimax_h3_audio_vae_fp32.safetensors", "vae"),
   "lora": ("Comfy-Org/MiniMax-H3", "loras/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors", "loras"),
