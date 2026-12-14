@@ -57,9 +57,9 @@ if "unet" not in P or "te" not in P: res["error"] = "model download failed"; sav
 # 3) start ComfyUI servers, one per T4
 procs = []
 for i in range(N):
-    env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(i))
+    env = dict(os.environ, CUDA_VISIBLE_DEVICES=str(i), PYTORCH_CUDA_ALLOC_CONF="expandable_segments:True")
     lf = open(f"/tmp/comfy_{i}.log", "w")
-    procs.append(subprocess.Popen([sys.executable, "main.py", "--listen", "127.0.0.1", "--port", str(8188 + i), "--lowvram", "--disable-auto-launch"], cwd="/tmp/comfy", env=env, stdout=lf, stderr=subprocess.STDOUT))
+    procs.append(subprocess.Popen([sys.executable, "main.py", "--listen", "127.0.0.1", "--port", str(8188 + i), "--lowvram", "--disable-smart-memory", "--disable-auto-launch"], cwd="/tmp/comfy", env=env, stdout=lf, stderr=subprocess.STDOUT))
 def up(port):
     for _ in range(240):
         try: urllib.request.urlopen(f"http://127.0.0.1:{port}/system_stats", timeout=2); return True
