@@ -19,7 +19,9 @@
   "tamil crime story",
   "solved crime files"
  ],
- "playlist": "New 2026 Cases",
+ "playlist": {
+  "title": "New 2026 Cases"
+ },
  "pinned_comment": "இந்தப் புலி தப்பியதற்கு யார் பொறுப்பு? கமெண்ட்டில் உங்கள் கருத்தைச் சொல்லுங்கள்.",
  "privacy": "private",
  "made_for_kids": false,
