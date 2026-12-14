@@ -17,6 +17,9 @@ on:
       slug:
         description: "Kaggle kernel name (use a different one per parallel session)"
         default: "h3-bench"
+      serial_all:
+        description: "yes = make every listed picture one after the other (turbo 4-step batch), no parallel phase"
+        default: "no"
 permissions:
   contents: write
 jobs:
@@ -40,6 +43,7 @@ jobs:
           EPISODE: ${{ github.event.inputs.episode }}
           PICS: ${{ github.event.inputs.pics }}
           SLUG: ${{ github.event.inputs.slug }}
+          SERIAL_ALL: ${{ github.event.inputs.serial_all }}
         run: |
           test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
           mkdir -p /tmp/k && cp crime/kaggle_h3b/* /tmp/k/
@@ -47,6 +51,7 @@ jobs:
           import json, os
           w, h = os.environ["SIZE"].lower().split("x")
           cfg = {"w": int(w), "h": int(h), "frames": int(os.environ["FRAMES"])}
+          if os.environ.get("SERIAL_ALL") == "yes": cfg["serial_all"] = True
           ep = os.environ.get("EPISODE")
           if ep:
               sc = json.load(open(f"crime/{ep}/scenes.json"))

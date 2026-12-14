@@ -86,7 +86,17 @@ def finish(c, avi):
 def freemem(): sh("free -g | head -2; nvidia-smi --query-gpu=memory.used --format=csv,noheader")
 
 # Phase S: one clip, turbo 4-step, normal two-card layout (text encoder on card 2) -> time per clip
-if clips:
+if clips and cfg.get("serial_all"):      # batch mode: every clip one after the other, turbo 4-step, normal two-card layout
+    res["batch"] = {}
+    for c in clips:
+        cmd, avi = cmd_for(c, BACKEND, "--offload-to-cpu"); tc = time.time()
+        r = sh(cmd); sec = round(time.time() - tc)
+        ok = r.returncode == 0 and finish(c, avi)
+        res["batch"][c["name"]] = {"sec": sec, "ok": bool(ok)}; log("clip done", c["name"], sec, ok)
+        if not ok: shutil.copy(f"/tmp/{c['name']}_t4.log", OUT); sh(f"tail -30 /tmp/{c['name']}_t4.log")
+        save()
+    clips = clips[:1]
+elif clips:
     c = clips[0]; cmd, avi = cmd_for(c, BACKEND, "--offload-to-cpu"); tc = time.time()
     r = sh(cmd); sec = round(time.time() - tc)
     ok = r.returncode == 0 and finish(c, avi)
