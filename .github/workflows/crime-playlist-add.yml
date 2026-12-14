@@ -1,0 +1,25 @@
+name: Crime Playlist Add
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "YouTube video id"
+      playlist_title:
+        description: "exact playlist title"
+        default: "புதிய 2026 வழக்குகள் | New 2026 Cases"
+permissions:
+  contents: read
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      VIDEO_ID: ${{ github.event.inputs.video_id }}
+      PLAYLIST_TITLE: ${{ github.event.inputs.playlist_title }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python crime/playlist_add.py
