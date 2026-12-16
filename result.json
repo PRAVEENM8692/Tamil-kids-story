@@ -1,0 +1,14 @@
+{
+ "gpu": "Tesla T4, 15360 MiB\nTesla T4, 15360 MiB",
+ "setup_sec": 45,
+ "download_sec": 132,
+ "phase1_wall_sec": 0,
+ "instances": 1,
+ "vandalurtiger_40_cn": {
+  "inst": 0,
+  "sec": 2074,
+  "ok": true,
+  "err": ""
+ },
+ "total_sec": 2296
+}

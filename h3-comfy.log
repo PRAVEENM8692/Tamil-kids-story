@@ -1,0 +1,82 @@
+[{"stream_name":"stdout","time":1.154061072,"data":"[    0.0s] $ free -g; df -h /kaggle/working /tmp | head -5\n"}
+,{"stream_name":"stdout","time":1.186863115,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":1.186881317,"data":"Mem:              31           1          25           0           4          30\n"}
+,{"stream_name":"stdout","time":1.18688452,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":1.192913349,"data":"Filesystem      Size  Used Avail Use% Mounted on\n"}
+,{"stream_name":"stdout","time":1.1929327,"data":"/dev/loop2       20G  140K   20G   1% /kaggle/working\n"}
+,{"stream_name":"stdout","time":1.192937702,"data":"overlay         8.0T  5.6T  2.5T  70% /\n"}
+,{"stream_name":"stdout","time":1.193288213,"data":"[    0.1s] $ cd /tmp \u0026\u0026 git clone -q --depth 1 --branch v0.43.0 https://github.com/Comfy-Org/ComfyUI.git comfy || git clone -q --depth 1 https://github.com/Comfy-Org/ComfyUI.git comfy\n"}
+,{"stream_name":"stderr","time":2.863041306,"data":"Note: switching to '426f5eea52a7ece1dd599fff4cb6cd1f352ddd24'.\n"}
+,{"stream_name":"stderr","time":2.8630870760000002,"data":"\n"}
+,{"stream_name":"stderr","time":2.863092823,"data":"You are in 'detached HEAD' state. You can look around, make experimental\n"}
+,{"stream_name":"stderr","time":2.863097899,"data":"changes and commit them, and you can discard any commits you make in this\n"}
+,{"stream_name":"stderr","time":2.863102049,"data":"state without impacting any branches by switching back to a branch.\n"}
+,{"stream_name":"stderr","time":2.863106209,"data":"\n"}
+,{"stream_name":"stderr","time":2.863110258,"data":"If you want to create a new branch to retain commits you create, you may\n"}
+,{"stream_name":"stderr","time":2.863113976,"data":"do so (now or later) by using -c with the switch command. Example:\n"}
+,{"stream_name":"stderr","time":2.863117631,"data":"\n"}
+,{"stream_name":"stderr","time":2.8631210449999998,"data":"  git switch -c \u003cnew-branch-name\u003e\n"}
+,{"stream_name":"stderr","time":2.863125043,"data":"\n"}
+,{"stream_name":"stderr","time":2.863128715,"data":"Or undo this operation with:\n"}
+,{"stream_name":"stderr","time":2.863132525,"data":"\n"}
+,{"stream_name":"stderr","time":2.86313591,"data":"  git switch -\n"}
+,{"stream_name":"stderr","time":2.8631394930000003,"data":"\n"}
+,{"stream_name":"stderr","time":2.86314666,"data":"Turn off this advice by setting config variable advice.detachedHead to false\n"}
+,{"stream_name":"stderr","time":2.863149471,"data":"\n"}
+,{"stream_name":"stdout","time":3.159594552,"data":"[    2.0s] $ cd /tmp/comfy \u0026\u0026 grep -v -i -E '^(torch|torchvision|torchaudio)([=\u003c\u003e~ ]|$)' requirements.txt \u003e /tmp/req.txt; pip install -q -r /tmp/req.txt 2\u003e\u00261 | tail -3\n"}
+,{"stream_name":"stdout","time":42.676343805,"data":"[   41.6s] $ cd /tmp/comfy/custom_nodes \u0026\u0026 git clone -q --depth 1 https://github.com/molbal/ComfyUI-GGUF.git \u0026\u0026 pip install -q gguf 2\u003e\u00261 | tail -1\n"}
+,{"stream_name":"stdout","time":46.118603487,"data":"[   45.0s] $ /usr/bin/python3 -m pip install -q -U huggingface_hub\n"}
+,{"stream_name":"stderr","time":49.381169269,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":49.381202463,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.7.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.381207169,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.7.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":49.381235435,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":50.269252684,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":178.000434131,"data":"[  176.9s] got unet minimax_h3_fl2va_pruned_fp8_Q4_0.gguf\n"}
+,{"stream_name":"stdout","time":178.000471071,"data":"[  176.9s] got te qwen3vl-32B-MiniMax-H3-Q2_K.gguf\n"}
+,{"stream_name":"stdout","time":178.000478044,"data":"[  176.9s] got vae minimax_h3_video_vae_fp16.safetensors\n"}
+,{"stream_name":"stdout","time":178.000612647,"data":"[  176.9s] got avae minimax_h3_audio_vae_fp32.safetensors\n"}
+,{"stream_name":"stdout","time":178.000624082,"data":"[  176.9s] got lora minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors\n"}
+,{"stream_name":"stdout","time":178.000630317,"data":"[  176.9s] got cn minimax_h3_fun_controlnet_union_pruned_int8_convrot.safetensors\n"}
+,{"stream_name":"stdout","time":222.055951606,"data":"[  220.9s] comfy 0 up\n"}
+,{"stream_name":"stdout","time":222.661408568,"data":"[  221.5s] $ ffmpeg -nostdin -loglevel error -y -i /tmp/vandalurtiger_40_cn_src.mp4 -an -vf \"fps=24,scale=640:384:force_original_aspect_ratio=increase,crop=640:384,edgedetect=low=0.08:high=0.22,format=yuv420p\" -frames:v 73 -c:v libx264 -crf 14 /tmp/comfy/input/vandalurtiger_40_cn_cam.mp4\n"}
+,{"stream_name":"stdout","time":2295.99328209,"data":"[ 2294.9s] $ ffmpeg -nostdin -loglevel error -y -i \"/tmp/comfy/output//vandalurtiger_40_cn_cam.mp4\" -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac /kaggle/working/out/vandalurtiger_40_cn.mp4\n"}
+,{"stream_name":"stderr","time":2296.896393882,"data":"[in#0 @ 0x57e84d766200] Error opening input: No such file or directory\n"}
+,{"stream_name":"stderr","time":2296.896891247,"data":"Error opening input file /tmp/comfy/output//vandalurtiger_40_cn_cam.mp4.\n"}
+,{"stream_name":"stderr","time":2296.897054379,"data":"Error opening input files: No such file or directory\n"}
+,{"stream_name":"stdout","time":2296.946319679,"data":"[ 2295.8s] vandalurtiger_40_cn inst 0 {'inst': 0, 'sec': 2074, 'ok': True, 'err': ''}\n"}
+,{"stream_name":"stdout","time":2296.947822243,"data":"[ 2295.8s] $ nvidia-smi; free -g\n"}
+,{"stream_name":"stdout","time":2297.011477274,"data":"Mon Dec 14 21:37:35 2026       \n"}
+,{"stream_name":"stdout","time":2297.011495277,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2297.01150092,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":2297.011505658,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2297.011510311,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":2297.011515315,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":2297.011519967,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":2297.011524554,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":2297.070812704,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":2297.070847751,"data":"| N/A   73C    P0             33W /   70W |     289MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":2297.070868671,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":2297.070875417,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2297.07088084,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":2297.070886275,"data":"| N/A   33C    P8             11W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":2297.070891735,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":2297.070897193,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":2297.071267115,"data":"\n"}
+,{"stream_name":"stdout","time":2297.071277601,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2297.071283166,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":2297.071287823,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":2297.071292509,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":2297.071297206,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":2297.07302422,"data":"|    0   N/A  N/A             225      C   /usr/bin/python3                        286MiB |\n"}
+,{"stream_name":"stdout","time":2297.073041485,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":2297.258855415,"data":"               total        used        free      shared  buff/cache   available\n"}
+,{"stream_name":"stdout","time":2297.258882694,"data":"Mem:              31          22           4           0           5           9\n"}
+,{"stream_name":"stdout","time":2297.258887678,"data":"Swap:              0           0           0\n"}
+,{"stream_name":"stdout","time":2297.259441594,"data":"[ 2296.1s] all done\n"}
+,{"stream_name":"stderr","time":2299.925342109,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2299.925377532,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2300.195450767,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2300.19547677,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2301.626884148,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2302.579373692,"data":"[NbConvertApp] Writing 335152 bytes to __results__.html\n"}
+]
