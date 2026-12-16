@@ -116,7 +116,7 @@ def run_one(port, c, te_mode):
             for o in h["outputs"].values():
                 for v in o.get("images", []) + o.get("videos", []) + o.get("gifs", []):
                     p = f"/tmp/comfy/output/{v.get('subfolder','')}/{v['filename']}"
-                    if p.endswith((".mp4", ".webm", ".avi", ".mkv")): return p, ""
+                    if p.endswith((".mp4", ".webm", ".avi", ".mkv")) and os.path.exists(p) and "_cam" not in v['filename'] and v.get('type','output') == 'output': return p, ""
             return None, "no video in outputs"
 allclips = cfg.get("clips") or []
 clips = [c for c in allclips if not c.get("control_url")]; ctlclips = [c for c in allclips if c.get("control_url")]
