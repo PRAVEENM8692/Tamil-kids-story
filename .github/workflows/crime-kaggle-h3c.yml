@@ -23,6 +23,9 @@ on:
       slug:
         description: "Kaggle kernel name (use a different one per parallel session)"
         default: "h3-comfy"
+      machine:
+        description: "optional Kaggle machine_shape, e.g. NvidiaTeslaP100 (empty = default T4 x2)"
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -48,6 +51,7 @@ jobs:
           SLUG: ${{ github.event.inputs.slug }}
           INSTANCES: ${{ github.event.inputs.instances }}
           CONTROL_PICS: ${{ github.event.inputs.control_pics }}
+          MACHINE: ${{ github.event.inputs.machine }}
         run: |
           test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
           mkdir -p /tmp/k && cp crime/kaggle_h3c/* /tmp/k/
@@ -80,6 +84,8 @@ jobs:
           st = subprocess.run(["kaggle", "datasets", "status", os.environ["KAGGLE_USERNAME"] + "/sd-cli-t4"], capture_output=True, text=True).stdout.lower()
           if "ready" in st:
               d = json.loads(s); d["dataset_sources"] = [os.environ["KAGGLE_USERNAME"] + "/sd-cli-t4"]; s = json.dumps(d, indent=1); print("using cached sd-cli dataset")
+          if os.environ.get("MACHINE"):
+              d = json.loads(s); d["machine_shape"] = os.environ["MACHINE"]; s = json.dumps(d, indent=1); print("machine_shape", os.environ["MACHINE"])
           open(m, "w").write(s)
           print(cfg)
           PY
