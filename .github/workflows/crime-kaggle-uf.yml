@@ -1,0 +1,98 @@
+name: Crime Kaggle H3 Ultra Fast (free GPU, 2-step, cached models)
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "episode folder"
+        default: "vandalurtiger"
+      pics:
+        description: "picture numbers, e.g. 5 (one clip = test)"
+        default: "5"
+      size:
+        description: "WxH (480p = 864x480)"
+        default: "864x480"
+      frames:
+        description: "frames at 24 fps (17n+5: 124 = 5.2 s, 175 = 7.3 s)"
+        default: "124"
+      steps:
+        description: "2 or 4"
+        default: "2"
+      slug:
+        description: "Kaggle kernel name"
+        default: "h3-uf"
+permissions:
+  contents: write
+jobs:
+  kaggle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q -U kaggle
+      - name: Kaggle auth (old json key or new KGAT token)
+        run: |
+          case "$KAGGLE_KEY" in KGAT_*) echo "KAGGLE_API_TOKEN=$KAGGLE_KEY" >> $GITHUB_ENV;; esac
+          mkdir -p ~/.kaggle && printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json && chmod 600 ~/.kaggle/kaggle.json
+      - name: Prepare kernel
+        env:
+          SIZE: ${{ github.event.inputs.size }}
+          FRAMES: ${{ github.event.inputs.frames }}
+          STEPS: ${{ github.event.inputs.steps }}
+          EPISODE: ${{ github.event.inputs.episode }}
+          PICS: ${{ github.event.inputs.pics }}
+          SLUG: ${{ github.event.inputs.slug }}
+        run: |
+          test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
+          mkdir -p /tmp/k
+          python - <<'PY'
+          import json, os, subprocess
+          w, h = os.environ["SIZE"].lower().split("x")
+          cfg = {"w": int(w), "h": int(h), "frames": int(os.environ["FRAMES"]), "steps": int(os.environ["STEPS"]),
+                 "kaggle_user": os.environ["KAGGLE_USERNAME"], "kaggle_key": os.environ["KAGGLE_KEY"]}
+          ep = os.environ["EPISODE"]
+          sc = json.load(open(f"crime/{ep}/scenes.json"))
+          shots = {x["n"]: x for x in sc["shots"]}
+          nums = []
+          for part in os.environ["PICS"].split(","):
+              a, _, b = part.partition("-"); nums += range(int(a), int(b or a) + 1)
+          base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/pics-{ep}"
+          cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": f"{base}/{n:02d}.jpg",
+                           "prompt": sc["style"] + shots[n]["scene"] + ", " + shots[n].get("mood", "") +
+                                     ", natural realistic motion, slow cinematic camera move, keep the same people, faces and art style as the first frame, no text, no subtitles"} for n in nums if n in shots]
+          subprocess.run(["python", "crime/kaggle_uf/build_kernel.py", "/tmp/k/uf_run.py", json.dumps(cfg)], check=True)
+          meta = {"id": f"{os.environ['KAGGLE_USERNAME']}/{os.environ['SLUG']}", "title": os.environ["SLUG"], "code_file": "uf_run.py",
+                  "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
+                  "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          st = subprocess.run(["kaggle", "datasets", "status", os.environ["KAGGLE_USERNAME"] + "/h3-uf-models"], capture_output=True, text=True).stdout.lower()
+          if "ready" in st:
+              meta["dataset_sources"] = [os.environ["KAGGLE_USERNAME"] + "/h3-uf-models"]; print("using cached model dataset")
+          else:
+              print("no model dataset yet: this run downloads and uploads it")
+          json.dump(meta, open("/tmp/k/kernel-metadata.json", "w"), indent=1)
+          print({k: v for k, v in cfg.items() if k != "kaggle_key"})
+          PY
+      - name: Push and run on Kaggle GPU
+        run: |
+          kaggle kernels push -p /tmp/k
+          K="$KAGGLE_USERNAME/${{ github.event.inputs.slug }}"
+          sleep 60
+          for i in $(seq 1 330); do
+            S=$(kaggle kernels status "$K" 2>&1 || true); echo "$(date +%T) $S"
+            echo "$S" | grep -qiE 'complete' && break
+            echo "$S" | grep -qiE 'error|cancel' && { kaggle kernels output "$K" -p out || true; tail -80 out/*.log 2>/dev/null; exit 1; }
+            sleep 60
+          done
+          kaggle kernels output "$K" -p out
+          find out -name result.json -exec cat {} \;
+      - name: Save to the h3-out branch
+        if: always()
+        run: |
+          mkdir -p /tmp/s; find out -type f \( -name '*.mp4' -o -name '*.json' -o -name '*.log' \) -exec cp {} /tmp/s/ \; 2>/dev/null || true
+          rm -f /tmp/s/kernel-metadata.json
+          ls /tmp/s/* >/dev/null 2>&1 || exit 0
+          git config user.name "github-actions" && git config user.email "actions@github.com"
+          git checkout -q --orphan h3-out-tmp && git rm -rfq . && cp /tmp/s/* . && git add -- $(ls /tmp/s)
+          git commit -qm "kaggle h3 uf ${{ github.event.inputs.slug }}" && git push -f origin h3-out-tmp:h3-out-${{ github.event.inputs.slug }}
