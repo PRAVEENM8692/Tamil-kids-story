@@ -1,0 +1,690 @@
+{
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic Tiruchirappalli, Tamil Nadu, South India setting, documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "Dusk on the Cauvery riverbank near Tiruchirappalli, a dig site with fresh turned earth and police vans"
+  },
+  {
+   "n": 2,
+   "sec": 1,
+   "mood": "tense neutral tones, low light",
+   "shot": "extreme",
+   "chars": [],
+   "scene": "Hands in work gloves lifting an old cloth bundle out of wet sand, gold glinting inside"
+  },
+  {
+   "n": 3,
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Police officers standing around an open pit at the riverbank under torchlight, grim faces"
+  },
+  {
+   "n": 4,
+   "sec": 1,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A clipboard with a blank account ledger and a pen, shaking hand holding it, two columns that do not match"
+  },
+  {
+   "n": 5,
+   "sec": 1,
+   "mood": "high contrast, single red accent",
+   "shot": "low",
+   "chars": [],
+   "scene": "The shuttered three-storey jewellery showroom in Trichy at night, one red light on the door"
+  },
+  {
+   "n": 6,
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "chars": [
+    "SP"
+   ],
+   "scene": "A tired police officer staring at a wall map with a red pin, thinking hard"
+  },
+  {
+   "n": 7,
+   "sec": 2,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OWNER",
+    "OFFICER"
+   ],
+   "scene": "The jewellery showroom owner and a police officer at a table with large ledgers, counting gold records"
+  },
+  {
+   "n": 8,
+   "sec": 2,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "Top-down view of heaps of gold bars and jewellery on a white cloth on a police station table, with a weighing scale"
+  },
+  {
+   "n": 9,
+   "sec": 2,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "chars": [
+    "MANIKANDAN"
+   ],
+   "scene": "Gold ornaments spilling from an old canvas bag onto a table in a police station"
+  },
+  {
+   "n": 10,
+   "sec": 2,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "KANAGAVALLI",
+    "OFFICER"
+   ],
+   "scene": "A frightened middle-aged woman handing over a small cloth bundle of gold to a police officer"
+  },
+  {
+   "n": 11,
+   "sec": 2,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A pit dug in sandy Cauvery riverbank earth, police and diggers around it, gold bundles visible in the sand"
+  },
+  {
+   "n": 12,
+   "sec": 2,
+   "mood": "tense neutral tones, low light",
+   "shot": "extreme",
+   "chars": [],
+   "scene": "A weighing scale with gold on it, the needle trembling, not matching a handwritten figure on paper"
+  },
+  {
+   "n": 13,
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A Madurai district village street at night, Kuruvithurai, police vehicles parked outside a house"
+  },
+  {
+   "n": 14,
+   "sec": 3,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "POLICEMAN"
+   ],
+   "scene": "Police entering a modest village house at night, one officer pushing the door open"
+  },
+  {
+   "n": 15,
+   "sec": 3,
+   "mood": "red and orange tension, motion",
+   "shot": "medium",
+   "chars": [
+    "GANESAN",
+    "POLICEMAN"
+   ],
+   "scene": "Ganesan being held by two policemen at his doorway, shocked and sweating"
+  },
+  {
+   "n": 16,
+   "sec": 3,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "Top-down view of jewellery, gold chains and bangles laid out on a bedsheet inside a house, police gloves nearby"
+  },
+  {
+   "n": 17,
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A police officer pulling a heavy bag of gold out from under a bed, torch light on his face"
+  },
+  {
+   "n": 18,
+   "sec": 3,
+   "mood": "high contrast, single red accent",
+   "shot": "wide",
+   "chars": [
+    "GANESAN",
+    "OFFICER"
+   ],
+   "scene": "Police and village onlookers outside the house at night as bags of gold are carried to a jeep"
+  },
+  {
+   "n": 19,
+   "sec": 4,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [
+    "SP"
+   ],
+   "scene": "A large board in a police station with six photographs and dates connected by red string, the Lalitha case investigation wall"
+  },
+  {
+   "n": 20,
+   "sec": 4,
+   "mood": "red and orange tension, motion",
+   "shot": "wide",
+   "chars": [
+    "MANIKANDAN"
+   ],
+   "scene": "The Vilamal chase scene recalled: a speeding motorbike and a police jeep on a Thiruvarur road at dusk"
+  },
+  {
+   "n": 21,
+   "sec": 4,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [
+    "KANAGAVALLI"
+   ],
+   "scene": "A tired Tamil woman in a faded saree in a police interrogation room"
+  },
+  {
+   "n": 22,
+   "sec": 4,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "MURALI",
+    "OFFICER"
+   ],
+   "scene": "A young man Murali being questioned by two policemen in a small room"
+  },
+  {
+   "n": 23,
+   "sec": 4,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [
+    "SURESH"
+   ],
+   "scene": "A young man Suresh walking up the steps of a Chengam court, surrendering with a lawyer"
+  },
+  {
+   "n": 24,
+   "sec": 4,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN",
+    "KARPOLICE"
+   ],
+   "scene": "Murugan being brought into a Bengaluru court between two police officers, calm and unreadable"
+  },
+  {
+   "n": 25,
+   "sec": 4,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [
+    "MURALI",
+    "MURUGAN"
+   ],
+   "scene": "Family members at a village house shown in a faint family-photo style, close-knit relatives, connected by red thread on a board"
+  },
+  {
+   "n": 26,
+   "sec": 4,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "SURESH",
+    "OFFICER"
+   ],
+   "scene": "Suresh sitting with a police officer, hands cuffed, speaking quietly"
+  },
+  {
+   "n": 27,
+   "sec": 5,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [
+    "KARPOLICE"
+   ],
+   "scene": "A convoy of Karnataka police vehicles driving on a highway between Tiruchirappalli and Thanjavur at dusk"
+  },
+  {
+   "n": 28,
+   "sec": 5,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN",
+    "KARPOLICE"
+   ],
+   "scene": "Murugan pointing out a spot on the Cauvery riverbank to police officers, hand cuffed"
+  },
+  {
+   "n": 29,
+   "sec": 5,
+   "mood": "red and orange tension, motion",
+   "shot": "wide",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "Police and labourers digging furiously in the sandy riverbank at night under floodlights"
+  },
+  {
+   "n": 30,
+   "sec": 5,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A bag of gold bars pulled from the wet sand, torchlight reflecting gold"
+  },
+  {
+   "n": 31,
+   "sec": 5,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [
+    "POLICEMAN",
+    "KARPOLICE"
+   ],
+   "scene": "Trichy police vehicles blocking the road near Perambalur, stopping a line of Karnataka police vehicles"
+  },
+  {
+   "n": 32,
+   "sec": 5,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "KARPOLICE"
+   ],
+   "scene": "A Trichy police officer facing a Karnataka police inspector beside their vehicles, both tense"
+  },
+  {
+   "n": 33,
+   "sec": 5,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A police clerk writing a gold inventory list with weights on a form, gold items laid before him"
+  },
+  {
+   "n": 34,
+   "sec": 5,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A police officer writing a letter at a desk to Karnataka police and a prison, a thick envelope"
+  },
+  {
+   "n": 35,
+   "sec": 5,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "The gate of the Parappana Agrahara central prison in Bengaluru, high walls, early morning"
+  },
+  {
+   "n": 36,
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "Top-down view of a police table with gold laid out in three groups and a list of weights"
+  },
+  {
+   "n": 37,
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "SP"
+   ],
+   "scene": "A senior officer at a whiteboard writing numbers of recovered gold, others listening"
+  },
+  {
+   "n": 38,
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A dim roadside coffee shop near Chennai at night, vehicles parked outside"
+  },
+  {
+   "n": 39,
+   "sec": 6,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A hand holding a single gold bar, with an empty velvet tray in the background"
+  },
+  {
+   "n": 40,
+   "sec": 6,
+   "mood": "high contrast, single red accent",
+   "shot": "medium",
+   "chars": [
+    "SP"
+   ],
+   "scene": "A police officer looking at a list with a red circle around missing four and a half kilograms"
+  },
+  {
+   "n": 41,
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "Murugan, a lean ordinary-looking middle-aged man, in a plain shirt at a police station, speaking to someone"
+  },
+  {
+   "n": 42,
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A narrow street in Thiruvarur, a lean man giving cash to villagers who thank him"
+  },
+  {
+   "n": 43,
+   "sec": 7,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "closeup",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "Murugan's calm calculating eyes, a faint half smile"
+  },
+  {
+   "n": 44,
+   "sec": 7,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A police map of South India on a wall with pins in Bengaluru, Andhra Pradesh, Chennai and Trichy"
+  },
+  {
+   "n": 45,
+   "sec": 7,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A small Thiruvarur town street in daylight, auto-rickshaws and a tea shop, ordinary and calm"
+  },
+  {
+   "n": 46,
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "Villagers looking away silently as police ask them questions in a village lane"
+  },
+  {
+   "n": 47,
+   "sec": 8,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "The Tiruchirappalli judicial magistrate court building in daylight, reporters and police outside"
+  },
+  {
+   "n": 48,
+   "sec": 8,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN",
+    "POLICEMAN"
+   ],
+   "scene": "Reporters crowding with microphones around Murugan being led by police to a vehicle"
+  },
+  {
+   "n": 49,
+   "sec": 8,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "Murugan speaking to the press with a calm confident face, microphones pointed at him"
+  },
+  {
+   "n": 50,
+   "sec": 8,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "POLICEMAN"
+   ],
+   "scene": "Officials and policemen standing stunned listening to him"
+  },
+  {
+   "n": 51,
+   "sec": 8,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low",
+   "chars": [
+    "MURUGAN",
+    "POLICEMAN"
+   ],
+   "scene": "Murugan walking out of the court with policemen on either side, a long shadow behind him"
+  },
+  {
+   "n": 52,
+   "sec": 9,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "A dim room at night where two policemen sit across a table from a calm man, an envelope on the table"
+  },
+  {
+   "n": 53,
+   "sec": 9,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "A thick envelope of cash being pushed across a table, two hands visible, faces hidden in shadow"
+  },
+  {
+   "n": 54,
+   "sec": 9,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A roadside coffee shop near Chennai at night, two figures talking beside a parked car"
+  },
+  {
+   "n": 55,
+   "sec": 9,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "POLICEMAN"
+   ],
+   "scene": "A Trichy police officer calling an inspector and a head constable in for questioning at the station"
+  },
+  {
+   "n": 56,
+   "sec": 9,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A rubber stamp saying nothing, a blank file marked only with a question mark, on an official desk"
+  },
+  {
+   "n": 57,
+   "sec": 10,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "The Srirangam magistrate court building in daylight, police vehicles arriving"
+  },
+  {
+   "n": 58,
+   "sec": 10,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "MAGISTRATE"
+   ],
+   "scene": "A Trichy police officer asking the magistrate for custody of the accused, papers in hand"
+  },
+  {
+   "n": 59,
+   "sec": 10,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN",
+    "OFFICER"
+   ],
+   "scene": "Murugan being questioned in an interrogation room by Trichy police under a hanging bulb"
+  },
+  {
+   "n": 60,
+   "sec": 10,
+   "mood": "tense neutral tones, low light",
+   "shot": "extreme",
+   "chars": [],
+   "scene": "A drilled hole through an old brick wall of a bank vault, dust on the floor"
+  },
+  {
+   "n": 61,
+   "sec": 10,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "Gloved hands holding a drill against a bank wall, the same method as the jewellery showroom"
+  },
+  {
+   "n": 62,
+   "sec": 11,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A dark empty film studio set with a lone clapper board and director's chair, one spotlight"
+  },
+  {
+   "n": 63,
+   "sec": 11,
+   "mood": "high contrast, single red accent",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "Murugan sitting in a director's chair holding a script, ironic and calm, blurred film crew behind"
+  },
+  {
+   "n": 64,
+   "sec": 11,
+   "mood": "red and orange tension, motion",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A stack of cash notes tied with rubber bands next to a film clapper board"
+  },
+  {
+   "n": 65,
+   "sec": 11,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A Telugu film shoot on a street, cameras and lights, a large crew, ordinary film set"
+  },
+  {
+   "n": 66,
+   "sec": 11,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "low",
+   "chars": [],
+   "scene": "A drill pressed against a brick wall in the foreground, a film camera lens in the background out of focus"
+  },
+  {
+   "n": 67,
+   "sec": 11,
+   "mood": "high contrast, single red accent",
+   "shot": "extreme",
+   "chars": [],
+   "scene": "A movie clapper board snapping shut with a drill bit lying beside it"
+  },
+  {
+   "n": 68,
+   "sec": 12,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "The Trichy jewellery showroom from the street at night, a small hole in its wall glowing faintly"
+  },
+  {
+   "n": 69,
+   "sec": 12,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "KARPOLICE"
+   ],
+   "scene": "Two states drawn on a map, Tamil Nadu and Karnataka, red thread tying them, police officers at the table"
+  },
+  {
+   "n": 70,
+   "sec": 12,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "An empty gold tray with a few missing spaces and a police ledger, question marks"
+  },
+  {
+   "n": 71,
+   "sec": 12,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "Murugan in a prison cell, back turned, looking at a barred window, silence"
+  }
+ ]
+}
