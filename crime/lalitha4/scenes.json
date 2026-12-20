@@ -1,0 +1,579 @@
+{
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic Tiruchirappalli, Tamil Nadu, South India setting, documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A police evidence table with rows of gold jewellery under a harsh white light, an officer's gloved hands arranging the pieces"
+  },
+  {
+   "n": 2,
+   "sec": 1,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A ledger page with two columns of weights where the lower total is clearly short, a pen hovering over the gap"
+  },
+  {
+   "n": 3,
+   "sec": 1,
+   "mood": "high contrast, single red accent",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A calm lean man in a plain checked shirt sitting alone on a bench in a bare room, face half in shadow"
+  },
+  {
+   "n": 4,
+   "sec": 1,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A tall prison gate and high wall at night in Bengaluru, a single lamp, a police van waiting"
+  },
+  {
+   "n": 5,
+   "sec": 1,
+   "mood": "high contrast, single red accent",
+   "shot": "low",
+   "chars": [],
+   "scene": "The shuttered three-storey jewellery showroom in Trichy at night, one red light on the door"
+  },
+  {
+   "n": 6,
+   "sec": 2,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "Trichy Chathiram bus stand area at night, a closed three-storey jewellery showroom beside it, empty street"
+  },
+  {
+   "n": 7,
+   "sec": 2,
+   "mood": "high contrast, single red accent",
+   "shot": "medium",
+   "chars": [
+    "CAT",
+    "DOG"
+   ],
+   "scene": "Two men in rubber cat and dog masks climbing through a small opening in a wall into a dark showroom"
+  },
+  {
+   "n": 8,
+   "sec": 2,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "Empty glass display cases with bare velvet trays, a torch beam moving across them"
+  },
+  {
+   "n": 9,
+   "sec": 2,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "COMMISSIONER"
+   ],
+   "scene": "A police commissioner standing in the looted showroom looking at the empty cases, hands on hips"
+  },
+  {
+   "n": 10,
+   "sec": 2,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [
+    "SP"
+   ],
+   "scene": "A police officer staring at a wall map of Tamil Nadu with a red pin on Trichy, thinking hard"
+  },
+  {
+   "n": 11,
+   "sec": 3,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "A police checkpost on a road near Thiruvarur at dawn, a barricade and a traffic policeman with a baton"
+  },
+  {
+   "n": 12,
+   "sec": 3,
+   "mood": "red and orange tension, motion",
+   "shot": "wide",
+   "chars": [
+    "SURESH",
+    "MANIKANDAN"
+   ],
+   "scene": "Two men speeding on a motorcycle toward a police checkpost, the pillion rider looking back in panic"
+  },
+  {
+   "n": 13,
+   "sec": 3,
+   "mood": "red and orange tension, motion",
+   "shot": "medium",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "A traffic policeman on a motorcycle chasing at speed down a narrow village road, dust rising"
+  },
+  {
+   "n": 14,
+   "sec": 3,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A CCTV monitor showing grainy checkpost footage of a motorbike and a chasing police bike, no readable text"
+  },
+  {
+   "n": 15,
+   "sec": 3,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "MANIKANDAN",
+    "POLICEMAN"
+   ],
+   "scene": "A scared lean man sitting on the ground at a roadside with hands raised, a canvas bag of gold ornaments open beside him, policemen standing around"
+  },
+  {
+   "n": 16,
+   "sec": 3,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [
+    "KANAGAVALLI"
+   ],
+   "scene": "A tired woman in a faded cotton saree sitting on a bench in a police station corridor, head bowed"
+  },
+  {
+   "n": 17,
+   "sec": 3,
+   "mood": "high contrast, single red accent",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "A police investigation board seen from above with photographs and red strings all converging on one central photograph of a man"
+  },
+  {
+   "n": 18,
+   "sec": 4,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A thick police dossier of old yellowed case files stacked on a desk, rubber stamp marks, a hand opening it"
+  },
+  {
+   "n": 19,
+   "sec": 4,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A Hyderabad city police station exterior in early morning with a police jeep outside"
+  },
+  {
+   "n": 20,
+   "sec": 4,
+   "mood": "warm natural daylight",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A lean man in a checked shirt posing as a film producer holding a script folder in front of a modest city house"
+  },
+  {
+   "n": 21,
+   "sec": 4,
+   "mood": "warm natural daylight",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A film clapboard and an old camera on a small low-budget movie set in a rented house"
+  },
+  {
+   "n": 22,
+   "sec": 4,
+   "mood": "warm natural daylight",
+   "shot": "medium",
+   "chars": [
+    "SURESH"
+   ],
+   "scene": "A wiry young man in a dark T-shirt acting as the hero in front of a camera on a small Telugu film set, a small crew watching"
+  },
+  {
+   "n": 23,
+   "sec": 4,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "low",
+   "chars": [],
+   "scene": "A dusty cardboard box of unreleased film reels on a shelf in a dim room"
+  },
+  {
+   "n": 24,
+   "sec": 5,
+   "mood": "warm natural daylight",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A lean man handing a bundle of cash to an elderly village woman in front of a small tiled-roof house in Thiruvarur, villagers watching with respect"
+  },
+  {
+   "n": 25,
+   "sec": 5,
+   "mood": "red and orange tension, motion",
+   "shot": "wide",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A man walking alone along a railway track at dusk with a bag, glancing over his shoulder"
+  },
+  {
+   "n": 26,
+   "sec": 5,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [
+    "KANAGAVALLI"
+   ],
+   "scene": "A woman in a faded saree behind prison bars looking down"
+  },
+  {
+   "n": 27,
+   "sec": 5,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [
+    "POLICEMAN"
+   ],
+   "scene": "Police vehicles parked outside a village house in Tamil Nadu, officers leading relatives out"
+  },
+  {
+   "n": 28,
+   "sec": 5,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A crowded Bengaluru court corridor with advocates in black coats, a lean man in a checked shirt walking in alone toward the court hall"
+  },
+  {
+   "n": 29,
+   "sec": 5,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A lean man standing in a court dock with hands folded, calm calculating eyes, police beside him"
+  },
+  {
+   "n": 30,
+   "sec": 6,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide",
+   "chars": [],
+   "scene": "The main gate of a central prison in Bengaluru with high walls, early morning"
+  },
+  {
+   "n": 31,
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A Tiruchirappalli police officer typing a formal letter at a desk, a stamp pad and file beside him"
+  },
+  {
+   "n": 32,
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A man in a checked shirt escorted by police seen through the window of a van driving along a highway at night"
+  },
+  {
+   "n": 33,
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "wide",
+   "chars": [],
+   "scene": "The gate of Tiruchirappalli central prison with a police escort vehicle outside"
+  },
+  {
+   "n": 34,
+   "sec": 6,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "MURUGAN"
+   ],
+   "scene": "An interrogation room with a police officer facing a seated man, a file on the table between them, a single hanging bulb"
+  },
+  {
+   "n": 35,
+   "sec": 6,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A police interrogation file with a highlighted line and a pen resting on it, no readable text"
+  },
+  {
+   "n": 36,
+   "sec": 7,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "Anna Nagar police station in Chennai in the evening, a police jeep at the gate"
+  },
+  {
+   "n": 37,
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER",
+    "MURUGAN"
+   ],
+   "scene": "Chennai police officers escorting a man in a checked shirt back into a van at night"
+  },
+  {
+   "n": 38,
+   "sec": 7,
+   "mood": "high contrast, single red accent",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "A map of south India seen from above with four states marked and red lines pulling from one point"
+  },
+  {
+   "n": 39,
+   "sec": 7,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A hand turning a heavy iron door handle, the door opening a crack with light spilling out"
+  },
+  {
+   "n": 40,
+   "sec": 7,
+   "mood": "high contrast, single red accent",
+   "shot": "low",
+   "chars": [],
+   "scene": "A half-open iron door in a dark corridor, the rest of the room still hidden"
+  },
+  {
+   "n": 41,
+   "sec": 8,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "A clean desk with a weighing scale and neat rows of gold ornaments, a ledger beside them"
+  },
+  {
+   "n": 42,
+   "sec": 8,
+   "mood": "tense neutral tones, low light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "Gold ornaments being weighed on a digital scale, the display blurred"
+  },
+  {
+   "n": 43,
+   "sec": 8,
+   "mood": "tense neutral tones, low light",
+   "shot": "medium",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "A police clerk laying out a small bundle of gold ornaments from a cloth bag for inventory"
+  },
+  {
+   "n": 44,
+   "sec": 8,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [
+    "OFFICER"
+   ],
+   "scene": "The Cauvery riverbank at dusk, police around a dig pit, gold bundles being lifted out"
+  },
+  {
+   "n": 45,
+   "sec": 8,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A ledger with a large blank gap between two totals, a finger pointing at it"
+  },
+  {
+   "n": 46,
+   "sec": 8,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide",
+   "chars": [],
+   "scene": "An empty dark room with an open cupboard and nothing inside, one beam of light"
+  },
+  {
+   "n": 47,
+   "sec": 9,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A prison hospital corridor in Bengaluru, dim light, a guard sitting on a stool"
+  },
+  {
+   "n": 48,
+   "sec": 9,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A medical file and an X-ray film clipped to a light box, blurred, no readable text"
+  },
+  {
+   "n": 49,
+   "sec": 9,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "chars": [],
+   "scene": "An old colonial-style government hospital building in Bengaluru in the afternoon"
+  },
+  {
+   "n": 50,
+   "sec": 9,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [
+    "MURUGAN"
+   ],
+   "scene": "A thin weak man lying in a hospital bed with a police guard seated nearby, window light, tired"
+  },
+  {
+   "n": 51,
+   "sec": 10,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A wall clock showing just after midnight in a dark prison ward, no numbers readable"
+  },
+  {
+   "n": 52,
+   "sec": 10,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A dark prison hospital ward at night with rows of empty metal beds and one lamp"
+  },
+  {
+   "n": 53,
+   "sec": 10,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [],
+   "scene": "A prison doctor in a white coat standing beside a bed with a curtain half drawn, only a white sheet visible"
+  },
+  {
+   "n": 54,
+   "sec": 10,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A custody remand paper clipped to a file with a pen resting on it, no readable text"
+  },
+  {
+   "n": 55,
+   "sec": 10,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide",
+   "chars": [],
+   "scene": "Prison officials in uniform standing in a corridor at dawn, one holding a clipboard"
+  },
+  {
+   "n": 56,
+   "sec": 10,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "low",
+   "chars": [],
+   "scene": "A single empty hospital bed with a folded white sheet beside a window with first light"
+  },
+  {
+   "n": 57,
+   "sec": 11,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "medium",
+   "chars": [],
+   "scene": "An empty Bengaluru court hall, the accused's dock bare, the judge's chair behind it"
+  },
+  {
+   "n": 58,
+   "sec": 11,
+   "mood": "high contrast, single red accent",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A torn envelope with bundles of cash on a table in dim light"
+  },
+  {
+   "n": 59,
+   "sec": 11,
+   "mood": "tense neutral tones, low light",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "A table covered with unsorted photographs of gold ornaments and jewellers' receipts, nothing connected"
+  },
+  {
+   "n": 60,
+   "sec": 11,
+   "mood": "grey desaturated tones, soft light",
+   "shot": "wide",
+   "chars": [],
+   "scene": "A dusty file room with shelves of case files, one thick file open on a desk"
+  },
+  {
+   "n": 61,
+   "sec": 12,
+   "mood": "high contrast, single red accent",
+   "shot": "low",
+   "chars": [],
+   "scene": "A small square hole in a wall seen from outside, light coming through"
+  },
+  {
+   "n": 62,
+   "sec": 12,
+   "mood": "warm natural daylight",
+   "shot": "medium",
+   "chars": [],
+   "scene": "A police checkpost barrier at dawn with a lone motorbike's headlight approaching"
+  },
+  {
+   "n": 63,
+   "sec": 12,
+   "mood": "high contrast, single red accent",
+   "shot": "topdown",
+   "chars": [],
+   "scene": "A ledger with the last row blank, a pen lying across it"
+  },
+  {
+   "n": 64,
+   "sec": 12,
+   "mood": "cold blue and teal tones, deep shadows",
+   "shot": "closeup",
+   "chars": [],
+   "scene": "A single gold chain lying across an empty velvet tray in a closed jewellery showroom"
+  },
+  {
+   "n": 65,
+   "sec": 12,
+   "mood": "warm natural daylight",
+   "shot": "wide",
+   "chars": [],
+   "scene": "The empty Trichy showroom at dawn, shutters being raised, first sunlight"
+  }
+ ]
+}
