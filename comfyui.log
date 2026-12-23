@@ -1,0 +1,803 @@
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m setup plugin alembic.ext.checkconstraint_byname
+[1m[33m[WARNING][0m --disable-api-nodes is deprecated and will be removed in a future version. It currently behaves like --offline. Use --offline to keep the frontend offline, or --disable-partner-nodes to only disable partner nodes.
+[32m[INFO][0m Setting output directory to: /kaggle/temp/ultra_fast_h3/videos
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'na3d', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear']}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 14912 MB, total RAM 30720 MB
+[32m[INFO][0m RAM limited by cgroup to 30720 MB (host has 32099 MB)
+[32m[INFO][0m pytorch version: 2.11.0+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Device: cuda:1 Tesla T4 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Enabled pinned memory 14336
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m Using Comfy Kitchen attention
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14911 MB)
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: Tesla T4 (VRAM: 14911 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]
+[32m[INFO][0m ComfyUI version: 0.46.0
+[32m[INFO][0m comfy-aimdo version: 0.6.0
+[32m[INFO][0m comfy-kitchen version: 0.2.41
+[32m[INFO][0m Setting temp directory to: /kaggle/temp/ultra_fast_h3/tmp/temp
+[1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
+[1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+[32m[INFO][0m comfyui-frontend-package version: 1.59.6
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.111
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.17
+[32m[INFO][0m comfy-aimdo version: 0.6.0
+[32m[INFO][0m comfy-kitchen version: 0.2.41
+[32m[INFO][0m [Prompt Server] web root: /usr/local/lib/python3.13/dist-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[32m[INFO][0m No OpenGL_accelerate module loaded: No module named 'OpenGL_accelerate'
+[32m[INFO][0m [TheBuildAI] MiniMax H3: FP16 compute enabled
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/thebuildai_h3_fp16
+[32m[INFO][0m    0.0 seconds: /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/thebuildai_story_writer
+[32m[INFO][0m    0.0 seconds: /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/thebuildai_h3_engine
+[32m[INFO][0m    0.1 seconds: /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/ComfyUI-piFlow
+[32m[INFO][0m 
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:8188
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/kaggle/temp/ultra_fast_h3/ComfyUI/models/vae/minimax_h3_audio_vae_fp32.safetensors']
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float32
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/kaggle/temp/ultra_fast_h3/ComfyUI/models/vae/minimax_h3_video_vae_int8_convrot.safetensors']
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.float16
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Using MixedPrecisionOps for text encoder
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/kaggle/temp/ultra_fast_h3/ComfyUI/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Found quantization metadata version 1
+[32m[INFO][0m Detected mixed precision quantization
+[32m[INFO][0m Using mixed precision operations
+[32m[INFO][0m Native ops: int8_tensorwise, asym_w4a8_int8, convrot_w4a4, w6a8_int8 , emulated ops: float8_e5m2, float8_e4m3fn, nvfp4, mxfp8
+[32m[INFO][0m model weight dtype torch.float16, manual cast: torch.float16
+[32m[INFO][0m model_type FLOW_AV
+[32m[INFO][0m Model storage policy: fast_disk=False paths=['/kaggle/temp/ultra_fast_h3/ComfyUI/models/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors']
+[32m[INFO][0m [TBA engine] installed: minimax_h3_fl2va_pruned_int8_convrot.safetensors on cuda:0+cuda:1, FP16 guard on
+[32m[INFO][0m Requested to load MiniMaxH3DWD
+[32m[INFO][0m Requested to load MiniMaxH3
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 13.9 GiB free (was 0.8)
+[32m[INFO][0m [TBA engine] pipelined exchange test (16507 rows x 5376, 5 chunks, 4 rounds): all correct
+[32m[INFO][0m [TBA engine] self-check block 0 [FP32 residual, pipelined exchange]: relative difference 0.00469 -> OK | rows beyond FP16 left out: 1 | by segment: text 0.0046, audio 0.0024, video 0.0086
+[32m[INFO][0m [TBA engine] using: FP32 residual, pipelined exchange
+[32m[INFO][0m [TBA engine] weights ready in 77 s: heads 26/30, FFN 26/30, 8.55/9.86 GiB per GPU, 138 LoRA patches kept separate | free 4.9 GiB / 4.5 GiB
+[32m[INFO][0m [TBA engine] step 1: 1122 tokens x 50 blocks in 2.4 s | int8 attention | FP32 residual, pipelined exchange, 1098 rows rescaled for FP16 | waiting for the other GPU 0.1/0.0 s | peak 9.2/10.1 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 8.6 GiB allocated, 9.3 GiB reserved, 4.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 84.6 s in all | before the blocks 0.0 s (freeing other models 1.6 s) | blocks 82.9 s | after the blocks 0.1 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.1 s
+  0%|          | 0/2 [01:24<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [01:24<01:24, 84.64s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 2: 1122 tokens x 50 blocks in 1.5 s | int8 attention | FP32 residual, pipelined exchange, 1121 rows rescaled for FP16 | waiting for the other GPU 0.1/0.0 s | peak 9.2/10.1 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 8.6 GiB allocated, 9.0 GiB reserved, 4.5 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 2.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 4.1 s in all | before the blocks 0.0 s (freeing other models 0.0 s) | blocks 1.5 s | after the blocks 2.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 2.6 s
+ 50%|█████     | 1/2 [00:08<01:24, 84.64s/it]                                   100%|██████████| 2/2 [00:08<00:00,  4.08s/it]100%|██████████| 2/2 [00:08<00:00,  4.08s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.4 s pinned_memory.py:117 pin_memory <- ops.py:274 handle_pin <- ops.py:279 cast_modules_with_vbar <- ops.py:422 cast_bias_weight || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 59200 samples non-finite, largest finite 0.061
+[32m[INFO][0m [TheBuildAI] video saved in 0.3 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 155.01 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 3: 16370 tokens x 50 blocks in 25.0 s | int8 attention | FP32 residual, pipelined exchange, 10033 rows rescaled for FP16 | waiting for the other GPU 3.5/0.1 s | peak 10.2/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 26.1 s in all | before the blocks 0.0 s (freeing other models 1.0 s) | blocks 25.0 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:26<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:26<00:26, 26.09s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 4: 16370 tokens x 50 blocks in 26.1 s | int8 attention | FP32 residual, pipelined exchange, 16362 rows rescaled for FP16 | waiting for the other GPU 4.4/0.0 s | peak 10.2/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.2 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.5 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.2 s | after the blocks 4.2 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.2 s
+ 50%|█████     | 1/2 [01:00<00:26, 26.09s/it]                                   100%|██████████| 2/2 [01:00<00:00, 30.47s/it]100%|██████████| 2/2 [01:00<00:00, 30.47s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.0 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.313
+[32m[INFO][0m [TheBuildAI] video saved in 1.7 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 112.63 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 5: 16368 tokens x 50 blocks in 27.5 s | int8 attention | FP32 residual, pipelined exchange, 5470 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.3/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.5 s in all | before the blocks 0.0 s (freeing other models 1.0 s) | blocks 27.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.53s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 6: 16368 tokens x 50 blocks in 25.9 s | int8 attention | FP32 residual, pipelined exchange, 16351 rows rescaled for FP16 | waiting for the other GPU 4.4/0.0 s | peak 10.3/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 3.8 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.8 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 25.9 s | after the blocks 3.8 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 3.8 s
+ 50%|█████     | 1/2 [00:59<00:28, 28.53s/it]                                   100%|██████████| 2/2 [00:59<00:00, 29.85s/it]100%|██████████| 2/2 [00:59<00:00, 29.85s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.0 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.4 s vae.py:348 attention <- sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode || 0.4 s sage_attention.py:550 _op_int8_attention <- custom_ops.py:382 wrapped_fn <- eval_frame.py:1263 _fn <- _compile.py:54 inner
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.565
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 114.60 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 7: 16364 tokens x 50 blocks in 27.1 s | int8 attention | FP32 residual, pipelined exchange, 5316 rows rescaled for FP16 | waiting for the other GPU 4.6/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.5 s in all | before the blocks 0.0 s (freeing other models 1.3 s) | blocks 27.1 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.46s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 8: 16364 tokens x 50 blocks in 26.4 s | int8 attention | FP32 residual, pipelined exchange, 16359 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.3 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.8 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.4 s | after the blocks 4.3 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.3 s
+ 50%|█████     | 1/2 [01:01<00:28, 28.46s/it]                                   100%|██████████| 2/2 [01:01<00:00, 30.83s/it]100%|██████████| 2/2 [01:01<00:00, 30.83s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch || 0.4 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.396
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 112.92 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 9: 16364 tokens x 50 blocks in 27.6 s | int8 attention | FP32 residual, pipelined exchange, 5522 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.8 s in all | before the blocks 0.0 s (freeing other models 1.2 s) | blocks 27.6 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.81s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 10: 16364 tokens x 50 blocks in 26.3 s | int8 attention | FP32 residual, pipelined exchange, 16355 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.2 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.7 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.3 s | after the blocks 4.3 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.3 s
+ 50%|█████     | 1/2 [01:01<00:28, 28.81s/it]                                   100%|██████████| 2/2 [01:01<00:00, 30.71s/it]100%|██████████| 2/2 [01:01<00:00, 30.71s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s base.py:74 clone <- base.py:469 _handle_to <- base.py:387 __torch_dispatch__ <- ops.py:353 to_dequant || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.365
+[32m[INFO][0m [TheBuildAI] video saved in 2.0 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 112.94 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 11: 16366 tokens x 50 blocks in 28.2 s | int8 attention | FP32 residual, pipelined exchange, 4996 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.6 s in all | before the blocks 0.0 s (freeing other models 1.3 s) | blocks 28.2 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.58s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 12: 16366 tokens x 50 blocks in 26.7 s | int8 attention | FP32 residual, pipelined exchange, 16343 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.4 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.2 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.7 s | after the blocks 4.4 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.4 s
+ 50%|█████     | 1/2 [01:02<00:29, 29.58s/it]                                   100%|██████████| 2/2 [01:02<00:00, 31.22s/it]100%|██████████| 2/2 [01:02<00:00, 31.22s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s vae.py:348 attention <- sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.640
+[32m[INFO][0m [TheBuildAI] video saved in 2.3 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 116.91 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 13: 16371 tokens x 50 blocks in 27.5 s | int8 attention | FP32 residual, pipelined exchange, 5399 rows rescaled for FP16 | waiting for the other GPU 4.5/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.7 s in all | before the blocks 0.0 s (freeing other models 1.1 s) | blocks 27.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.73s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 14: 16371 tokens x 50 blocks in 27.4 s | int8 attention | FP32 residual, pipelined exchange, 16362 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.5/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.2 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.5 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:04<00:28, 28.73s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.18s/it]100%|██████████| 2/2 [01:04<00:00, 32.18s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.209
+[32m[INFO][0m [TheBuildAI] video saved in 1.9 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 115.21 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 15: 16366 tokens x 50 blocks in 27.8 s | int8 attention | FP32 residual, pipelined exchange, 6645 rows rescaled for FP16 | waiting for the other GPU 4.5/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.4 s in all | before the blocks 0.0 s (freeing other models 1.5 s) | blocks 27.8 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.39s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 16: 16366 tokens x 50 blocks in 27.4 s | int8 attention | FP32 residual, pipelined exchange, 16347 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.0 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.4 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:29, 29.39s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.98s/it]100%|██████████| 2/2 [01:03<00:00, 31.98s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.692
+[32m[INFO][0m [TheBuildAI] video saved in 2.0 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 115.87 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 17: 16363 tokens x 50 blocks in 28.5 s | int8 attention | FP32 residual, pipelined exchange, 4787 rows rescaled for FP16 | waiting for the other GPU 4.5/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.8 s in all | before the blocks 0.0 s (freeing other models 1.3 s) | blocks 28.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.85s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 18: 16363 tokens x 50 blocks in 26.6 s | int8 attention | FP32 residual, pipelined exchange, 16356 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 5.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.7 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.6 s | after the blocks 5.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 5.0 s
+ 50%|█████     | 1/2 [01:03<00:29, 29.85s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.71s/it]100%|██████████| 2/2 [01:03<00:00, 31.71s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.8 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 1.0 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sage_attention.py:317 _int8_attention_cuda <- sage_attention.py:550 _op_int8_attention <- custom_ops.py:382 wrapped_fn <- eval_frame.py:1267 _fn
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.469
+[32m[INFO][0m [TheBuildAI] video saved in 4.4 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 121.03 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 19: 16361 tokens x 50 blocks in 29.5 s | int8 attention | FP32 residual, pipelined exchange, 4833 rows rescaled for FP16 | waiting for the other GPU 4.6/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.6 s in all | before the blocks 0.0 s (freeing other models 1.0 s) | blocks 29.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:30<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:30<00:30, 30.63s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 20: 16361 tokens x 50 blocks in 27.0 s | int8 attention | FP32 residual, pipelined exchange, 16351 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.7 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.0 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:30, 30.63s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.68s/it]100%|██████████| 2/2 [01:03<00:00, 31.68s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.6 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.8 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.6 s vae.py:348 attention <- sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.427
+[32m[INFO][0m [TheBuildAI] video saved in 3.3 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 120.43 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 21: 16363 tokens x 50 blocks in 27.4 s | int8 attention | FP32 residual, pipelined exchange, 6857 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.3 s in all | before the blocks 0.0 s (freeing other models 0.8 s) | blocks 27.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.35s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 22: 16363 tokens x 50 blocks in 27.3 s | int8 attention | FP32 residual, pipelined exchange, 16351 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.1 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.4 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:04<00:28, 28.35s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.06s/it]100%|██████████| 2/2 [01:04<00:00, 32.06s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.8 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.466
+[32m[INFO][0m [TheBuildAI] video saved in 2.0 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 117.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 23: 16369 tokens x 50 blocks in 28.7 s | int8 attention | FP32 residual, pipelined exchange, 7462 rows rescaled for FP16 | waiting for the other GPU 4.4/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.6 s in all | before the blocks 0.0 s (freeing other models 0.8 s) | blocks 28.7 s | after the blocks 0.1 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.58s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 24: 16369 tokens x 50 blocks in 27.1 s | int8 attention | FP32 residual, pipelined exchange, 16359 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.7 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.1 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:29, 29.58s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.71s/it]100%|██████████| 2/2 [01:03<00:00, 31.71s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.0 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.474
+[32m[INFO][0m [TheBuildAI] video saved in 1.9 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 117.97 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 25: 16366 tokens x 50 blocks in 28.7 s | int8 attention | FP32 residual, pipelined exchange, 4155 rows rescaled for FP16 | waiting for the other GPU 4.6/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.6 s in all | before the blocks 0.0 s (freeing other models 0.8 s) | blocks 28.8 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.60s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 26: 16366 tokens x 50 blocks in 26.5 s | int8 attention | FP32 residual, pipelined exchange, 16359 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.1 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.5 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:02<00:29, 29.60s/it]                                   100%|██████████| 2/2 [01:02<00:00, 31.14s/it]100%|██████████| 2/2 [01:02<00:00, 31.14s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sage_attention.py:317 _int8_attention_cuda <- sage_attention.py:550 _op_int8_attention <- custom_ops.py:382 wrapped_fn <- eval_frame.py:1267 _fn
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.421
+[32m[INFO][0m [TheBuildAI] video saved in 4.3 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 121.14 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 27: 16366 tokens x 50 blocks in 27.4 s | int8 attention | FP32 residual, pipelined exchange, 7210 rows rescaled for FP16 | waiting for the other GPU 4.6/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.4 s in all | before the blocks 0.0 s (freeing other models 1.0 s) | blocks 27.4 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.42s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 28: 16366 tokens x 50 blocks in 26.5 s | int8 attention | FP32 residual, pipelined exchange, 16362 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.4 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.1 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.5 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:02<00:28, 28.42s/it]                                   100%|██████████| 2/2 [01:02<00:00, 31.10s/it]100%|██████████| 2/2 [01:02<00:00, 31.10s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.521
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 117.66 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 29: 16366 tokens x 50 blocks in 27.4 s | int8 attention | FP32 residual, pipelined exchange, 5790 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.2 s in all | before the blocks 0.0 s (freeing other models 0.7 s) | blocks 27.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.22s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 30: 16366 tokens x 50 blocks in 27.6 s | int8 attention | FP32 residual, pipelined exchange, 16355 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.4 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.6 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:04<00:28, 28.22s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.37s/it]100%|██████████| 2/2 [01:04<00:00, 32.37s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s pinned_memory.py:117 pin_memory <- ops.py:274 handle_pin <- ops.py:279 cast_modules_with_vbar <- ops.py:422 cast_bias_weight
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.482
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 118.91 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 31: 16373 tokens x 50 blocks in 29.5 s | int8 attention | FP32 residual, pipelined exchange, 9332 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.5 s in all | before the blocks 0.0 s (freeing other models 0.8 s) | blocks 29.6 s | after the blocks 0.1 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.1 s
+  0%|          | 0/2 [00:30<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:30<00:30, 30.47s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 32: 16373 tokens x 50 blocks in 27.3 s | int8 attention | FP32 residual, pipelined exchange, 16367 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.0 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.4 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:04<00:30, 30.47s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.03s/it]100%|██████████| 2/2 [01:04<00:00, 32.03s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.2 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.8 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.704
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.86 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 33: 16356 tokens x 50 blocks in 29.5 s | int8 attention | FP32 residual, pipelined exchange, 7504 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.4 s in all | before the blocks 0.0 s (freeing other models 0.8 s) | blocks 29.5 s | after the blocks 0.1 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.1 s
+  0%|          | 0/2 [00:30<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:30<00:30, 30.37s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 34: 16356 tokens x 50 blocks in 27.3 s | int8 attention | FP32 residual, pipelined exchange, 16351 rows rescaled for FP16 | waiting for the other GPU 5.0/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.9 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.3 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:30, 30.37s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.93s/it]100%|██████████| 2/2 [01:03<00:00, 31.93s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.2 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s base.py:74 clone <- base.py:469 _handle_to <- base.py:387 __torch_dispatch__ <- ops.py:353 to_dequant
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.667
+[32m[INFO][0m [TheBuildAI] video saved in 2.3 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 124.80 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 35: 16368 tokens x 50 blocks in 28.1 s | int8 attention | FP32 residual, pipelined exchange, 6698 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.0 s in all | before the blocks 0.0 s (freeing other models 0.8 s) | blocks 28.1 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.02s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 36: 16368 tokens x 50 blocks in 26.7 s | int8 attention | FP32 residual, pipelined exchange, 16345 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.3 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.7 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:02<00:29, 29.02s/it]                                   100%|██████████| 2/2 [01:02<00:00, 31.28s/it]100%|██████████| 2/2 [01:02<00:00, 31.28s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.583
+[32m[INFO][0m [TheBuildAI] video saved in 1.9 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.29 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 37: 16365 tokens x 50 blocks in 29.6 s | int8 attention | FP32 residual, pipelined exchange, 4542 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.6 s in all | before the blocks 0.0 s (freeing other models 0.8 s) | blocks 29.7 s | after the blocks 0.1 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.1 s
+  0%|          | 0/2 [00:30<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:30<00:30, 30.60s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 38: 16365 tokens x 50 blocks in 27.3 s | int8 attention | FP32 residual, pipelined exchange, 16362 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.1 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.4 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:04<00:30, 30.60s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.07s/it]100%|██████████| 2/2 [01:04<00:00, 32.07s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.6 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.630
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 120.94 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 39: 16365 tokens x 50 blocks in 27.4 s | int8 attention | FP32 residual, pipelined exchange, 8146 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.0 s in all | before the blocks 0.0 s (freeing other models 0.4 s) | blocks 27.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:27<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:27<00:27, 27.96s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 40: 16365 tokens x 50 blocks in 26.6 s | int8 attention | FP32 residual, pipelined exchange, 16354 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.3 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.7 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:02<00:27, 27.96s/it]                                   100%|██████████| 2/2 [01:02<00:00, 31.30s/it]100%|██████████| 2/2 [01:02<00:00, 31.30s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.6 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.8 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.504
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 117.73 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 41: 16367 tokens x 50 blocks in 29.5 s | int8 attention | FP32 residual, pipelined exchange, 7694 rows rescaled for FP16 | waiting for the other GPU 4.6/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.1 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 30.1 s in all | before the blocks 0.0 s (freeing other models 0.5 s) | blocks 29.5 s | after the blocks 0.1 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.1 s
+  0%|          | 0/2 [00:30<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:30<00:30, 30.11s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 42: 16367 tokens x 50 blocks in 27.2 s | int8 attention | FP32 residual, pipelined exchange, 16361 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.9 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.3 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:30, 30.11s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.93s/it]100%|██████████| 2/2 [01:03<00:00, 31.94s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.2 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.359
+[32m[INFO][0m [TheBuildAI] video saved in 1.9 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 120.19 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 43: 16370 tokens x 50 blocks in 28.1 s | int8 attention | FP32 residual, pipelined exchange, 7748 rows rescaled for FP16 | waiting for the other GPU 4.6/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.5 s in all | before the blocks 0.0 s (freeing other models 0.4 s) | blocks 28.1 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.55s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 44: 16370 tokens x 50 blocks in 26.5 s | int8 attention | FP32 residual, pipelined exchange, 16359 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.1 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.5 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:02<00:28, 28.55s/it]                                   100%|██████████| 2/2 [01:02<00:00, 31.10s/it]100%|██████████| 2/2 [01:02<00:00, 31.10s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.6 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sage_attention.py:317 _int8_attention_cuda <- sage_attention.py:550 _op_int8_attention <- custom_ops.py:382 wrapped_fn <- eval_frame.py:1267 _fn
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.479
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 118.82 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 45: 16365 tokens x 50 blocks in 27.7 s | int8 attention | FP32 residual, pipelined exchange, 5258 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.1 s in all | before the blocks 0.0 s (freeing other models 0.4 s) | blocks 27.7 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.14s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 46: 16365 tokens x 50 blocks in 27.6 s | int8 attention | FP32 residual, pipelined exchange, 16359 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.4 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.6 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:04<00:28, 28.14s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.38s/it]100%|██████████| 2/2 [01:04<00:00, 32.38s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.202
+[32m[INFO][0m [TheBuildAI] video saved in 1.8 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 118.88 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 47: 16366 tokens x 50 blocks in 28.3 s | int8 attention | FP32 residual, pipelined exchange, 7731 rows rescaled for FP16 | waiting for the other GPU 4.5/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.0 s in all | before the blocks 0.0 s (freeing other models 0.5 s) | blocks 28.4 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.97s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 48: 16366 tokens x 50 blocks in 27.2 s | int8 attention | FP32 residual, pipelined exchange, 16355 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.8 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.2 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:28, 28.97s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.82s/it]100%|██████████| 2/2 [01:03<00:00, 31.82s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.568
+[32m[INFO][0m [TheBuildAI] video saved in 2.4 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.86 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 49: 16367 tokens x 50 blocks in 27.6 s | int8 attention | FP32 residual, pipelined exchange, 7987 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.3 s in all | before the blocks 0.0 s (freeing other models 0.6 s) | blocks 27.6 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.29s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 50: 16367 tokens x 50 blocks in 27.6 s | int8 attention | FP32 residual, pipelined exchange, 16363 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.6 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.4 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.6 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:04<00:28, 28.29s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.40s/it]100%|██████████| 2/2 [01:04<00:00, 32.40s/it]
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.399
+[32m[INFO][0m [TheBuildAI] video saved in 1.9 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.74 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 51: 16365 tokens x 50 blocks in 28.5 s | int8 attention | FP32 residual, pipelined exchange, 5591 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.0 s in all | before the blocks 0.0 s (freeing other models 0.4 s) | blocks 28.6 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.00s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 52: 16365 tokens x 50 blocks in 27.2 s | int8 attention | FP32 residual, pipelined exchange, 16350 rows rescaled for FP16 | waiting for the other GPU 5.0/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.6 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered <- ops.py:267 cast_maybe_lowvram_patch
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.4 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.8 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.3 s | after the blocks 4.4 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.4 s
+ 50%|█████     | 1/2 [01:03<00:29, 29.00s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.81s/it]100%|██████████| 2/2 [01:03<00:00, 31.81s/it]
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.261
+[32m[INFO][0m [TheBuildAI] video saved in 2.9 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 120.11 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 53: 16365 tokens x 50 blocks in 27.4 s | int8 attention | FP32 residual, pipelined exchange, 3569 rows rescaled for FP16 | waiting for the other GPU 4.6/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 27.8 s in all | before the blocks 0.0 s (freeing other models 0.3 s) | blocks 27.4 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:27<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:27<00:27, 27.85s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 54: 16365 tokens x 50 blocks in 27.5 s | int8 attention | FP32 residual, pipelined exchange, 16353 rows rescaled for FP16 | waiting for the other GPU 4.9/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.2 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sage_attention.py:317 _int8_attention_cuda <- sage_attention.py:550 _op_int8_attention <- custom_ops.py:382 wrapped_fn <- eval_frame.py:1267 _fn
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.3 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.6 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:04<00:27, 27.85s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.26s/it]100%|██████████| 2/2 [01:04<00:00, 32.26s/it]
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.497
+[32m[INFO][0m [TheBuildAI] video saved in 2.0 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 117.74 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 55: 16366 tokens x 50 blocks in 28.1 s | int8 attention | FP32 residual, pipelined exchange, 5198 rows rescaled for FP16 | waiting for the other GPU 4.5/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.6 s in all | before the blocks 0.0 s (freeing other models 0.3 s) | blocks 28.2 s | after the blocks 0.1 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.1 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.62s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 56: 16366 tokens x 50 blocks in 27.0 s | int8 attention | FP32 residual, pipelined exchange, 16355 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.6 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.0 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:28, 28.62s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.63s/it]100%|██████████| 2/2 [01:03<00:00, 31.63s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.8 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.8 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sol_h3.py:84 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.359
+[32m[INFO][0m [TheBuildAI] video saved in 2.0 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.03 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 57: 16363 tokens x 50 blocks in 28.3 s | int8 attention | FP32 residual, pipelined exchange, 5407 rows rescaled for FP16 | waiting for the other GPU 4.5/0.1 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.0 s in all | before the blocks 0.0 s (freeing other models 0.6 s) | blocks 28.4 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:28<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:28<00:28, 28.99s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 58: 16363 tokens x 50 blocks in 27.0 s | int8 attention | FP32 residual, pipelined exchange, 16358 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.4 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.6 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.1 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:28, 28.99s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.64s/it]100%|██████████| 2/2 [01:03<00:00, 31.64s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.2 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s sage_attention.py:317 _int8_attention_cuda <- sage_attention.py:550 _op_int8_attention <- custom_ops.py:382 wrapped_fn <- eval_frame.py:1267 _fn
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.558
+[32m[INFO][0m [TheBuildAI] video saved in 4.7 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 121.65 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 59: 16359 tokens x 50 blocks in 29.1 s | int8 attention | FP32 residual, pipelined exchange, 4702 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.6 s in all | before the blocks 0.0 s (freeing other models 0.4 s) | blocks 29.1 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.56s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 60: 16359 tokens x 50 blocks in 27.2 s | int8 attention | FP32 residual, pipelined exchange, 16339 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.8 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.9 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.3 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:29, 29.56s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.94s/it]100%|██████████| 2/2 [01:03<00:00, 31.94s/it]
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.460
+[32m[INFO][0m [TheBuildAI] video saved in 2.1 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.94 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 61: 16358 tokens x 50 blocks in 28.8 s | int8 attention | FP32 residual, pipelined exchange, 3491 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 29.2 s in all | before the blocks 0.0 s (freeing other models 0.3 s) | blocks 28.9 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:29<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:29<00:29, 29.25s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 62: 16358 tokens x 50 blocks in 27.2 s | int8 attention | FP32 residual, pipelined exchange, 16353 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.5 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.9 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.2 s | after the blocks 4.5 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.5 s
+ 50%|█████     | 1/2 [01:03<00:29, 29.25s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.89s/it]100%|██████████| 2/2 [01:03<00:00, 31.89s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 1.8 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.4 s minimax_h3_dwd.py:51 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode <- model.py:803 _forward <- patcher_extension.py:113 execute
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.496
+[32m[INFO][0m [TheBuildAI] video saved in 2.0 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.53 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 63: 16366 tokens x 50 blocks in 27.5 s | int8 attention | FP32 residual, pipelined exchange, 3704 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 27.7 s in all | before the blocks 0.0 s (freeing other models 0.2 s) | blocks 27.5 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:27<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:27<00:27, 27.75s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 64: 16366 tokens x 50 blocks in 26.9 s | int8 attention | FP32 residual, pipelined exchange, 16351 rows rescaled for FP16 | waiting for the other GPU 4.8/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 31.6 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 26.9 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:03<00:27, 27.75s/it]                                   100%|██████████| 2/2 [01:03<00:00, 31.61s/it]100%|██████████| 2/2 [01:03<00:00, 31.61s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 2.0 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.6 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.550
+[32m[INFO][0m [TheBuildAI] video saved in 4.1 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 119.70 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Requested to load MiniMaxH3TEModel_
+[32m[INFO][0m Model MiniMaxH3TEModel_ prepared for dynamic VRAM loading. 14956MB Staged. 0 patches attached. Force pre-loaded 410 weights: 4572 KB.
+[32m[INFO][0m Requested to load MiniMaxH3VideoVAE
+[32m[INFO][0m Model MiniMaxH3VideoVAE prepared for dynamic VRAM loading. 2677MB Staged. 0 patches attached. Force pre-loaded 128 weights: 691 KB.
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model MiniMaxH3DWD prepared for dynamic VRAM loading. 612MB Staged. 0 patches attached. Force pre-loaded 18 weights: 74 KB.
+[32m[INFO][0m Model MiniMaxH3 prepared for dynamic VRAM loading. 19995MB Staged. 210 patches attached. Force pre-loaded 210 weights: 1175 KB.
+  0%|          | 0/2 [00:00<?, ?it/s]  0%|          | 0/2 [00:00<?, ?it/s,   Model Initializing ...  ][32m[INFO][0m [TBA engine] cuda:0: unloaded other models, 5.1 GiB free (was 2.7)
+[32m[INFO][0m [TBA engine] step 65: 16359 tokens x 50 blocks in 27.7 s | int8 attention | FP32 residual, pipelined exchange, 8280 rows rescaled for FP16 | waiting for the other GPU 4.7/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.7 GiB reserved, 3.3 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 0.0 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 28.0 s in all | before the blocks 0.0 s (freeing other models 0.2 s) | blocks 27.7 s | after the blocks 0.0 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 0.0 s
+  0%|          | 0/2 [00:27<?, ?it/s,  Model Initialization complete!  ] 50%|█████     | 1/2 [00:27<00:27, 27.98s/it,  Model Initialization complete!  ][32m[INFO][0m [TBA engine] step 66: 16359 tokens x 50 blocks in 27.3 s | int8 attention | FP32 residual, pipelined exchange, 16338 rows rescaled for FP16 | waiting for the other GPU 5.0/0.0 s | peak 10.8/11.3 GiB
+[32m[INFO][0m [TBA engine] output layer: 0.0 s in the final layer, 0.0 s after it | releasing the cache 0.0 s | GPU 0 after the blocks: 9.0 GiB allocated, 10.8 GiB reserved, 3.2 GiB free after release | final layer weights on cpu,cuda:0 | between the block loop and the final layer 4.6 s (of it waiting for GPU 0 0.0 s)
+[32m[INFO][0m [TBA engine] model call: 32.0 s in all | before the blocks 0.0 s (freeing other models 0.1 s) | blocks 27.3 s | after the blocks 4.6 s | detail: leaving the engine 0.0 s, rest of the block loop 0.0 s, output layer 4.6 s
+ 50%|█████     | 1/2 [01:04<00:27, 27.98s/it]                                   100%|██████████| 2/2 [01:04<00:00, 32.04s/it]100%|██████████| 2/2 [01:04<00:00, 32.04s/it]
+[32m[INFO][0m [TBA engine] between the blocks and the final layer, the main thread was in: 2.0 s host_buffer.py:125 read_file_slice <- memory_management.py:90 read_tensor_file_slice_into <- memory_management.py:41 read_tensor_file_slice_into <- model_management.py:1563 cast_to_gathered || 0.8 s sol_h3.py:108 refine <- dwd_head.py:45 forward_dwd_head <- minimax_h3_dwd.py:49 decode <- minimax_h3_dwd.py:83 run_blocks_and_decode || 0.2 s threading.py:359 wait <- threading.py:660 wait <- threading.py:982 start <- __init__.py:752 start_sampler
+[32m[INFO][0m Requested to load MiniMaxH3AudioVAE
+[32m[INFO][0m Model MiniMaxH3AudioVAE prepared for dynamic VRAM loading. 576MB Staged. 0 patches attached. Force pre-loaded 401 weights: 539 KB.
+[32m[INFO][0m [TheBuildAI] audio: 0 of 331200 samples non-finite, largest finite 0.296
+[32m[INFO][0m [TheBuildAI] video saved in 4.3 s (x264 veryfast)
+[32m[INFO][0m [32mPrompt executed in 122.53 seconds[0m

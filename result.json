@@ -1,0 +1,212 @@
+{
+ "models_cached": false,
+ "download_done_sec": 409,
+ "dataset_upload": {
+  "sec": 1,
+  "rc": 1,
+  "msg": "Dataset creation error: The requested slug \"h3-uf-models\" is already in use by a dataset. Please choose another slug.\n"
+ },
+ "settings": {
+  "w": 864,
+  "h": 480,
+  "frames": 124,
+  "steps": 2
+ },
+ "warmup_sec": 156,
+ "warmup_ok": true,
+ "clips": [
+  {
+   "name": "lalitha4_34",
+   "sec": 114,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_35",
+   "sec": 116,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_36",
+   "sec": 114,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_37",
+   "sec": 114,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_38",
+   "sec": 118,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_39",
+   "sec": 116,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_40",
+   "sec": 116,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_41",
+   "sec": 122,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_42",
+   "sec": 121,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_43",
+   "sec": 118,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_44",
+   "sec": 118,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_45",
+   "sec": 122,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_46",
+   "sec": 118,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_47",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_48",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_49",
+   "sec": 126,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_50",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_51",
+   "sec": 122,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_52",
+   "sec": 118,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_53",
+   "sec": 121,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_54",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_55",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_56",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_57",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_58",
+   "sec": 121,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_59",
+   "sec": 118,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_60",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_61",
+   "sec": 122,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_62",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_63",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_64",
+   "sec": 120,
+   "frames": 124,
+   "ok": true
+  },
+  {
+   "name": "lalitha4_65",
+   "sec": 124,
+   "frames": 124,
+   "ok": true
+  }
+ ],
+ "total_sec": 4437
+}

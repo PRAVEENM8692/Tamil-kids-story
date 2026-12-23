@@ -1,0 +1,153 @@
+[{"stream_name":"stdout","time":0.883961611,"data":"GPU0: Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":0.884007741,"data":"GPU1: Tesla T4, 15360 MiB\n"}
+,{"stream_name":"stdout","time":0.891008861,"data":"RAM : 31.3 GiB\n"}
+,{"stream_name":"stdout","time":0.891030816,"data":"Disk: 2499 GiB free, about 47 GiB needed\n"}
+,{"stream_name":"stdout","time":0.891036377,"data":"OK\n"}
+,{"stream_name":"stdout","time":0.891040946,"data":"$ git init --quiet /kaggle/temp/ultra_fast_h3/ComfyUI\n"}
+,{"stream_name":"stdout","time":1.034960304,"data":"$ git -C /kaggle/temp/ultra_fast_h3/ComfyUI fetch --quiet --depth 1 https://github.com/comfy-org/ComfyUI.git a277b5bf213e8a44fa34817b7770b54f86ef4cea\n"}
+,{"stream_name":"stdout","time":2.610231057,"data":"$ git -C /kaggle/temp/ultra_fast_h3/ComfyUI checkout --quiet --detach a277b5bf213e8a44fa34817b7770b54f86ef4cea\n"}
+,{"stream_name":"stdout","time":2.9329747040000003,"data":"$ git init --quiet /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/ComfyUI-piFlow\n"}
+,{"stream_name":"stdout","time":2.937957805,"data":"$ git -C /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/ComfyUI-piFlow fetch --quiet --depth 1 https://github.com/Lakonik/ComfyUI-piFlow.git 4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1\n"}
+,{"stream_name":"stdout","time":3.884043801,"data":"$ git -C /kaggle/temp/ultra_fast_h3/ComfyUI/custom_nodes/ComfyUI-piFlow checkout --quiet --detach 4355cc47944e3dbfb175d5f4be3f5af0cfdc08f1\n"}
+,{"stream_name":"stdout","time":3.951363063,"data":"$ /usr/bin/python3 -m pip install -q -r /kaggle/temp/ultra_fast_h3/ComfyUI/requirements.txt\n"}
+,{"stream_name":"stdout","time":30.902056584,"data":"$ /usr/bin/python3 -m pip install -q huggingface_hub\u003e=1.5,\u003c2.0 requests psutil pillow nest_asyncio websocket-client gradio==5.50.0\n"}
+,{"stream_name":"stderr","time":43.172121679,"data":"ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\n"}
+,{"stream_name":"stderr","time":43.172158655,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\n"}
+,{"stream_name":"stderr","time":43.172163626,"data":"hf-gradio 0.4.1 requires gradio-client\u003c3.0,\u003e=2.0, but you have gradio-client 1.14.0 which is incompatible.\n"}
+,{"stream_name":"stderr","time":43.172167261,"data":"google-genai 2.12.1 requires pydantic\u003c3.0.0,\u003e=2.12.5, but you have pydantic 2.12.3 which is incompatible.\n"}
+,{"stream_name":"stderr","time":43.172170935,"data":"python-fasthtml 0.14.14 requires starlette\u003e=1.0.1, but you have starlette 0.52.1 which is incompatible.\n"}
+,{"stream_name":"stderr","time":43.172176431,"data":"google-adk 2.7.1 requires starlette\u003c2,\u003e=1.3.1, but you have starlette 0.52.1 which is incompatible.\n"}
+,{"stream_name":"stdout","time":51.284580169,"data":"Driver 580 | torch 2.11.0+cu130 (CUDA 13.0)\n"}
+,{"stream_name":"stdout","time":51.284618889,"data":"$ /usr/bin/python3 -m pip install -q transformers\u003e=4.51.3 accelerate\u003e=1.0 bitsandbytes==0.50.0\n"}
+,{"stream_name":"stdout","time":54.93917785,"data":"Using torch 2.11.0+cu130 (CUDA 13.0)\n"}
+,{"stream_name":"stdout","time":55.312274575,"data":"Downloading minimax_h3_fl2va_pruned_int8_convrot.safetensors (19.5 GiB)\n"}
+,{"stream_name":"stderr","time":55.614447824,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":246.582295529,"data":"OK minimax_h3_fl2va_pruned_int8_convrot.safetensors\n"}
+,{"stream_name":"stdout","time":246.582553399,"data":"Downloading qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors (14.6 GiB)\n"}
+,{"stream_name":"stdout","time":367.129568358,"data":"OK qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n"}
+,{"stream_name":"stdout","time":367.130091629,"data":"Downloading minimax_h3_video_vae_int8_convrot.safetensors (2.6 GiB)\n"}
+,{"stream_name":"stdout","time":379.65749982,"data":"OK minimax_h3_video_vae_int8_convrot.safetensors\n"}
+,{"stream_name":"stdout","time":383.471377007,"data":"Downloading minimax_h3_audio_vae_fp32.safetensors (0.6 GiB)\n"}
+,{"stream_name":"stdout","time":386.604543872,"data":"OK minimax_h3_audio_vae_fp32.safetensors\n"}
+,{"stream_name":"stdout","time":386.604692472,"data":"Downloading pi_h3_2step_dwd_adapter_int8_convrot.safetensors (2.0 GiB)\n"}
+,{"stream_name":"stdout","time":397.871120026,"data":"OK pi_h3_2step_dwd_adapter_int8_convrot.safetensors\n"}
+,{"stream_name":"stdout","time":397.871327902,"data":"Downloading pi_h3_4step_dwd_adapter_int8_convrot.safetensors (2.0 GiB)\n"}
+,{"stream_name":"stdout","time":408.535817447,"data":"OK pi_h3_4step_dwd_adapter_int8_convrot.safetensors\n"}
+,{"stream_name":"stdout","time":413.893208201,"data":"[  413.1s] dataset upload finished in 1 s: Dataset creation error: The requested slug \"h3-uf-models\" is already in use by a dataset. Please choose another slug.\n"}
+,{"stream_name":"stdout","time":413.893244351,"data":"\n"}
+,{"stream_name":"stdout","time":444.2679675,"data":"[  443.5s] ComfyUI ready 34 s\n"}
+,{"stream_name":"stdout","time":444.371221287,"data":"[  443.6s] warm-up running 0 s\n"}
+,{"stream_name":"stdout","time":504.494756253,"data":"[  503.7s] warm-up running 60 s\n"}
+,{"stream_name":"stdout","time":564.583188245,"data":"[  563.8s] warm-up running 120 s\n"}
+,{"stream_name":"stdout","time":600.639546311,"data":"[  599.8s] warm-up done 156 s\n"}
+,{"stream_name":"stdout","time":601.075520526,"data":"[  600.3s] lalitha4_34 running 0 s\n"}
+,{"stream_name":"stdout","time":661.186177965,"data":"[  660.4s] lalitha4_34 running 60 s\n"}
+,{"stream_name":"stdout","time":715.289023573,"data":"[  714.5s] clip lalitha4_34 done in 114 s\n"}
+,{"stream_name":"stdout","time":715.625250596,"data":"[  714.8s] lalitha4_35 running 0 s\n"}
+,{"stream_name":"stdout","time":775.738096825,"data":"[  774.9s] lalitha4_35 running 60 s\n"}
+,{"stream_name":"stdout","time":831.827919273,"data":"[  831.0s] clip lalitha4_35 done in 116 s\n"}
+,{"stream_name":"stdout","time":832.215198032,"data":"[  831.4s] lalitha4_36 running 0 s\n"}
+,{"stream_name":"stdout","time":892.331341003,"data":"[  891.5s] lalitha4_36 running 60 s\n"}
+,{"stream_name":"stdout","time":946.411015645,"data":"[  945.6s] clip lalitha4_36 done in 114 s\n"}
+,{"stream_name":"stdout","time":946.765034165,"data":"[  946.0s] lalitha4_37 running 0 s\n"}
+,{"stream_name":"stdout","time":1006.861510897,"data":"[ 1006.1s] lalitha4_37 running 60 s\n"}
+,{"stream_name":"stdout","time":1060.941284424,"data":"[ 1060.1s] clip lalitha4_37 done in 114 s\n"}
+,{"stream_name":"stdout","time":1061.338465805,"data":"[ 1060.5s] lalitha4_38 running 0 s\n"}
+,{"stream_name":"stdout","time":1121.43124103,"data":"[ 1120.6s] lalitha4_38 running 60 s\n"}
+,{"stream_name":"stdout","time":1179.538388501,"data":"[ 1178.7s] clip lalitha4_38 done in 118 s\n"}
+,{"stream_name":"stdout","time":1179.889194284,"data":"[ 1179.1s] lalitha4_39 running 0 s\n"}
+,{"stream_name":"stdout","time":1240.006999338,"data":"[ 1239.2s] lalitha4_39 running 60 s\n"}
+,{"stream_name":"stdout","time":1296.100787669,"data":"[ 1295.3s] clip lalitha4_39 done in 116 s\n"}
+,{"stream_name":"stdout","time":1296.441098878,"data":"[ 1295.6s] lalitha4_40 running 0 s\n"}
+,{"stream_name":"stdout","time":1356.544372284,"data":"[ 1355.7s] lalitha4_40 running 60 s\n"}
+,{"stream_name":"stdout","time":1412.719379608,"data":"[ 1411.9s] clip lalitha4_40 done in 116 s\n"}
+,{"stream_name":"stdout","time":1413.063977554,"data":"[ 1412.3s] lalitha4_41 running 0 s\n"}
+,{"stream_name":"stdout","time":1473.18917985,"data":"[ 1472.4s] lalitha4_41 running 60 s\n"}
+,{"stream_name":"stdout","time":1533.307832025,"data":"[ 1532.5s] lalitha4_41 running 120 s\n"}
+,{"stream_name":"stdout","time":1535.312705192,"data":"[ 1534.5s] clip lalitha4_41 done in 122 s\n"}
+,{"stream_name":"stdout","time":1535.674755039,"data":"[ 1534.9s] lalitha4_42 running 0 s\n"}
+,{"stream_name":"stdout","time":1596.049618029,"data":"[ 1595.2s] lalitha4_42 running 60 s\n"}
+,{"stream_name":"stdout","time":1656.821265063,"data":"[ 1656.0s] clip lalitha4_42 done in 121 s\n"}
+,{"stream_name":"stdout","time":1657.177074717,"data":"[ 1656.4s] lalitha4_43 running 0 s\n"}
+,{"stream_name":"stdout","time":1717.278855973,"data":"[ 1716.5s] lalitha4_43 running 60 s\n"}
+,{"stream_name":"stdout","time":1775.382776664,"data":"[ 1774.6s] clip lalitha4_43 done in 118 s\n"}
+,{"stream_name":"stdout","time":1775.762457044,"data":"[ 1775.0s] lalitha4_44 running 0 s\n"}
+,{"stream_name":"stdout","time":1835.862742244,"data":"[ 1835.1s] lalitha4_44 running 60 s\n"}
+,{"stream_name":"stdout","time":1894.125911163,"data":"[ 1893.3s] clip lalitha4_44 done in 118 s\n"}
+,{"stream_name":"stdout","time":1894.485454744,"data":"[ 1893.7s] lalitha4_45 running 0 s\n"}
+,{"stream_name":"stdout","time":1954.580467989,"data":"[ 1953.8s] lalitha4_45 running 60 s\n"}
+,{"stream_name":"stdout","time":2014.685552599,"data":"[ 2013.9s] lalitha4_45 running 120 s\n"}
+,{"stream_name":"stdout","time":2016.692920749,"data":"[ 2015.9s] clip lalitha4_45 done in 122 s\n"}
+,{"stream_name":"stdout","time":2017.063743757,"data":"[ 2016.3s] lalitha4_46 running 0 s\n"}
+,{"stream_name":"stdout","time":2077.170936906,"data":"[ 2076.4s] lalitha4_46 running 60 s\n"}
+,{"stream_name":"stdout","time":2135.284894901,"data":"[ 2134.5s] clip lalitha4_46 done in 118 s\n"}
+,{"stream_name":"stdout","time":2135.726667623,"data":"[ 2134.9s] lalitha4_47 running 0 s\n"}
+,{"stream_name":"stdout","time":2195.820590651,"data":"[ 2195.0s] lalitha4_47 running 60 s\n"}
+,{"stream_name":"stdout","time":2255.929958915,"data":"[ 2255.1s] clip lalitha4_47 done in 120 s\n"}
+,{"stream_name":"stdout","time":2256.295274993,"data":"[ 2255.5s] lalitha4_48 running 0 s\n"}
+,{"stream_name":"stdout","time":2316.402627443,"data":"[ 2315.6s] lalitha4_48 running 60 s\n"}
+,{"stream_name":"stdout","time":2376.54477616,"data":"[ 2375.7s] clip lalitha4_48 done in 120 s\n"}
+,{"stream_name":"stdout","time":2377.005013339,"data":"[ 2376.2s] lalitha4_49 running 0 s\n"}
+,{"stream_name":"stdout","time":2437.102717842,"data":"[ 2436.3s] lalitha4_49 running 60 s\n"}
+,{"stream_name":"stdout","time":2497.235773245,"data":"[ 2496.4s] lalitha4_49 running 120 s\n"}
+,{"stream_name":"stdout","time":2503.249589258,"data":"[ 2502.4s] clip lalitha4_49 done in 126 s\n"}
+,{"stream_name":"stdout","time":2503.564007746,"data":"[ 2502.8s] lalitha4_50 running 0 s\n"}
+,{"stream_name":"stdout","time":2563.66156682,"data":"[ 2562.9s] lalitha4_50 running 60 s\n"}
+,{"stream_name":"stdout","time":2623.769769299,"data":"[ 2623.0s] clip lalitha4_50 done in 120 s\n"}
+,{"stream_name":"stdout","time":2624.077231218,"data":"[ 2623.3s] lalitha4_51 running 0 s\n"}
+,{"stream_name":"stdout","time":2684.168666057,"data":"[ 2683.4s] lalitha4_51 running 60 s\n"}
+,{"stream_name":"stdout","time":2744.285815159,"data":"[ 2743.5s] lalitha4_51 running 120 s\n"}
+,{"stream_name":"stdout","time":2746.289898042,"data":"[ 2745.5s] clip lalitha4_51 done in 122 s\n"}
+,{"stream_name":"stdout","time":2746.652408463,"data":"[ 2745.9s] lalitha4_52 running 0 s\n"}
+,{"stream_name":"stdout","time":2806.7549877,"data":"[ 2806.0s] lalitha4_52 running 60 s\n"}
+,{"stream_name":"stdout","time":2864.85434337,"data":"[ 2864.1s] clip lalitha4_52 done in 118 s\n"}
+,{"stream_name":"stdout","time":2865.18897219,"data":"[ 2864.4s] lalitha4_53 running 0 s\n"}
+,{"stream_name":"stdout","time":2925.292852421,"data":"[ 2924.5s] lalitha4_53 running 60 s\n"}
+,{"stream_name":"stdout","time":2985.765285292,"data":"[ 2985.0s] clip lalitha4_53 done in 121 s\n"}
+,{"stream_name":"stdout","time":2986.09026762,"data":"[ 2985.3s] lalitha4_54 running 0 s\n"}
+,{"stream_name":"stdout","time":3046.203734625,"data":"[ 3045.4s] lalitha4_54 running 60 s\n"}
+,{"stream_name":"stdout","time":3106.309469429,"data":"[ 3105.5s] clip lalitha4_54 done in 120 s\n"}
+,{"stream_name":"stdout","time":3106.691390955,"data":"[ 3105.9s] lalitha4_55 running 0 s\n"}
+,{"stream_name":"stdout","time":3166.789929735,"data":"[ 3166.0s] lalitha4_55 running 60 s\n"}
+,{"stream_name":"stdout","time":3226.89706124,"data":"[ 3226.1s] clip lalitha4_55 done in 120 s\n"}
+,{"stream_name":"stdout","time":3227.249155907,"data":"[ 3226.4s] lalitha4_56 running 0 s\n"}
+,{"stream_name":"stdout","time":3287.344176657,"data":"[ 3286.5s] lalitha4_56 running 60 s\n"}
+,{"stream_name":"stdout","time":3347.571160819,"data":"[ 3346.8s] clip lalitha4_56 done in 120 s\n"}
+,{"stream_name":"stdout","time":3347.913269668,"data":"[ 3347.1s] lalitha4_57 running 0 s\n"}
+,{"stream_name":"stdout","time":3408.018266529,"data":"[ 3407.2s] lalitha4_57 running 60 s\n"}
+,{"stream_name":"stdout","time":3468.124776082,"data":"[ 3467.3s] clip lalitha4_57 done in 120 s\n"}
+,{"stream_name":"stdout","time":3468.484896465,"data":"[ 3467.7s] lalitha4_58 running 0 s\n"}
+,{"stream_name":"stdout","time":3528.582740528,"data":"[ 3527.8s] lalitha4_58 running 60 s\n"}
+,{"stream_name":"stdout","time":3589.372247316,"data":"[ 3588.6s] clip lalitha4_58 done in 121 s\n"}
+,{"stream_name":"stdout","time":3589.6994539,"data":"[ 3588.9s] lalitha4_59 running 0 s\n"}
+,{"stream_name":"stdout","time":3649.786840033,"data":"[ 3649.0s] lalitha4_59 running 60 s\n"}
+,{"stream_name":"stdout","time":3707.89506753,"data":"[ 3707.1s] clip lalitha4_59 done in 118 s\n"}
+,{"stream_name":"stdout","time":3708.247250249,"data":"[ 3707.4s] lalitha4_60 running 0 s\n"}
+,{"stream_name":"stdout","time":3768.342054182,"data":"[ 3767.5s] lalitha4_60 running 60 s\n"}
+,{"stream_name":"stdout","time":3828.482252844,"data":"[ 3827.7s] clip lalitha4_60 done in 120 s\n"}
+,{"stream_name":"stdout","time":3828.87021957,"data":"[ 3828.1s] lalitha4_61 running 0 s\n"}
+,{"stream_name":"stdout","time":3888.962010591,"data":"[ 3888.2s] lalitha4_61 running 60 s\n"}
+,{"stream_name":"stdout","time":3949.075959965,"data":"[ 3948.3s] lalitha4_61 running 120 s\n"}
+,{"stream_name":"stdout","time":3951.081571015,"data":"[ 3950.3s] clip lalitha4_61 done in 122 s\n"}
+,{"stream_name":"stdout","time":3951.435770117,"data":"[ 3950.6s] lalitha4_62 running 0 s\n"}
+,{"stream_name":"stdout","time":4011.555466702,"data":"[ 4010.8s] lalitha4_62 running 60 s\n"}
+,{"stream_name":"stdout","time":4071.767056695,"data":"[ 4071.0s] clip lalitha4_62 done in 120 s\n"}
+,{"stream_name":"stdout","time":4072.150382676,"data":"[ 4071.3s] lalitha4_63 running 0 s\n"}
+,{"stream_name":"stdout","time":4132.250444537,"data":"[ 4131.4s] lalitha4_63 running 60 s\n"}
+,{"stream_name":"stdout","time":4192.382192843,"data":"[ 4191.6s] clip lalitha4_63 done in 120 s\n"}
+,{"stream_name":"stdout","time":4192.770865527,"data":"[ 4192.0s] lalitha4_64 running 0 s\n"}
+,{"stream_name":"stdout","time":4252.867390642,"data":"[ 4252.1s] lalitha4_64 running 60 s\n"}
+,{"stream_name":"stdout","time":4313.188044752,"data":"[ 4312.4s] clip lalitha4_64 done in 120 s\n"}
+,{"stream_name":"stdout","time":4313.568016671,"data":"[ 4312.8s] lalitha4_65 running 0 s\n"}
+,{"stream_name":"stdout","time":4373.694903933,"data":"[ 4372.9s] lalitha4_65 running 60 s\n"}
+,{"stream_name":"stdout","time":4433.818954078,"data":"[ 4433.0s] lalitha4_65 running 120 s\n"}
+,{"stream_name":"stdout","time":4437.838558146,"data":"[ 4437.0s] clip lalitha4_65 done in 124 s\n"}
+,{"stream_name":"stdout","time":4437.854078961,"data":"[ 4437.1s] waiting for the dataset upload to finish...\n"}
+,{"stream_name":"stdout","time":4437.854103653,"data":"[ 4437.1s] ALL DONE\n"}
+,{"stream_name":"stderr","time":4441.23699153,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4441.23702534,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4441.547791223,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4441.547819336,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4442.999198934,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4444.027935202,"data":"[NbConvertApp] Writing 527028 bytes to __results__.html\n"}
+]
