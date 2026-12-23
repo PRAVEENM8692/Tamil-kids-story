@@ -10,7 +10,8 @@
    "chars": [
     "OFFICER"
    ],
-   "scene": "A police evidence table with rows of gold jewellery under a harsh white light, an officer's gloved hands arranging the pieces"
+   "scene": "A police evidence table with rows of gold jewellery under a harsh white light, an officer's gloved hands arranging the pieces",
+   "cam": "slow dolly-in towards the subject"
   },
   {
    "n": 2,
@@ -18,7 +19,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "closeup",
    "chars": [],
-   "scene": "A ledger page with two columns of weights where the lower total is clearly short, a pen hovering over the gap"
+   "scene": "A ledger page with two columns of weights where the lower total is clearly short, a pen hovering over the gap",
+   "cam": "slow push-in close on the face, shallow depth of field"
   },
   {
    "n": 3,
@@ -28,7 +30,8 @@
    "chars": [
     "MURUGAN"
    ],
-   "scene": "A calm lean man in a plain checked shirt sitting alone on a bench in a bare room, face half in shadow"
+   "scene": "A calm lean man in a plain checked shirt sitting alone on a bench in a bare room, face half in shadow",
+   "cam": "slow tracking shot sideways following the subject"
   },
   {
    "n": 4,
@@ -36,7 +39,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
    "chars": [],
-   "scene": "A tall prison gate and high wall at night in Bengaluru, a single lamp, a police van waiting"
+   "scene": "A tall prison gate and high wall at night in Bengaluru, a single lamp, a police van waiting",
+   "cam": "slow pan from left to right across the scene"
   },
   {
    "n": 5,
@@ -44,7 +48,8 @@
    "mood": "high contrast, single red accent",
    "shot": "low",
    "chars": [],
-   "scene": "The shuttered three-storey jewellery showroom in Trichy at night, one red light on the door"
+   "scene": "The shuttered three-storey jewellery showroom in Trichy at night, one red light on the door",
+   "cam": "low-angle camera slowly rising, powerful and threatening"
   },
   {
    "n": 6,
@@ -52,7 +57,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
    "chars": [],
-   "scene": "Trichy Chathiram bus stand area at night, a closed three-storey jewellery showroom beside it, empty street"
+   "scene": "Trichy Chathiram bus stand area at night, a closed three-storey jewellery showroom beside it, empty street",
+   "cam": "slow crane-up reveal of the whole scene"
   },
   {
    "n": 7,
@@ -63,7 +69,8 @@
     "CAT",
     "DOG"
    ],
-   "scene": "Two men in rubber cat and dog masks climbing through a small opening in a wall into a dark showroom"
+   "scene": "Two men in rubber cat and dog masks climbing through a small opening in a wall into a dark showroom",
+   "cam": "gentle push-in on the subject"
   },
   {
    "n": 8,
@@ -71,7 +78,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "closeup",
    "chars": [],
-   "scene": "Empty glass display cases with bare velvet trays, a torch beam moving across them"
+   "scene": "Empty glass display cases with bare velvet trays, a torch beam moving across them",
+   "cam": "very slow dolly-in with slight rack focus"
   },
   {
    "n": 9,
@@ -81,7 +89,8 @@
    "chars": [
     "COMMISSIONER"
    ],
-   "scene": "A police commissioner standing in the looted showroom looking at the empty cases, hands on hips"
+   "scene": "A police commissioner standing in the looted showroom looking at the empty cases, hands on hips",
+   "cam": "slow orbit a little around the subject"
   },
   {
    "n": 10,
@@ -91,7 +100,8 @@
    "chars": [
     "SP"
    ],
-   "scene": "A police officer staring at a wall map of Tamil Nadu with a red pin on Trichy, thinking hard"
+   "scene": "A police officer staring at a wall map of Tamil Nadu with a red pin on Trichy, thinking hard",
+   "cam": "slow drift to the side keeping the face in focus"
   },
   {
    "n": 11,
@@ -101,7 +111,8 @@
    "chars": [
     "POLICEMAN"
    ],
-   "scene": "A police checkpost on a road near Thiruvarur at dawn, a barricade and a traffic policeman with a baton"
+   "scene": "A police checkpost on a road near Thiruvarur at dawn, a barricade and a traffic policeman with a baton",
+   "cam": "slow pan from right to left"
   },
   {
    "n": 12,
@@ -112,7 +123,8 @@
     "SURESH",
     "MANIKANDAN"
    ],
-   "scene": "Two men speeding on a motorcycle toward a police checkpost, the pillion rider looking back in panic"
+   "scene": "Two men speeding on a motorcycle toward a police checkpost, the pillion rider looking back in panic",
+   "cam": "slow dolly-in towards the subject"
   },
   {
    "n": 13,
@@ -122,7 +134,8 @@
    "chars": [
     "POLICEMAN"
    ],
-   "scene": "A traffic policeman on a motorcycle chasing at speed down a narrow village road, dust rising"
+   "scene": "A traffic policeman on a motorcycle chasing at speed down a narrow village road, dust rising",
+   "cam": "handheld-style slow drift"
   },
   {
    "n": 14,
@@ -130,7 +143,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "closeup",
    "chars": [],
-   "scene": "A CCTV monitor showing grainy checkpost footage of a motorbike and a chasing police bike, no readable text"
+   "scene": "A CCTV monitor showing grainy checkpost footage of a motorbike and a chasing police bike, no readable text",
+   "cam": "slow push-in close on the face, shallow depth of field"
   },
   {
    "n": 15,
@@ -141,7 +155,8 @@
     "MANIKANDAN",
     "POLICEMAN"
    ],
-   "scene": "A scared lean man sitting on the ground at a roadside with hands raised, a canvas bag of gold ornaments open beside him, policemen standing around"
+   "scene": "A scared lean man sitting on the ground at a roadside with hands raised, a canvas bag of gold ornaments open beside him, policemen standing around",
+   "cam": "slow tracking shot sideways following the subject"
   },
   {
    "n": 16,
@@ -151,7 +166,8 @@
    "chars": [
     "KANAGAVALLI"
    ],
-   "scene": "A tired woman in a faded cotton saree sitting on a bench in a police station corridor, head bowed"
+   "scene": "A tired woman in a faded cotton saree sitting on a bench in a police station corridor, head bowed",
+   "cam": "gentle push-in on the subject"
   },
   {
    "n": 17,
@@ -159,7 +175,8 @@
    "mood": "high contrast, single red accent",
    "shot": "topdown",
    "chars": [],
-   "scene": "A police investigation board seen from above with photographs and red strings all converging on one central photograph of a man"
+   "scene": "A police investigation board seen from above with photographs and red strings all converging on one central photograph of a man",
+   "cam": "top-down camera slowly descending"
   },
   {
    "n": 18,
@@ -167,7 +184,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "closeup",
    "chars": [],
-   "scene": "A thick police dossier of old yellowed case files stacked on a desk, rubber stamp marks, a hand opening it"
+   "scene": "A thick police dossier of old yellowed case files stacked on a desk, rubber stamp marks, a hand opening it",
+   "cam": "very slow dolly-in with slight rack focus"
   },
   {
    "n": 19,
@@ -175,7 +193,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
    "chars": [],
-   "scene": "A Hyderabad city police station exterior in early morning with a police jeep outside"
+   "scene": "A Hyderabad city police station exterior in early morning with a police jeep outside",
+   "cam": "slow pan from left to right across the scene"
   },
   {
    "n": 20,
@@ -185,7 +204,8 @@
    "chars": [
     "MURUGAN"
    ],
-   "scene": "A lean man in a checked shirt posing as a film producer holding a script folder in front of a modest city house"
+   "scene": "A lean man in a checked shirt posing as a film producer holding a script folder in front of a modest city house",
+   "cam": "slow orbit a little around the subject"
   },
   {
    "n": 21,
@@ -193,7 +213,8 @@
    "mood": "warm natural daylight",
    "shot": "closeup",
    "chars": [],
-   "scene": "A film clapboard and an old camera on a small low-budget movie set in a rented house"
+   "scene": "A film clapboard and an old camera on a small low-budget movie set in a rented house",
+   "cam": "slow drift to the side keeping the face in focus"
   },
   {
    "n": 22,
@@ -203,7 +224,8 @@
    "chars": [
     "SURESH"
    ],
-   "scene": "A wiry young man in a dark T-shirt acting as the hero in front of a camera on a small Telugu film set, a small crew watching"
+   "scene": "A wiry young man in a dark T-shirt acting as the hero in front of a camera on a small Telugu film set, a small crew watching",
+   "cam": "handheld-style slow drift"
   },
   {
    "n": 23,
@@ -211,7 +233,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "low",
    "chars": [],
-   "scene": "A dusty cardboard box of unreleased film reels on a shelf in a dim room"
+   "scene": "A dusty cardboard box of unreleased film reels on a shelf in a dim room",
+   "cam": "low-angle camera slowly rising, powerful and threatening"
   },
   {
    "n": 24,
@@ -221,7 +244,8 @@
    "chars": [
     "MURUGAN"
    ],
-   "scene": "A lean man handing a bundle of cash to an elderly village woman in front of a small tiled-roof house in Thiruvarur, villagers watching with respect"
+   "scene": "A lean man handing a bundle of cash to an elderly village woman in front of a small tiled-roof house in Thiruvarur, villagers watching with respect",
+   "cam": "slow tracking shot sideways following the subject"
   },
   {
    "n": 25,
@@ -231,7 +255,8 @@
    "chars": [
     "MURUGAN"
    ],
-   "scene": "A man walking alone along a railway track at dusk with a bag, glancing over his shoulder"
+   "scene": "A man walking alone along a railway track at dusk with a bag, glancing over his shoulder",
+   "cam": "slow crane-up reveal of the whole scene"
   },
   {
    "n": 26,
@@ -241,7 +266,8 @@
    "chars": [
     "KANAGAVALLI"
    ],
-   "scene": "A woman in a faded saree behind prison bars looking down"
+   "scene": "A woman in a faded saree behind prison bars looking down",
+   "cam": "gentle push-in on the subject"
   },
   {
    "n": 27,
@@ -251,7 +277,8 @@
    "chars": [
     "POLICEMAN"
    ],
-   "scene": "Police vehicles parked outside a village house in Tamil Nadu, officers leading relatives out"
+   "scene": "Police vehicles parked outside a village house in Tamil Nadu, officers leading relatives out",
+   "cam": "slow pan from right to left"
   },
   {
    "n": 28,
@@ -259,7 +286,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
    "chars": [],
-   "scene": "A crowded Bengaluru court corridor with advocates in black coats, a lean man in a checked shirt walking in alone toward the court hall"
+   "scene": "A crowded Bengaluru court corridor with advocates in black coats, a lean man in a checked shirt walking in alone toward the court hall",
+   "cam": "slow dolly-in towards the subject"
   },
   {
    "n": 29,
@@ -269,7 +297,8 @@
    "chars": [
     "MURUGAN"
    ],
-   "scene": "A lean man standing in a court dock with hands folded, calm calculating eyes, police beside him"
+   "scene": "A lean man standing in a court dock with hands folded, calm calculating eyes, police beside him",
+   "cam": "slow push-in close on the face, shallow depth of field"
   },
   {
    "n": 30,
@@ -277,7 +306,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "wide",
    "chars": [],
-   "scene": "The main gate of a central prison in Bengaluru with high walls, early morning"
+   "scene": "The main gate of a central prison in Bengaluru with high walls, early morning",
+   "cam": "slow pan from left to right across the scene"
   },
   {
    "n": 31,
@@ -287,7 +317,8 @@
    "chars": [
     "OFFICER"
    ],
-   "scene": "A Tiruchirappalli police officer typing a formal letter at a desk, a stamp pad and file beside him"
+   "scene": "A Tiruchirappalli police officer typing a formal letter at a desk, a stamp pad and file beside him",
+   "cam": "very slow dolly-in with slight rack focus"
   },
   {
    "n": 32,
@@ -297,7 +328,8 @@
    "chars": [
     "MURUGAN"
    ],
-   "scene": "A man in a checked shirt escorted by police seen through the window of a van driving along a highway at night"
+   "scene": "A man in a checked shirt escorted by police seen through the window of a van driving along a highway at night",
+   "cam": "slow orbit a little around the subject"
   },
   {
    "n": 33,
@@ -305,7 +337,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "wide",
    "chars": [],
-   "scene": "The gate of Tiruchirappalli central prison with a police escort vehicle outside"
+   "scene": "The gate of Tiruchirappalli central prison with a police escort vehicle outside",
+   "cam": "slow crane-up reveal of the whole scene"
   },
   {
    "n": 34,
@@ -316,7 +349,8 @@
     "OFFICER",
     "MURUGAN"
    ],
-   "scene": "An interrogation room with a police officer facing a seated man, a file on the table between them, a single hanging bulb"
+   "scene": "An interrogation room with a police officer facing a seated man, a file on the table between them, a single hanging bulb",
+   "cam": "handheld-style slow drift"
   },
   {
    "n": 35,
@@ -324,7 +358,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "closeup",
    "chars": [],
-   "scene": "A police interrogation file with a highlighted line and a pen resting on it, no readable text"
+   "scene": "A police interrogation file with a highlighted line and a pen resting on it, no readable text",
+   "cam": "slow drift to the side keeping the face in focus"
   },
   {
    "n": 36,
@@ -332,7 +367,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
    "chars": [],
-   "scene": "Anna Nagar police station in Chennai in the evening, a police jeep at the gate"
+   "scene": "Anna Nagar police station in Chennai in the evening, a police jeep at the gate",
+   "cam": "slow pan from right to left"
   },
   {
    "n": 37,
@@ -343,7 +379,8 @@
     "OFFICER",
     "MURUGAN"
    ],
-   "scene": "Chennai police officers escorting a man in a checked shirt back into a van at night"
+   "scene": "Chennai police officers escorting a man in a checked shirt back into a van at night",
+   "cam": "slow tracking shot sideways following the subject"
   },
   {
    "n": 38,
@@ -351,7 +388,8 @@
    "mood": "high contrast, single red accent",
    "shot": "topdown",
    "chars": [],
-   "scene": "A map of south India seen from above with four states marked and red lines pulling from one point"
+   "scene": "A map of south India seen from above with four states marked and red lines pulling from one point",
+   "cam": "slow top-down drift and gentle rotation"
   },
   {
    "n": 39,
@@ -359,7 +397,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "closeup",
    "chars": [],
-   "scene": "A hand turning a heavy iron door handle, the door opening a crack with light spilling out"
+   "scene": "A hand turning a heavy iron door handle, the door opening a crack with light spilling out",
+   "cam": "slow push-in close on the face, shallow depth of field"
   },
   {
    "n": 40,
@@ -367,7 +406,8 @@
    "mood": "high contrast, single red accent",
    "shot": "low",
    "chars": [],
-   "scene": "A half-open iron door in a dark corridor, the rest of the room still hidden"
+   "scene": "A half-open iron door in a dark corridor, the rest of the room still hidden",
+   "cam": "low-angle camera slowly rising, powerful and threatening"
   },
   {
    "n": 41,
@@ -375,7 +415,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "topdown",
    "chars": [],
-   "scene": "A clean desk with a weighing scale and neat rows of gold ornaments, a ledger beside them"
+   "scene": "A clean desk with a weighing scale and neat rows of gold ornaments, a ledger beside them",
+   "cam": "top-down camera slowly descending"
   },
   {
    "n": 42,
@@ -383,7 +424,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "closeup",
    "chars": [],
-   "scene": "Gold ornaments being weighed on a digital scale, the display blurred"
+   "scene": "Gold ornaments being weighed on a digital scale, the display blurred",
+   "cam": "very slow dolly-in with slight rack focus"
   },
   {
    "n": 43,
@@ -393,7 +435,8 @@
    "chars": [
     "OFFICER"
    ],
-   "scene": "A police clerk laying out a small bundle of gold ornaments from a cloth bag for inventory"
+   "scene": "A police clerk laying out a small bundle of gold ornaments from a cloth bag for inventory",
+   "cam": "gentle push-in on the subject"
   },
   {
    "n": 44,
@@ -403,7 +446,8 @@
    "chars": [
     "OFFICER"
    ],
-   "scene": "The Cauvery riverbank at dusk, police around a dig pit, gold bundles being lifted out"
+   "scene": "The Cauvery riverbank at dusk, police around a dig pit, gold bundles being lifted out",
+   "cam": "slow dolly-in towards the subject"
   },
   {
    "n": 45,
@@ -411,7 +455,8 @@
    "mood": "high contrast, single red accent",
    "shot": "closeup",
    "chars": [],
-   "scene": "A ledger with a large blank gap between two totals, a finger pointing at it"
+   "scene": "A ledger with a large blank gap between two totals, a finger pointing at it",
+   "cam": "slow drift to the side keeping the face in focus"
   },
   {
    "n": 46,
@@ -419,7 +464,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "wide",
    "chars": [],
-   "scene": "An empty dark room with an open cupboard and nothing inside, one beam of light"
+   "scene": "An empty dark room with an open cupboard and nothing inside, one beam of light",
+   "cam": "slow pan from left to right across the scene"
   },
   {
    "n": 47,
@@ -427,7 +473,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "wide",
    "chars": [],
-   "scene": "A prison hospital corridor in Bengaluru, dim light, a guard sitting on a stool"
+   "scene": "A prison hospital corridor in Bengaluru, dim light, a guard sitting on a stool",
+   "cam": "slow crane-up reveal of the whole scene"
   },
   {
    "n": 48,
@@ -435,7 +482,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "closeup",
    "chars": [],
-   "scene": "A medical file and an X-ray film clipped to a light box, blurred, no readable text"
+   "scene": "A medical file and an X-ray film clipped to a light box, blurred, no readable text",
+   "cam": "slow push-in close on the face, shallow depth of field"
   },
   {
    "n": 49,
@@ -443,7 +491,8 @@
    "mood": "warm natural daylight",
    "shot": "wide",
    "chars": [],
-   "scene": "An old colonial-style government hospital building in Bengaluru in the afternoon"
+   "scene": "An old colonial-style government hospital building in Bengaluru in the afternoon",
+   "cam": "slow pan from right to left"
   },
   {
    "n": 50,
@@ -453,7 +502,8 @@
    "chars": [
     "MURUGAN"
    ],
-   "scene": "A thin weak man lying in a hospital bed with a police guard seated nearby, window light, tired"
+   "scene": "A thin weak man lying in a hospital bed with a police guard seated nearby, window light, tired",
+   "cam": "slow orbit a little around the subject"
   },
   {
    "n": 51,
@@ -461,7 +511,8 @@
    "mood": "high contrast, single red accent",
    "shot": "closeup",
    "chars": [],
-   "scene": "A wall clock showing just after midnight in a dark prison ward, no numbers readable"
+   "scene": "A wall clock showing just after midnight in a dark prison ward, no numbers readable",
+   "cam": "very slow dolly-in with slight rack focus"
   },
   {
    "n": 52,
@@ -469,7 +520,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "wide",
    "chars": [],
-   "scene": "A dark prison hospital ward at night with rows of empty metal beds and one lamp"
+   "scene": "A dark prison hospital ward at night with rows of empty metal beds and one lamp",
+   "cam": "slow dolly-in towards the subject"
   },
   {
    "n": 53,
@@ -477,7 +529,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "medium",
    "chars": [],
-   "scene": "A prison doctor in a white coat standing beside a bed with a curtain half drawn, only a white sheet visible"
+   "scene": "A prison doctor in a white coat standing beside a bed with a curtain half drawn, only a white sheet visible",
+   "cam": "handheld-style slow drift"
   },
   {
    "n": 54,
@@ -485,7 +538,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "closeup",
    "chars": [],
-   "scene": "A custody remand paper clipped to a file with a pen resting on it, no readable text"
+   "scene": "A custody remand paper clipped to a file with a pen resting on it, no readable text",
+   "cam": "slow drift to the side keeping the face in focus"
   },
   {
    "n": 55,
@@ -493,7 +547,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "wide",
    "chars": [],
-   "scene": "Prison officials in uniform standing in a corridor at dawn, one holding a clipboard"
+   "scene": "Prison officials in uniform standing in a corridor at dawn, one holding a clipboard",
+   "cam": "slow pan from left to right across the scene"
   },
   {
    "n": 56,
@@ -501,7 +556,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "low",
    "chars": [],
-   "scene": "A single empty hospital bed with a folded white sheet beside a window with first light"
+   "scene": "A single empty hospital bed with a folded white sheet beside a window with first light",
+   "cam": "low-angle camera slowly rising, powerful and threatening"
   },
   {
    "n": 57,
@@ -509,7 +565,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "medium",
    "chars": [],
-   "scene": "An empty Bengaluru court hall, the accused's dock bare, the judge's chair behind it"
+   "scene": "An empty Bengaluru court hall, the accused's dock bare, the judge's chair behind it",
+   "cam": "slow tracking shot sideways following the subject"
   },
   {
    "n": 58,
@@ -517,7 +574,8 @@
    "mood": "high contrast, single red accent",
    "shot": "closeup",
    "chars": [],
-   "scene": "A torn envelope with bundles of cash on a table in dim light"
+   "scene": "A torn envelope with bundles of cash on a table in dim light",
+   "cam": "slow push-in close on the face, shallow depth of field"
   },
   {
    "n": 59,
@@ -525,7 +583,8 @@
    "mood": "tense neutral tones, low light",
    "shot": "topdown",
    "chars": [],
-   "scene": "A table covered with unsorted photographs of gold ornaments and jewellers' receipts, nothing connected"
+   "scene": "A table covered with unsorted photographs of gold ornaments and jewellers' receipts, nothing connected",
+   "cam": "slow top-down drift and gentle rotation"
   },
   {
    "n": 60,
@@ -533,7 +592,8 @@
    "mood": "grey desaturated tones, soft light",
    "shot": "wide",
    "chars": [],
-   "scene": "A dusty file room with shelves of case files, one thick file open on a desk"
+   "scene": "A dusty file room with shelves of case files, one thick file open on a desk",
+   "cam": "slow crane-up reveal of the whole scene"
   },
   {
    "n": 61,
@@ -541,7 +601,8 @@
    "mood": "high contrast, single red accent",
    "shot": "low",
    "chars": [],
-   "scene": "A small square hole in a wall seen from outside, light coming through"
+   "scene": "A small square hole in a wall seen from outside, light coming through",
+   "cam": "low-angle camera slowly rising, powerful and threatening"
   },
   {
    "n": 62,
@@ -549,7 +610,8 @@
    "mood": "warm natural daylight",
    "shot": "medium",
    "chars": [],
-   "scene": "A police checkpost barrier at dawn with a lone motorbike's headlight approaching"
+   "scene": "A police checkpost barrier at dawn with a lone motorbike's headlight approaching",
+   "cam": "gentle push-in on the subject"
   },
   {
    "n": 63,
@@ -557,7 +619,8 @@
    "mood": "high contrast, single red accent",
    "shot": "topdown",
    "chars": [],
-   "scene": "A ledger with the last row blank, a pen lying across it"
+   "scene": "A ledger with the last row blank, a pen lying across it",
+   "cam": "top-down camera slowly descending"
   },
   {
    "n": 64,
@@ -565,7 +628,8 @@
    "mood": "cold blue and teal tones, deep shadows",
    "shot": "closeup",
    "chars": [],
-   "scene": "A single gold chain lying across an empty velvet tray in a closed jewellery showroom"
+   "scene": "A single gold chain lying across an empty velvet tray in a closed jewellery showroom",
+   "cam": "very slow dolly-in with slight rack focus"
   },
   {
    "n": 65,
@@ -573,7 +637,8 @@
    "mood": "warm natural daylight",
    "shot": "wide",
    "chars": [],
-   "scene": "The empty Trichy showroom at dawn, shutters being raised, first sunlight"
+   "scene": "The empty Trichy showroom at dawn, shutters being raised, first sunlight",
+   "cam": "slow pan from right to left"
   }
  ]
 }

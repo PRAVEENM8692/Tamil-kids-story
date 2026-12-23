@@ -61,7 +61,7 @@ jobs:
           base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/pics-{ep}"
           cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": f"{base}/{n:02d}.jpg",
                            "prompt": sc["style"] + shots[n]["scene"] + ", " + shots[n].get("mood", "") +
-                                     ", natural realistic motion, slow cinematic camera move, keep the same people, faces and art style as the first frame, no text, no subtitles"} for n in nums if n in shots]
+                                     ", camera: " + shots[n].get("cam", "slow cinematic camera move") + ", natural realistic motion, keep the same people, faces and art style as the first frame, no text, no subtitles"} for n in nums if n in shots]
           subprocess.run(["python", "crime/kaggle_uf/build_kernel.py", "/tmp/k/uf_run.py", json.dumps(cfg)], check=True)
           meta = {"id": f"{os.environ['KAGGLE_USERNAME']}/{os.environ['SLUG']}", "title": os.environ["SLUG"], "code_file": "uf_run.py",
                   "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True, "enable_internet": True,
