@@ -20,6 +20,9 @@ on:
       slug:
         description: "Kaggle kernel name"
         default: "h3-uf"
+      textonly:
+        description: "1 = TEST: no first-frame picture, text-to-video with the characters.json description in the prompt"
+        default: "0"
 permissions:
   contents: write
 jobs:
@@ -44,6 +47,7 @@ jobs:
           EPISODE: ${{ github.event.inputs.episode }}
           PICS: ${{ github.event.inputs.pics }}
           SLUG: ${{ github.event.inputs.slug }}
+          TEXTONLY: ${{ github.event.inputs.textonly }}
         run: |
           test -n "$KAGGLE_USERNAME" -a -n "$KAGGLE_KEY" || { echo "Add KAGGLE_USERNAME and KAGGLE_KEY repo secrets"; exit 1; }
           mkdir -p /tmp/k
@@ -59,8 +63,10 @@ jobs:
           for part in os.environ["PICS"].split(","):
               a, _, b = part.partition("-"); nums += range(int(a), int(b or a) + 1)
           base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/pics-{ep}"
-          cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": f"{base}/{n:02d}.jpg",
-                           "prompt": sc["style"] + shots[n]["scene"] + ", " + shots[n].get("mood", "") +
+          chars = json.load(open(f"crime/{ep}/characters.json")) if os.environ.get("TEXTONLY") == "1" else {}
+          def cast(n): return " Characters: " + " ".join(f"{k}: {chars[k]}." for k in shots[n].get("chars", []) if k in chars) if chars else ""
+          cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": (None if chars else f"{base}/{n:02d}.jpg"),
+                           "prompt": sc["style"] + shots[n]["scene"] + cast(n) + ", " + shots[n].get("mood", "") +
                                      ", camera: " + shots[n].get("cam", "slow cinematic camera move") + ", natural realistic motion, keep the same people, faces and art style as the first frame, no text, no subtitles"} for n in nums if n in shots]
           subprocess.run(["python", "crime/kaggle_uf/build_kernel.py", "/tmp/k/uf_run.py", json.dumps(cfg)], check=True)
           meta = {"id": f"{os.environ['KAGGLE_USERNAME']}/{os.environ['SLUG']}", "title": os.environ["SLUG"], "code_file": "uf_run.py",

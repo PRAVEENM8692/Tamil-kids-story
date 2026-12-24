@@ -87,9 +87,12 @@ RES["warmup_sec"] = round(time.time() - tw); RES["warmup_ok"] = WARM_OK; save_re
 RES["clips"] = []
 for c in cfg["clips"]:
     try:
-        img = TMP_DIR / (c["name"] + ".jpg")
-        with open(img, "wb") as f: f.write(requests.get(c["image_url"], timeout=120).content)
-        kf = keyframe(img, W, H, "first")
+        if c.get("image_url"):
+            img = TMP_DIR / (c["name"] + ".jpg")
+            with open(img, "wb") as f: f.write(requests.get(c["image_url"], timeout=120).content)
+            kf = keyframe(img, W, H, "first")
+        else:
+            kf = None  # text-to-video test
         prompt = build_prompt(c["prompt"], "Quiet, natural ambience. No speech.")
         g = build_graph(prompt, W, H, FRAMES, STEPS, random.randint(0, 2**31 - 1), kf, None, "int8", prefix="uf_out/clip")
         try: path, sec = run_graph(g, c["name"], timeout=600)
