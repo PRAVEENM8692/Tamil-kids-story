@@ -1,0 +1,149 @@
+{
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic Tiruchirappalli, Tamil Nadu, South India setting, documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "VEERAMANI"
+   ],
+   "scene": "Character reference portrait, seated in a dim wood-panelled office, seen in a respectful non-graphic way, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 2,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "SHANTHI"
+   ],
+   "scene": "Character reference portrait, standing in a modest living room, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 3,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "MAHENDRA"
+   ],
+   "scene": "Character reference portrait, standing in a modest living room, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 4,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "GANESAN"
+   ],
+   "scene": "Character reference portrait, in a small office corridor, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 5,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "RANJAN"
+   ],
+   "scene": "Character reference portrait, standing outside a police commissioner's office holding a complaint paper, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 6,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "ACTIVIST"
+   ],
+   "scene": "Character reference portrait, in a small NGO office holding a pen drive, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 7,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "ARUN"
+   ],
+   "scene": "Character reference portrait, behind a large desk in a police commissioner's office, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 8,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "KANNAN"
+   ],
+   "scene": "Character reference portrait, in a police headquarters corridor, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 9,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "YASMIN"
+   ],
+   "scene": "Character reference portrait, at a desk in a police station office, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 10,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "THENMOZHI"
+   ],
+   "scene": "Character reference portrait, at a table with case files in an investigation office, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 11,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "SIT_WOMAN"
+   ],
+   "scene": "Character reference portrait, around a table of case files, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 12,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "JUDGE"
+   ],
+   "scene": "Character reference portrait, on the bench in a courtroom, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 13,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, full upper body, facing camera",
+   "chars": [
+    "PRAKASH"
+   ],
+   "scene": "Character reference portrait, stepping out of a car on a Chennai street, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "slow push-in"
+  }
+ ]
+}
