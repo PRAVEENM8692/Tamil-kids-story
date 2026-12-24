@@ -11,7 +11,7 @@
     "VEERAMANI"
    ],
    "scene": "Character reference portrait, seated in a dim wood-panelled office, seen in a respectful non-graphic way, plain realistic Chennai, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "cam": "slow lateral pan from left to right across the seated man, eye-level"
   },
   {
    "n": 2,
@@ -77,7 +77,7 @@
     "ARUN"
    ],
    "scene": "Character reference portrait, behind a large desk in a police commissioner's office, plain realistic Chennai, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "cam": "slow low-angle push-in toward the officer, he turns his head slightly and looks at the camera"
   },
   {
    "n": 8,
@@ -110,7 +110,7 @@
     "THENMOZHI"
    ],
    "scene": "Character reference portrait, at a table with case files in an investigation office, plain realistic Chennai, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "cam": "slow push-in to a close-up, she looks down at the case files then raises her eyes"
   },
   {
    "n": 11,
@@ -144,6 +144,17 @@
    ],
    "scene": "Character reference portrait, stepping out of a car on a Chennai street, plain realistic Chennai, Tamil Nadu setting",
    "cam": "slow push-in"
+  },
+  {
+   "n": 14,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium-wide shot from the side-front, full upper body",
+   "chars": [
+    "ARUN"
+   ],
+   "scene": "Character reference portrait, standing at a podium with microphones at a police press conference, plain realistic Chennai, Tamil Nadu setting",
+   "cam": "camera tracks sideways as he steps to the microphones and begins to speak"
   }
  ]
 }
