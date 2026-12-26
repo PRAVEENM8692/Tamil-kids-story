@@ -12,7 +12,7 @@ on:
         description: "WxH (480p = 864x480)"
         default: "864x480"
       frames:
-        description: "frames at 24 fps (17n+5: 124 = 5.2 s, 175 = 7.3 s)"
+        description: "frames at 24 fps (17n+5: 124 = 5.2 s, 175 = 7.3 s); auto = each shot from its length in scenes.json (4.5 to 7.3 s)"
         default: "124"
       steps:
         description: "2 or 4"
@@ -54,7 +54,7 @@ jobs:
           python - <<'PY'
           import json, os, subprocess
           w, h = os.environ["SIZE"].lower().split("x")
-          cfg = {"w": int(w), "h": int(h), "frames": int(os.environ["FRAMES"]), "steps": int(os.environ["STEPS"]),
+          cfg = {"w": int(w), "h": int(h), "frames": (124 if os.environ["FRAMES"] == "auto" else int(os.environ["FRAMES"])), "steps": int(os.environ["STEPS"]),
                  "kaggle_user": os.environ["KAGGLE_USERNAME"], "kaggle_key": os.environ["KAGGLE_KEY"]}
           ep = os.environ["EPISODE"]
           sc = json.load(open(f"crime/{ep}/scenes.json"))
@@ -65,7 +65,11 @@ jobs:
           base = f"https://raw.githubusercontent.com/{os.environ['GITHUB_REPOSITORY']}/pics-{ep}"
           chars = json.load(open(f"crime/{ep}/characters.json")) if os.environ.get("TEXTONLY") == "1" else {}
           def cast(n): return " Characters: " + " ".join(f"{k}: {chars[k]}." for k in shots[n].get("chars", []) if k in chars) if chars else ""
-          cfg["clips"] = [{"name": f"{ep}_{n:02d}", "image_url": (None if chars else f"{base}/{n:02d}.jpg"),
+          import math
+          def fr(n):
+              if os.environ["FRAMES"] != "auto": return {}
+              k = math.ceil((shots[n].get("dur", 5.2) * 24 - 5) / 17); return {"frames": 17 * min(max(k, 6), 10) + 5}
+          cfg["clips"] = [{**fr(n), "name": f"{ep}_{n:02d}", "image_url": (None if chars else f"{base}/{n:02d}.jpg"),
                            "prompt": sc["style"] + shots[n]["scene"] + cast(n) + ", " + shots[n].get("mood", "") +
                                      ", camera: " + shots[n].get("cam", "slow cinematic camera move") + ", natural realistic motion, keep the same people, faces and art style as the first frame, no text, no subtitles"} for n in nums if n in shots]
           subprocess.run(["python", "crime/kaggle_uf/build_kernel.py", "/tmp/k/uf_run.py", json.dumps(cfg)], check=True)
