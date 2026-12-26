@@ -1,0 +1,83 @@
+{
+ "style": "Photorealistic cinematic photograph, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic Coimbatore, Tamil Nadu, South India setting, documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty. Nothing cut off at the frame edges. No text, no letters, no numbers, no captions, no watermark, no border.",
+ "shots": [
+  {
+   "n": 1,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, upper body, facing camera",
+   "chars": [
+    "SWATHI"
+   ],
+   "scene": "Character reference portrait, standing outside a Coimbatore bakery in the evening, holding a full-face helmet, realistic Coimbatore, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 2,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, upper body, three-quarter view",
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "Character reference portrait, standing near a parked bike on a Coimbatore street at dusk, small backpack, realistic Coimbatore, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 3,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, upper body, facing camera",
+   "chars": [
+    "DCP"
+   ],
+   "scene": "Character reference portrait, standing at a police station podium in Singanallur, Coimbatore, speaking to reporters, realistic Coimbatore, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 4,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, upper body, facing camera",
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "Character reference portrait, at a desk in a Coimbatore police station reviewing CCTV on a monitor, realistic Coimbatore, Tamil Nadu setting",
+   "cam": "slow lateral pan"
+  },
+  {
+   "n": 5,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium portrait, upper body, facing camera",
+   "chars": [
+    "GOA_POLICE"
+   ],
+   "scene": "Character reference portrait, on a South Goa beach promenade at late afternoon, alert, realistic Coimbatore, Tamil Nadu setting",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 6,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium shot, group of three, slightly from a distance",
+   "chars": [
+    "FAMILY"
+   ],
+   "scene": "Character reference portrait, outside a Coimbatore government hospital, grieving, seen respectfully, realistic Coimbatore, Tamil Nadu setting",
+   "cam": "slow pull-out"
+  },
+  {
+   "n": 7,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "medium shot, two people from behind, indoors",
+   "chars": [
+    "PARENTS"
+   ],
+   "scene": "Character reference portrait, in a modest Coimbatore living room, seen from behind at a distance, realistic Coimbatore, Tamil Nadu setting",
+   "cam": "slow push-in"
+  }
+ ]
+}

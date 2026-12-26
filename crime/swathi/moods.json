@@ -1,0 +1,38 @@
+{
+ "hook": {
+  "style": "Hushed, grave crime-show storyteller; slow and heavy on the discovery, a quiet rise on the three questions.",
+  "tags": {}
+ },
+ "background": {
+  "style": "Soft, warm and sad; slower on her birthday; the last line heavy.",
+  "tags": {}
+ },
+ "investigation": {
+  "style": "Steady procedural tone; tension builds with the teams and the single clue.",
+  "tags": {}
+ },
+ "clue": {
+  "style": "Observant and building; the lone return to the bakery slow and ominous; the name delivered flat and firm.",
+  "tags": {}
+ },
+ "shock": {
+  "style": "Low and tense; a pause before the police-parents line; the SP office detail slow, then fading as he vanishes.",
+  "tags": {}
+ },
+ "search": {
+  "style": "Grey, sombre; list of search forces brisk, the family's demand quiet and dignified.",
+  "tags": {}
+ },
+ "arrest": {
+  "style": "Curious then brisk; the video call traced with rising excitement; the arrest line firm and triumphant.",
+  "tags": {}
+ },
+ "motive": {
+  "style": "Slow, measured and questioning; always as police said; the final question quiet.",
+  "tags": {}
+ },
+ "ending": {
+  "style": "Grave and even; the unconfirmed head line careful; close on the court line flat and honest.",
+  "tags": {}
+ }
+}
