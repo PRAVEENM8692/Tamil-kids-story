@@ -20,9 +20,7 @@
    "narration": "ஒரு சுடுகாட்டுக்குப் பக்கத்துல இருக்குற மண் சாலையில, ஒரு பெண்ணோட உடல் கிடக்குது. சிவப்பு டி-ஷர்ட். கருப்பு பேண்ட்.",
    "start": 3.2,
    "dur": 7.3,
-   "chars": [
-    "SWATHI"
-   ],
+   "chars": [],
    "scene": "Police barricade tape fluttering across an empty mist-covered road beside sugarcane fields at dawn, blurred locals standing far back, nothing else on the road",
    "cam": "slow low-angle creep forward, stops at a distance"
   },
@@ -548,7 +546,7 @@
     "SANJAY",
     "GOA_POLICE"
    ],
-   "scene": "Evening outside a Goa police station: Sanjay is led in by Goa police, hands held, head low",
+   "scene": "Evening outside a Goa police station: Sanjay walks in front of one Goa police officer holding his arm, head low, wrists together in handcuffs, nobody else in frame",
    "cam": "wide tracking shot"
   },
   {
