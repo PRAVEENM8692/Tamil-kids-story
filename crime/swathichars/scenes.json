@@ -6,78 +6,111 @@
    "n": 1,
    "sec": 1,
    "mood": "neutral natural light",
-   "shot": "medium portrait, upper body, facing camera",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
    "chars": [
     "SWATHI"
    ],
-   "scene": "Character reference portrait, standing outside a Coimbatore bakery in the evening, holding a full-face helmet, realistic Coimbatore, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
   },
   {
    "n": 2,
    "sec": 1,
    "mood": "neutral natural light",
-   "shot": "medium portrait, upper body, three-quarter view",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
    "chars": [
     "SANJAY"
    ],
-   "scene": "Character reference portrait, standing near a parked bike on a Coimbatore street at dusk, small backpack, realistic Coimbatore, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
   },
   {
    "n": 3,
    "sec": 1,
    "mood": "neutral natural light",
-   "shot": "medium portrait, upper body, facing camera",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
    "chars": [
     "DCP"
    ],
-   "scene": "Character reference portrait, standing at a police station podium in Singanallur, Coimbatore, speaking to reporters, realistic Coimbatore, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
   },
   {
    "n": 4,
    "sec": 1,
    "mood": "neutral natural light",
-   "shot": "medium portrait, upper body, facing camera",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
    "chars": [
     "INSPECTOR"
    ],
-   "scene": "Character reference portrait, at a desk in a Coimbatore police station reviewing CCTV on a monitor, realistic Coimbatore, Tamil Nadu setting",
-   "cam": "slow lateral pan"
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
   },
   {
    "n": 5,
    "sec": 1,
    "mood": "neutral natural light",
-   "shot": "medium portrait, upper body, facing camera",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
    "chars": [
     "GOA_POLICE"
    ],
-   "scene": "Character reference portrait, on a South Goa beach promenade at late afternoon, alert, realistic Coimbatore, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
   },
   {
    "n": 6,
    "sec": 1,
    "mood": "neutral natural light",
-   "shot": "medium shot, group of three, slightly from a distance",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
    "chars": [
-    "FAMILY"
+    "SWATHI_FATHER"
    ],
-   "scene": "Character reference portrait, outside a Coimbatore government hospital, grieving, seen respectfully, realistic Coimbatore, Tamil Nadu setting",
-   "cam": "slow pull-out"
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
   },
   {
    "n": 7,
    "sec": 1,
    "mood": "neutral natural light",
-   "shot": "medium shot, two people from behind, indoors",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
    "chars": [
-    "PARENTS"
+    "SWATHI_MOTHER"
    ],
-   "scene": "Character reference portrait, in a modest Coimbatore living room, seen from behind at a distance, realistic Coimbatore, Tamil Nadu setting",
-   "cam": "slow push-in"
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
+  },
+  {
+   "n": 8,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
+   "chars": [
+    "UNCLE"
+   ],
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
+  },
+  {
+   "n": 9,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
+   "chars": [
+    "SANJAY_FATHER"
+   ],
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
+  },
+  {
+   "n": 10,
+   "sec": 1,
+   "mood": "neutral natural light",
+   "shot": "character turnaround model sheet, full body head to toe, three views side by side",
+   "chars": [
+    "SANJAY_MOTHER"
+   ],
+   "scene": "Character turnaround model sheet on a plain light grey studio background: the SAME person shown three times side by side at full height, left FRONT view facing camera, middle SIDE profile view, right BACK view seen from behind, standing relaxed with arms down, identical face, hair, clothes and colours in all three views",
+   "cam": "static"
   }
  ]
 }
