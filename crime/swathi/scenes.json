@@ -1,0 +1,692 @@
+{
+ "style": "Photorealistic cinematic photograph look, shot on a full-frame camera, 35mm lens, natural realistic lighting, true-to-life skin and fabric, realistic Coimbatore, Tamil Nadu, South India setting, documentary crime-drama look, shallow depth of field. ",
+ "end": " Realistic and gritty. No text, no letters, no numbers, no captions, no watermark.",
+ "shots": [
+  {
+   "n": 1,
+   "from": 1,
+   "to": 2,
+   "narration": "டிசம்பர் 24, அதிகாலை. கோயம்புத்தூர், சிங்காநல்லூர்.",
+   "start": 0.0,
+   "dur": 3.2,
+   "chars": [],
+   "scene": "Pre-dawn, empty mud road beside the Ramanujam Nagar crematorium, Neeli Konampalayam, Singanallur, Coimbatore; mist, one dim street light",
+   "cam": "slow aerial push-in"
+  },
+  {
+   "n": 2,
+   "from": 3,
+   "to": 5,
+   "narration": "ஒரு சுடுகாட்டுக்குப் பக்கத்துல இருக்குற மண் சாலையில, ஒரு பெண்ணோட உடல் கிடக்குது. சிவப்பு டி-ஷர்ட். கருப்பு பேண்ட்.",
+   "start": 3.2,
+   "dur": 7.3,
+   "chars": [
+    "SWATHI"
+   ],
+   "scene": "Far away in the dark, a woman in a red T-shirt and black trousers lies motionless on the mud road; seen only as a distant silhouette in shadow, nothing graphic",
+   "cam": "slow low-angle creep forward, stops at a distance"
+  },
+  {
+   "n": 3,
+   "from": 6,
+   "to": 7,
+   "narration": "ஆனா... அந்த உடலுக்குத் தலையே இல்ல.",
+   "start": 10.5,
+   "dur": 2.1,
+   "chars": [],
+   "scene": "A police torch beam sweeps across the dark mud road and slowly reaches the empty end of the figure's shape, left in shadow, nothing shown",
+   "cam": "handheld torch pan, tense"
+  },
+  {
+   "n": 4,
+   "from": 8,
+   "to": 12,
+   "narration": "பக்கத்துல ஒரு ஹெல்மெட். ஒரு செல்போன். ரெண்டு கத்திகள். சிதறிக் கிடக்குற கேக் துண்டுகள். பிறந்தநாள் பரிசுப் பொருட்கள்.",
+   "start": 12.7,
+   "dur": 7.3,
+   "chars": [],
+   "scene": "On the mud road in torchlight: a black full-face helmet, a mobile phone, two knives, scattered cake pieces and gift-wrapped boxes",
+   "cam": "slow top-down tracking across the objects"
+  },
+  {
+   "n": 5,
+   "from": 13,
+   "to": 15,
+   "narration": "பிறந்தநாள் கொண்டாட வந்த பொண்ணு, இங்க எப்படி வந்தா? தலை எங்க போச்சு? அதைவிட முக்கியமா, இதைச் செஞ்சது யாரு?",
+   "start": 20.0,
+   "dur": 6.7,
+   "chars": [],
+   "scene": "Extreme close-up of the black helmet visor with reflected flashing police lights at dawn",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 6,
+   "from": 16,
+   "to": 19,
+   "narration": "இந்தப் பொண்ணு பேரு சுவாதி. வயசு 24. சென்னையில ஒரு ஐ.டி. கம்பெனியில வேலை.",
+   "start": 26.7,
+   "dur": 4.6,
+   "chars": [
+    "SWATHI"
+   ],
+   "scene": "Swathi at a laptop in a modern Chennai IT office, smiling, then looking up",
+   "cam": "slow push-in, eye level"
+  },
+  {
+   "n": 7,
+   "from": 20,
+   "to": 21,
+   "narration": "கிறிஸ்துமஸ் விடுமுறைக்காக கோவைக்கு வந்து, வீட்டிலிருந்தே வேலை பாக்கறதுக்கு பத்து நாள் அனுமதியும் வாங்கியிருந்தா. குடும்பத்தோட பண்டிகையைக் கொண்டாடணும்னு வந்தவ.",
+   "start": 31.3,
+   "dur": 10.5,
+   "chars": [
+    "SWATHI",
+    "SWATHI_MOTHER",
+    "SWATHI_FATHER"
+   ],
+   "scene": "Swathi arrives at her family home in Coimbatore with a travel bag; her mother and father greet her warmly at the door",
+   "cam": "slow tracking shot following Swathi to the door"
+  },
+  {
+   "n": 8,
+   "from": 22,
+   "to": 23,
+   "narration": "டிசம்பர் 25 அவளோட பிறந்தநாள். அதுக்கு ஒரு நாள் முன்னாடி தான் இந்தக் கொடூரம்.",
+   "start": 41.9,
+   "dur": 5.0,
+   "chars": [],
+   "scene": "A table with a birthday cake box, gift boxes and an empty chair in a dim living room, quiet and heavy mood",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 9,
+   "from": 24,
+   "to": 26,
+   "narration": "அதிகாலையில அந்த வழியா போனவங்க தான் முதல்ல பாத்து போலீசுக்குத் தகவல் சொன்னாங்க. சிங்காநல்லூர் போலீசார் விரைந்து வந்து, உடலைக் கைப்பற்றி, உடற்கூறு ஆய்வுக்காக கோவை இ.எஸ்.ஐ. மருத்துவமனைக்கு அனுப்பினாங்க.",
+   "start": 46.9,
+   "dur": 13.3,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "Early morning near the crematorium: a few locals point and call, a Tamil Nadu police jeep arrives, police and an ambulance take the body away under a sheet",
+   "cam": "wide slow pan left to right"
+  },
+  {
+   "n": 10,
+   "from": 27,
+   "to": 27,
+   "narration": "சம்பவ இடத்துல கிடந்த செல்போனையும், உடல்ல இருந்த அடையாள அட்டையையும் ஆய்வு பண்ணப்போ, இறந்தது சுவாதின்னு தெரிய வந்தது.",
+   "start": 60.2,
+   "dur": 7.8,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "Close-up of a police officer's gloved hands holding a mobile phone and an identity card in an evidence bag",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 11,
+   "from": 28,
+   "to": 31,
+   "narration": "ஆனா கேள்விகள் எல்லாம் அப்படியே நின்னுச்சு. தலை எங்க? கொன்னது யாரு? அவன் எங்க?",
+   "start": 67.9,
+   "dur": 5.0,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "The inspector stands alone at the empty scene looking around, worried, dawn light",
+   "cam": "slow 360 orbit around him"
+  },
+  {
+   "n": 12,
+   "from": 32,
+   "to": 32,
+   "narration": "துணை காவல் ஆணையர் தங்கதுரை செய்தியாளர்களைச் சந்திச்சாரு.",
+   "start": 72.9,
+   "dur": 3.8,
+   "chars": [
+    "DCP"
+   ],
+   "scene": "A senior police officer speaking at a podium in Singanallur police station to a group of reporters with microphones",
+   "cam": "slow push-in from medium shot"
+  },
+  {
+   "n": 13,
+   "from": 33,
+   "to": 35,
+   "narration": "ஏழு தனிப்படைகள். அவங்களுக்குள்ள நான்கு உதவி ஆணையர்கள், ஏழு ஆய்வாளர்கள். சுமார் அறுபது போலீசார்.",
+   "start": 76.7,
+   "dur": 6.3,
+   "chars": [
+    "DCP",
+    "INSPECTOR"
+   ],
+   "scene": "A police briefing room: officers gather round a table with a city map; outside, rows of police personnel in the yard",
+   "cam": "wide slow crane-down"
+  },
+  {
+   "n": 14,
+   "from": 36,
+   "to": 36,
+   "narration": "ஆனா கையில இருந்த ஒரே ஆதாரம் - கேமரா.",
+   "start": 83.0,
+   "dur": 2.4,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "A police control room with a wall of monitors showing street CCTV; the inspector watches intently",
+   "cam": "push-in towards the monitors"
+  },
+  {
+   "n": 15,
+   "from": 37,
+   "to": 38,
+   "narration": "டிசம்பர் 23, புதன்கிழமை இரவு. அவிநாசி சாலையில ஒரு பேக்கரி.",
+   "start": 85.4,
+   "dur": 3.8,
+   "chars": [],
+   "scene": "Avinashi Road, Coimbatore at night: a small bakery with a lit shop front, passing traffic, neon signs without readable text",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 16,
+   "from": 39,
+   "to": 39,
+   "narration": "அங்க இருந்த CCTV-ல ஒரு காட்சி: சுவாதி ஹெல்மெட் அணிஞ்சு ஸ்கூட்டியில, பின்னாடி ஒரு இளைஞன் உக்காந்திருக்கான்.",
+   "start": 89.2,
+   "dur": 7.0,
+   "chars": [
+    "SWATHI",
+    "SANJAY"
+   ],
+   "scene": "CCTV-style high-angle footage: Swathi in a full-face helmet rides a scooter with Sanjay as pillion, stopping outside the bakery at night",
+   "cam": "static CCTV high angle, slight grain"
+  },
+  {
+   "n": 17,
+   "from": 40,
+   "to": 40,
+   "narration": "ரெண்டு பேரும் கடைக்குள்ள போய் கேக் வாங்கறாங்க.",
+   "start": 96.2,
+   "dur": 3.1,
+   "chars": [
+    "SWATHI",
+    "SANJAY"
+   ],
+   "scene": "Inside the bakery, Swathi and Sanjay choose a cake at the counter, ordinary and relaxed",
+   "cam": "medium shot, slow lateral move"
+  },
+  {
+   "n": 18,
+   "from": 41,
+   "to": 41,
+   "narration": "அதுக்கப்புறம் ராமானுஜம் நகர் பக்கம் இருசக்கர வாகனங்கள்ல போறாங்க.",
+   "start": 99.3,
+   "dur": 4.2,
+   "chars": [
+    "SWATHI",
+    "SANJAY"
+   ],
+   "scene": "Two two-wheelers ride away together down a dark road toward Ramanujam Nagar",
+   "cam": "tracking shot from behind"
+  },
+  {
+   "n": 19,
+   "from": 42,
+   "to": 42,
+   "narration": "ஆனா அதுக்கப்புறம் நடந்தது தான் போலீஸை உறைய வச்சது.",
+   "start": 103.5,
+   "dur": 3.3,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "The inspector's face freezes in shock while looking at a screen, harsh monitor light",
+   "cam": "slow push-in to close-up"
+  },
+  {
+   "n": 20,
+   "from": 43,
+   "to": 45,
+   "narration": "சிறிது நேரம் கழிச்சு, அந்த இளைஞன் மட்டும் தனியா அதே பேக்கரி பக்கத்துல திரும்பி வந்து தன்னோட பைக்கை எடுக்கறான். கையில ஒரு பை. சுவாதியோட ஸ்கூட்டியில இருந்த பை.",
+   "start": 106.8,
+   "dur": 10.3,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "CCTV-style footage at night: Sanjay returns alone to the same bakery area, takes his bike and carries a bag taken from a scooter",
+   "cam": "static CCTV angle, then slow digital zoom"
+  },
+  {
+   "n": 21,
+   "from": 46,
+   "to": 47,
+   "narration": "ஐம்பதுக்கும் மேற்பட்ட கேமராக்கள். ஒவ்வொண்ணா ஆய்வு பண்ணாங்க.",
+   "start": 117.1,
+   "dur": 3.8,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "A control room with many monitors showing different street cameras; the inspector and constables review them one by one",
+   "cam": "slow lateral pan"
+  },
+  {
+   "n": 22,
+   "from": 48,
+   "to": 48,
+   "narration": "பைக்கோட பதிவு எண்ணை வச்சு அவன் யாருன்னு கண்டுபிடிச்சாங்க.",
+   "start": 120.9,
+   "dur": 3.8,
+   "chars": [],
+   "scene": "A screen zooming into a motorbike's number plate (plate unreadable), police fingers pointing",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 23,
+   "from": 49,
+   "to": 53,
+   "narration": "அவன் பேரு சஞ்சய். வயசு 26. வெள்ளலூர்க்காரன். சுவாதியோட காதலன். ஐந்து வருஷமா பழகியவன்.",
+   "start": 124.7,
+   "dur": 5.4,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "A paused CCTV frame of Sanjay's face on a monitor while police stand behind it",
+   "cam": "slow push-in on the monitor"
+  },
+  {
+   "n": 24,
+   "from": 54,
+   "to": 55,
+   "narration": "ஆனா போலீசை இன்னும் அதிர வச்ச தகவல் அடுத்தது. சஞ்சயோட அம்மா, அப்பா ரெண்டு பேருமே காவல்துறையில வேலை பாக்கறவங்க.",
+   "start": 130.1,
+   "dur": 6.3,
+   "chars": [
+    "SANJAY_FATHER",
+    "SANJAY_MOTHER"
+   ],
+   "scene": "A modest home in Vellalore; a middle-aged couple seen from behind and at a distance, sitting quietly, a small police-household feel with no uniforms",
+   "cam": "slow push-in from behind"
+  },
+  {
+   "n": 25,
+   "from": 56,
+   "to": 56,
+   "narration": "இன்னும் பெரிய விஷயம்: கொலை நடந்த பிறகு சஞ்சய் தன்னோட பைக்கை மாவட்ட காவல் கண்காணிப்பாளர் அலுவலகத்துக்குப் பக்கத்துலயே நிறுத்தி விட்டுட்டு, ரயில் நிலையம் நோக்கி நடந்து போறான்.",
+   "start": 136.4,
+   "dur": 10.2,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "CCTV-style night footage: Sanjay parks his bike near the District Superintendent of Police office building (no readable text) and walks away toward the railway station",
+   "cam": "wide static CCTV"
+  },
+  {
+   "n": 26,
+   "from": 57,
+   "to": 57,
+   "narration": "இதுவும் CCTV-ல பதிவாகியிருக்கு.",
+   "start": 146.6,
+   "dur": 1.8,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "CCTV-style footage: Sanjay walking toward Coimbatore railway station entrance at night",
+   "cam": "static CCTV angle"
+  },
+  {
+   "n": 27,
+   "from": 58,
+   "to": 58,
+   "narration": "போலீஸ் தகவல்படி, சுவாதியோட ஸ்கூட்டியில இருந்த அந்தப் பை, வாலாங்குளம் ஏரி பக்கத்துல ரத்தக்கறையோட கிடந்தது.",
+   "start": 148.4,
+   "dur": 6.2,
+   "chars": [],
+   "scene": "A bag with dark stains lying at the edge of Valankulam lake at dawn, grass and water, nothing graphic",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 28,
+   "from": 59,
+   "to": 61,
+   "narration": "அதுக்கப்புறம் அவன் அடையாளமே தெரியல. ஊரை விட்டே மாயமாயிட்டான். இருபத்துநாலு மணி நேரத்துக்கும் மேல, போலீஸ் கண்ணுலயே படாம தப்பிச்சிருந்தான்.",
+   "start": 154.6,
+   "dur": 7.9,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "A busy railway platform at dawn; a lone figure walks away and disappears into the crowd as the station clock turns",
+   "cam": "wide hold, then slow zoom into the crowd"
+  },
+  {
+   "n": 29,
+   "from": 62,
+   "to": 65,
+   "narration": "இங்க கோவையில தலையைத் தேடுற வேலை நடக்குது. ட்ரோன்கள். தீயணைப்புத் துறை வீரர்கள். உள்ளூர் மீனவர்கள்.",
+   "start": 162.5,
+   "dur": 6.0,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "Valankulam lake at dawn: drones in the air, fire-service divers at the shore, local fishermen in small boats searching",
+   "cam": "aerial sweep over the lake"
+  },
+  {
+   "n": 30,
+   "from": 66,
+   "to": 67,
+   "narration": "ஏரிகள், ரயில் தண்டவாளங்கள், சுடுகாட்டைச் சுத்தியுள்ள புதர்கள். வாலாங்குளம் ஏரிக்கரைப் பூங்காவையே மாநகராட்சி தற்காலிகமா மூடிடுச்சு.",
+   "start": 168.5,
+   "dur": 8.1,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "Police in a line walking along railway tracks and bushes; a lakeside park gate closed with barricades",
+   "cam": "tracking sideways along the police line"
+  },
+  {
+   "n": 31,
+   "from": 68,
+   "to": 69,
+   "narration": "இதுக்கிடையில சுவாதியோட குடும்பம் ஒரு விஷயத்தைத் தெளிவா சொல்லிடுச்சு: தலை கிடைக்காம உடலை வாங்க மாட்டோம். சுவாதி சஞ்சயை நேசிச்சா, அவனை எங்களுக்கு அறிமுகம் பண்ணி வைக்கணும்னு ஆசைப்பட்டான்னு அவங்க சொல்றாங்க.",
+   "start": 176.6,
+   "dur": 12.6,
+   "chars": [
+    "SWATHI_FATHER",
+    "SWATHI_MOTHER",
+    "UNCLE"
+   ],
+   "scene": "Outside a Coimbatore government hospital: Swathi's father, mother and uncle sit together, refusing to move, grief on their faces",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 32,
+   "from": 70,
+   "to": 70,
+   "narration": "சஞ்சயோட பெற்றோர் காவல்துறையில இருக்கறதால, விசாரணையில அவங்க செல்வாக்கு இருக்காதுன்னு உறுதி வேணும்னு சுவாதியோட மாமா வெளிப்படையா கேட்டாரு.",
+   "start": 189.2,
+   "dur": 8.5,
+   "chars": [
+    "UNCLE"
+   ],
+   "scene": "Swathi's uncle speaking firmly to reporters outside the hospital",
+   "cam": "close-up push-in"
+  },
+  {
+   "n": 33,
+   "from": 71,
+   "to": 72,
+   "narration": "அவங்க கேட்டது ஒண்ணே ஒண்ணு. நியாயமான, பாரபட்சமில்லாத விசாரணை.",
+   "start": 197.7,
+   "dur": 3.7,
+   "chars": [
+    "UNCLE"
+   ],
+   "scene": "Close on the uncle's tired eyes and clasped hands, then he looks up at the camera",
+   "cam": "static close-up, then slow pull-out"
+  },
+  {
+   "n": 34,
+   "from": 73,
+   "to": 75,
+   "narration": "சுமார் ஒரு நாளுக்கும் மேல போயிடுச்சு. போலீஸ் ஒரு புதுப் பாதையில யோசிச்சாங்க. தலைமறைவா இருக்கறவன், ஒருநாள் இல்ல ஒருநாள் தன்னோட வீட்டாரைத் தொடர்பு கொள்ளுவான்.",
+   "start": 201.4,
+   "dur": 9.6,
+   "chars": [
+    "INSPECTOR",
+    "DCP"
+   ],
+   "scene": "Night in the police station: the inspector and DCP discuss around a table, thinking",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 35,
+   "from": 76,
+   "to": 76,
+   "narration": "பெற்றோர் தொடர்பு வழியா தடம் பிடிக்கப்பட்டது.",
+   "start": 211.0,
+   "dur": 2.7,
+   "chars": [],
+   "scene": "Top-down on a desk with two mobile phones and a notepad; police tracing calls (screens without readable text)",
+   "cam": "slow top-down push-in"
+  },
+  {
+   "n": 36,
+   "from": 77,
+   "to": 78,
+   "narration": "டிசம்பர் 25. ஒரு வீடியோ அழைப்பு.",
+   "start": 213.7,
+   "dur": 1.9,
+   "chars": [],
+   "scene": "A phone screen lights up with an incoming video call in a dark room (no readable text)",
+   "cam": "slow push-in on the phone"
+  },
+  {
+   "n": 37,
+   "from": 79,
+   "to": 80,
+   "narration": "தகவலின்படி, அந்த அழைப்பு எங்கேர்ந்து வந்ததுன்னு போலீஸ் தடம் பிடிச்சாங்க. வந்தது - கோவாவில இருந்து.",
+   "start": 215.6,
+   "dur": 6.0,
+   "chars": [],
+   "scene": "A glowing digital map zooming from Tamil Nadu down the west coast to Goa (no text)",
+   "cam": "smooth push-in zoom"
+  },
+  {
+   "n": 38,
+   "from": 81,
+   "to": 81,
+   "narration": "உடனே சஞ்சயோட போட்டோவையும், இடத்தையும் கோவா போலீஸுக்கு அனுப்பினாங்க.",
+   "start": 221.6,
+   "dur": 4.2,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "Over-the-shoulder of an officer sending a photo and location from a phone to Goa police",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 39,
+   "from": 82,
+   "to": 82,
+   "narration": "சஞ்சய் அன்னைக்குக் காலை ரயில்ல மார்கோ போய், அங்கிருந்து கோல்வா கடற்கரைக்குப் போயிருந்தான்.",
+   "start": 225.8,
+   "dur": 5.6,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "Sanjay seated by a train window in morning light heading toward Goa, anxious, looking out",
+   "cam": "slow lateral move"
+  },
+  {
+   "n": 40,
+   "from": 83,
+   "to": 83,
+   "narration": "மாலை சுமார் நாலு மணிக்கு, கோவா போலீஸ் அவனைக் கடற்கரையில சுத்தி வளைச்சாங்க.",
+   "start": 231.4,
+   "dur": 4.6,
+   "chars": [
+    "SANJAY",
+    "GOA_POLICE"
+   ],
+   "scene": "Colva beach, South Goa, late afternoon: Goa police quietly close in around Sanjay who sits alone on the sand",
+   "cam": "wide, then slow push-in"
+  },
+  {
+   "n": 41,
+   "from": 84,
+   "to": 85,
+   "narration": "கூட யாருமே இல்ல. தனியா தான் இருந்தான்.",
+   "start": 236.0,
+   "dur": 2.3,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "Sanjay alone on the beach, nobody with him, waves behind",
+   "cam": "slow pull-out"
+  },
+  {
+   "n": 42,
+   "from": 86,
+   "to": 87,
+   "narration": "போலீஸ் விளக்கம்படி, தொடர் விசாரணை, தொழில்நுட்ப ஆய்வு, CCTV காட்சிகள், ரகசியத் தகவல்கள் இதெல்லாம் சேர்ந்துதான் அவனைப் பிடிக்க உதவிச்சு. கொலை நடந்த முப்பத்தாறு மணி நேரத்துக்குள்ள, ஆயிரம் கிலோமீட்டருக்கு அந்தப் பக்கம், கோவா கடற்கரையில கைது.",
+   "start": 238.2,
+   "dur": 14.6,
+   "chars": [
+    "DCP"
+   ],
+   "scene": "A Coimbatore police official speaking to the press, composed, with a relieved but serious tone",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 43,
+   "from": 88,
+   "to": 89,
+   "narration": "போலீஸ் தகவல்படி, கோவாவுல அவனை உள்ளூர் நீதிமன்றத்துல ஆஜர்படுத்தி, ட்ரான்சிட் ரிமாண்ட் வாங்கின பிறகுதான் தமிழ்நாடு போலீசால கோவைக்குக் கொண்டு வர முடியும். அதுவரைக்கும் அவன் கோவா போலீஸ் காவல்லதான்.",
+   "start": 252.9,
+   "dur": 11.9,
+   "chars": [
+    "SANJAY",
+    "GOA_POLICE"
+   ],
+   "scene": "Evening outside a Goa police station: Sanjay is led in by Goa police, hands held, head low",
+   "cam": "wide tracking shot"
+  },
+  {
+   "n": 44,
+   "from": 90,
+   "to": 93,
+   "narration": "இப்போ கேள்வி: ஏன்? போலீஸ் தகவல்படி, சுவாதியோட வாட்ஸ்அப் உரையாடல்கள்ல ஒரு விஷயம் தெளிவா இருந்தது. சுவாதி இந்த உறவை முடிச்சுக்க விரும்பியிருக்கா. சஞ்சய் அதை ஏத்துக்கல.",
+   "start": 264.8,
+   "dur": 9.8,
+   "chars": [
+    "SWATHI"
+   ],
+   "scene": "Close-up of Swathi's face looking thoughtfully at her phone, soft light, chat bubbles on screen unreadable",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 45,
+   "from": 94,
+   "to": 96,
+   "narration": "ஆனா அந்த உரையாடல்கள்ல சண்டையோ, கோபமோ இல்ல. சாதாரணமாவே பேசியிருக்காங்க. அதுதான் இன்னும் அதிர வைக்குது.",
+   "start": 274.6,
+   "dur": 6.0,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "Over-the-shoulder of Sanjay typing calmly on his phone, chat bubbles unreadable",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 46,
+   "from": 97,
+   "to": 97,
+   "narration": "\"கேக் வெட்டி பிரேக்-அப் பண்ணலாம்\"னு சொல்லி கடைசியா ஒரு தடவை பாக்கலாம்னு கூப்பிட்டதா செய்திகள் சொல்லுது.",
+   "start": 280.7,
+   "dur": 6.3,
+   "chars": [],
+   "scene": "A cake box and a small cake placed on the seat of a parked scooter at night near the crematorium road",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 47,
+   "from": 98,
+   "to": 99,
+   "narration": "அவன் கத்தியைப் பையில வச்சிருந்தான்னு போலீஸ் சந்தேகப்படறாங்க. அப்படின்னா இது திட்டமிட்டதா?",
+   "start": 286.9,
+   "dur": 5.3,
+   "chars": [
+    "SANJAY"
+   ],
+   "scene": "A backpack on a bike seat with the zip slightly open, a dark shape inside, night",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 48,
+   "from": 100,
+   "to": 102,
+   "narration": "அதுக்கு பத்து, பதினஞ்சு நாள் முன்னாடி தான் சஞ்சய் சுவாதியோட பெற்றோரைப் போய் பாத்து, கல்யாணம் பேசியிருக்கான்னு குடும்பம் சொல்லுது. காதலை அவங்க எதிர்க்கவே இல்ல. அப்புறம் ஏன்?",
+   "start": 292.3,
+   "dur": 10.3,
+   "chars": [
+    "SANJAY",
+    "SWATHI_FATHER",
+    "SWATHI_MOTHER"
+   ],
+   "scene": "Earlier: Sanjay politely sits with Swathi's parents at their home; tea on the table; a calm family conversation",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 49,
+   "from": 103,
+   "to": 106,
+   "narration": "நேரக்கோட்டை ஒருமுறை பாக்கலாம். டிசம்பர் 23 இரவு: பேக்கரி, கேக், ராமானுஜம் நகர். டிசம்பர் 24 அதிகாலை: தலையில்லாத உடல் கண்டுபிடிப்பு. அன்னைக்கே ஏழு தனிப்படைகள்.",
+   "start": 302.6,
+   "dur": 9.0,
+   "chars": [],
+   "scene": "Dissolve between the bakery at night and the crematorium road at dawn",
+   "cam": "slow push-in with a dissolve"
+  },
+  {
+   "n": 50,
+   "from": 107,
+   "to": 109,
+   "narration": "டிசம்பர் 25 மாலை நாலு மணி: கோவாவுல கைது. டிசம்பர் 26: தமிழ்நாடு போலீஸ் குழு கோவா பயணம். மொத்தம் ரெண்டு நாள்தான்.",
+   "start": 311.6,
+   "dur": 6.4,
+   "chars": [
+    "GOA_POLICE"
+   ],
+   "scene": "Colva beach at four in the afternoon with a Goa police vehicle at the shore",
+   "cam": "wide aerial drift"
+  },
+  {
+   "n": 51,
+   "from": 110,
+   "to": 112,
+   "narration": "இப்போதைக்கு உறுதியா தெரிஞ்சது இவ்வளவுதான். ஒரு இளம்பெண் கொல்லப்பட்டிருக்கா. சந்தேகத்துக்குரியவன் கோவாவுல கைதாகியிருக்கான்.",
+   "start": 318.0,
+   "dur": 7.0,
+   "chars": [
+    "SWATHI"
+   ],
+   "scene": "A framed photo of a young woman with a lit candle beside it on a table, soft light",
+   "cam": "slow push-in"
+  },
+  {
+   "n": 52,
+   "from": 113,
+   "to": 115,
+   "narration": "மத்தபடி, போலீஸ் தகவல்படி, சஞ்சய் வாலாங்குளம் பக்கம் தலையை வீசினதா சொல்லியிருக்கான். இது இன்னும் உறுதிப்படுத்தப்படல. தேடுதல் தொடர்கிறது.",
+   "start": 325.0,
+   "dur": 7.7,
+   "chars": [],
+   "scene": "Valankulam lake at dusk with boats and search lights on the water",
+   "cam": "aerial drift"
+  },
+  {
+   "n": 53,
+   "from": 116,
+   "to": 116,
+   "narration": "தனிப்படை போலீஸ் பெங்களூரு வழியா விமானத்துல கோவா போய், அவனைக் கோவைக்குக் கொண்டு வர்றாங்க.",
+   "start": 332.8,
+   "dur": 5.1,
+   "chars": [
+    "INSPECTOR"
+   ],
+   "scene": "Tamil Nadu police officers walking toward a plane at Bengaluru airport",
+   "cam": "tracking from behind"
+  },
+  {
+   "n": 54,
+   "from": 117,
+   "to": 120,
+   "narration": "இந்த வழக்கு இன்னும் முடியல. சஞ்சய் மேல சுமத்தப்பட்டிருக்கறது குற்றச்சாட்டுகள் தான். நீதிமன்றம் தான் இறுதி முடிவு சொல்லும். அடுத்த பாகத்துல, விசாரணையில என்ன வெளிவருதுன்னு பாக்கலாம்.",
+   "start": 337.9,
+   "dur": 10.3,
+   "chars": [],
+   "scene": "Coimbatore at dusk, a courthouse exterior with no readable text, slow quiet mood",
+   "cam": "slow pull-out"
+  }
+ ]
+}
